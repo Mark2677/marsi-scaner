@@ -293,7 +293,7 @@ COLS_HE = [
     ("gap_pct", "פער 30/50 %"), ("gap_widening", "פער מתרחב"), ("ema50_slope_pct", "שיפוע EMA50 %"),
     ("rsi35", "RSI35"), ("rsi_above_ema10", "RSI35 מעל EMA10"), ("rsi_cross_days_ago", "חציית RSI לפני (ימים)"), ("days_since_prev_bear_cross", "חצייה הפוכה קודמת (ימים)"),
     ("dist_ema30_atr", "מרחק EMA30 (ATR)"), ("dist_ema200_atr", "מרחק EMA200 (ATR)"),
-    ("vol_ratio", "ווליום/ממוצע"), ("atr", "ATR"),
+    ("vol_ratio", "ווליום/ממוצע"), ("atr", "ATR"), ("roic_median", "ROIC חציון"), ("fcf_positive_years", "שנות FCF חיובי"),
 ]
 
 
@@ -337,6 +337,12 @@ def main():
     uni = load_universe()
     uni.to_csv(DATA / "universe.csv", index=False)
     active = uni[~uni["excluded"]]
+    qpath = DATA / "quality.csv"
+    quality = pd.read_csv(qpath) if qpath.exists() else None
+    if quality is not None:
+        failed = set(quality.loc[~quality["passed"].astype(bool), "ticker"])
+        active = active[~active["ticker"].isin(failed)]  # not yet checked = kept
+        print(f"quality filter: {len(failed)} names removed", file=sys.stderr)
     tickers = sorted(active["ticker"].unique().tolist())
 
     prices = download(tickers)
@@ -349,6 +355,10 @@ def main():
             continue
         if res:
             meta = active[active["ticker"] == t].iloc[0]
+            if quality is not None:
+                qr = quality[quality["ticker"] == t]
+                res["roic_median"] = qr["roic_median"].iloc[0] if len(qr) else None
+                res["fcf_positive_years"] = qr["fcf_positive_years"].iloc[0] if len(qr) else None
             signals.append({"ticker": t, "sector": meta["sector"] or meta.get("nasdaq_sector", ""), "sub_industry": meta["sub_industry"] or meta.get("nasdaq_industry", ""), "index": meta["index"], **res})
 
     sig = pd.DataFrame(signals)
