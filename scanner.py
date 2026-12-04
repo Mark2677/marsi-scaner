@@ -51,7 +51,7 @@ FINANCIALS_KEEP = {
 }
 
 SP500_URL = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
-NDX_URL = "https://en.wikipedia.org/wiki/Nasdaq-100"
+NDX_URL = "https://en.wikipedia.org/wiki/List_of_NASDAQ-100_companies"
 
 
 # ---------------------------------------------------------------- universe
@@ -112,9 +112,11 @@ def load_universe():
     def excluded(r):
         if r["sector"] in EXCLUDED_SECTORS:
             return True
-        if r["sector"] == "Financials" and r["sub_industry"] not in FINANCIALS_KEEP:
-            return True
-        return False
+        if r["index"] == "S&P 500":  # GICS
+            return r["sector"] == "Financials" and r["sub_industry"] not in FINANCIALS_KEEP
+        # Nasdaq-only members use ICB: drop banks and insurers
+        sub = str(r["sub_industry"]).lower()
+        return r["sector"] == "Financials" and ("bank" in sub or "insur" in sub)
 
     uni["excluded"] = uni.apply(excluded, axis=1)
     return uni
