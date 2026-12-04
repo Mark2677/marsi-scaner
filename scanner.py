@@ -4,7 +4,7 @@ Rule (PM decision 2026-12-04):
   1. EMA30 above EMA50 today (golden cross and/or already above). Days since the cross are reported.
   2. RSI(35) above its EMA(10) today, or crossed above it within the last RSI_RECENT_DAYS bars.
 
-Universe: the 1,000 largest US companies (Russell 1000 proxy) + Nasdaq-100, without banks, insurance, REITs and utilities
+Universe: the 1,000 largest US companies (Russell 1000 proxy) + S&P 500 + S&P 400 + Nasdaq-100, without banks, insurance, REITs and utilities
 (payment networks, exchanges, data companies and real-estate services stay in).
 
 Outputs:
@@ -143,11 +143,12 @@ def load_universe():
     except Exception as e:
         print(f"WARNING: GICS lists failed ({type(e).__name__}: {e})", file=sys.stderr)
 
-    if not any(r["index"].startswith("Top") for r in rows):
-        if gics:  # fall back to S&P 500 + S&P 400 members
-            rows += [{"ticker": t, "sector": "", "sub_industry": "", "nasdaq_sector": "", "nasdaq_industry": "",
-                      "index": v[2]} for t, v in gics.items()]
-        else:
+    # S&P 500 + S&P 400 members are always in (catches mid caps below the top-1,000 cut, e.g. EXPO)
+    present = {r["ticker"] for r in rows}
+    rows += [{"ticker": t, "sector": "", "sub_industry": "", "nasdaq_sector": "", "nasdaq_industry": "",
+              "index": v[2]} for t, v in gics.items() if t not in present]
+    if not rows:
+        if True:
             cached = DATA / "universe.csv"
             if cached.exists():
                 print("universe download failed; using cached universe.csv", file=sys.stderr)
