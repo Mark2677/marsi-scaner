@@ -89,7 +89,7 @@ CVNA,Consumer Discretionary,Automotive Retail,S&P 500,False
 CASY,Consumer Staples,Food Retail,S&P 500,False
 CAT,Industrials,Construction Machinery & Heavy Transportation Equipment,S&P 500,False
 CBOE,Financials,Financial Exchanges & Data,S&P 500,False
-CBRE,Real Estate,Real Estate Services,S&P 500,True
+CBRE,Real Estate,Real Estate Services,S&P 500,False
 CDW,Information Technology,Technology Distributors,S&P 500,False
 COR,Health Care,Health Care Distributors,S&P 500,False
 CNC,Health Care,Managed Health Care,S&P 500,False
@@ -127,7 +127,7 @@ COO,Health Care,Health Care Supplies,S&P 500,False
 CPRT,Industrials,Diversified Support Services,S&P 500,False
 GLW,Information Technology,Electronic Components,S&P 500,False
 CPAY,Financials,Transaction & Payment Processing Services,S&P 500,False
-CSGP,Real Estate,Real Estate Services,S&P 500,True
+CSGP,Real Estate,Real Estate Services,S&P 500,False
 COST,Consumer Staples,Consumer Staples Merchandise Retail,S&P 500,False
 CRH,Materials,Construction Materials,S&P 500,False
 CRWD,Information Technology,Systems Software,S&P 500,False
