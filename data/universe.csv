@@ -1009,3 +1009,163 @@ NXPI,Information Technology,Semiconductors,Technology,Semiconductors,Nasdaq-100,
 PDD,,,Technology,EDP Services,Nasdaq-100,False
 STX,Information Technology,"Technology Hardware, Storage & Peripherals",Technology,Electronic Components,Nasdaq-100,False
 SHOP,,,Technology,Software,Nasdaq-100,False
+ACN,Information Technology,IT Consulting & Other Services,,,S&P 500,False
+AES,Utilities,Independent Power Producers & Energy Traders,,,S&P 500,True
+AMCR,Materials,Paper & Plastic Packaging Products & Materials,,,S&P 500,False
+APTV,Consumer Discretionary,Automotive Parts & Equipment,,,S&P 500,False
+ACGL,Financials,Property & Casualty Insurance,,,S&P 500,True
+TECH,Health Care,Life Sciences Tools & Services,,,S&P 500,False
+BF-B,Consumer Staples,Distillers & Vintners,,,S&P 500,False
+CBOE,Financials,Financial Exchanges & Data,,,S&P 500,False
+CB,Financials,Property & Casualty Insurance,,,S&P 500,True
+CRH,Materials,Construction Materials,,,S&P 500,False
+ETN,Industrials,Electrical Components & Equipment,,,S&P 500,False
+EG,Financials,Reinsurance,,,S&P 500,True
+FERG,Industrials,Trading Companies & Distributors,,,S&P 500,False
+FLEX,Information Technology,Electronic Manufacturing Services,,,S&P 500,False
+GRMN,Consumer Discretionary,Consumer Electronics,,,S&P 500,False
+JCI,Industrials,Building Products,,,S&P 500,False
+LULU,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",,,S&P 500,False
+LYB,Materials,Specialty Chemicals,,,S&P 500,False
+MTD,Health Care,Life Sciences Tools & Services,,,S&P 500,False
+PNR,Industrials,Industrial Machinery & Supplies & Components,,,S&P 500,False
+SLB,Energy,Oil & Gas Equipment & Services,,,S&P 500,False
+SW,Materials,Paper & Plastic Packaging Products & Materials,,,S&P 500,False
+TEL,Information Technology,Electronic Manufacturing Services,,,S&P 500,False
+TT,Industrials,Building Products,,,S&P 500,False
+WTW,Financials,Insurance Brokers,,,S&P 500,True
+ACI,Consumer Staples,Food Retail,,,S&P 400,False
+ALK,Industrials,Passenger Airlines,,,S&P 400,False
+ALV,Consumer Discretionary,Automotive Parts & Equipment,,,S&P 400,False
+AN,Consumer Discretionary,Automotive Retail,,,S&P 400,False
+ASB,Financials,Regional Banks,,,S&P 400,True
+ASH,Materials,Diversified Chemicals,,,S&P 400,False
+AVAV,Industrials,Aerospace & Defense,,,S&P 400,False
+AVNT,Materials,Specialty Chemicals,,,S&P 400,False
+BBWI,Consumer Discretionary,Other Specialty Retail,,,S&P 400,False
+BC,Consumer Discretionary,Leisure Products,,,S&P 400,False
+BCO,Industrials,Security & Alarm Services,,,S&P 400,False
+BDC,Information Technology,Electronic Components,,,S&P 400,False
+BHF,Financials,Life & Health Insurance,,,S&P 400,True
+BILL,Information Technology,Application Software,,,S&P 400,False
+BYD,Consumer Discretionary,Casinos & Gaming,,,S&P 400,False
+CAR,Industrials,Passenger Ground Transportation,,,S&P 400,False
+CBT,Materials,Diversified Chemicals,,,S&P 400,False
+CDP,Real Estate,Office REITs,,,S&P 400,True
+CFR,Financials,Regional Banks,,,S&P 400,True
+CHH,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,,S&P 400,False
+CNH,Industrials,Agricultural & Farm Machinery,,,S&P 400,False
+CNO,Financials,Life & Health Insurance,,,S&P 400,True
+CNX,Energy,Oil & Gas Exploration & Production,,,S&P 400,False
+COLM,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",,,S&P 400,False
+CRUS,Information Technology,Semiconductors,,,S&P 400,False
+CTVA,Materials,Fertilizers & Agricultural Chemicals,,,S&P 400,False
+CUZ,Real Estate,Office REITs,,,S&P 400,True
+CXT,Information Technology,Electronic Equipment & Instruments,,,S&P 400,False
+DLB,Information Technology,Application Software,,,S&P 400,False
+DOCS,Health Care,Health Care Technology,,,S&P 400,False
+DY,Industrials,Construction & Engineering,,,S&P 400,False
+EEFT,Financials,Transaction & Payment Processing Services,,,S&P 400,False
+ENS,Industrials,Electrical Components & Equipment,,,S&P 400,False
+EPR,Real Estate,Other Specialized REITs,,,S&P 400,True
+ESAB,Industrials,Industrial Machinery & Supplies & Components,,,S&P 400,False
+ESNT,Financials,Commercial & Residential Mortgage Finance,,,S&P 400,True
+EXP,Materials,Construction Materials,,,S&P 400,False
+EXPO,Industrials,Research & Consulting Services,,,S&P 400,False
+FBIN,Industrials,Building Products,,,S&P 400,False
+FCN,Industrials,Research & Consulting Services,,,S&P 400,False
+FFIN,Financials,Regional Banks,,,S&P 400,True
+FHI,Financials,Asset Management & Custody Banks,,,S&P 400,True
+FLG,Financials,Regional Banks,,,S&P 400,True
+FN,Information Technology,Electronic Manufacturing Services,,,S&P 400,False
+FNB,Financials,Regional Banks,,,S&P 400,True
+FND,Consumer Discretionary,Home Improvement Retail,,,S&P 400,False
+FOUR,Financials,Transaction & Payment Processing Services,,,S&P 400,False
+FTI,Energy,Oil & Gas Equipment & Services,,,S&P 400,False
+G,Industrials,Data Processing & Outsourced Services,,,S&P 400,False
+GBCI,Financials,Regional Banks,,,S&P 400,True
+GEF,Materials,"Metal, Glass & Plastic Containers",,,S&P 400,False
+GHC,Consumer Discretionary,Education Services,,,S&P 400,False
+GNTX,Consumer Discretionary,Automotive Parts & Equipment,,,S&P 400,False
+GPK,Materials,Paper & Plastic Packaging Products & Materials,,,S&P 400,False
+HAE,Health Care,Health Care Supplies,,,S&P 400,False
+HGV,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,,S&P 400,False
+HIMS,Health Care,Health Care Services,,,S&P 400,False
+HLNE,Financials,Asset Management & Custody Banks,,,S&P 400,True
+HOG,Consumer Discretionary,Motorcycle Manufacturers,,,S&P 400,False
+HOMB,Financials,Regional Banks,,,S&P 400,True
+HRB,Consumer Discretionary,Specialized Consumer Services,,,S&P 400,False
+HWC,Financials,Regional Banks,,,S&P 400,True
+IBOC,Financials,Regional Banks,,,S&P 400,True
+INGR,Consumer Staples,Agricultural Products & Services,,,S&P 400,False
+IPGP,Information Technology,Electronic Manufacturing Services,,,S&P 400,False
+IRT,Real Estate,Multi-Family Residential REITs,,,S&P 400,True
+JAZZ,Health Care,Pharmaceuticals,,,S&P 400,False
+JHX,Materials,Construction Materials,,,S&P 400,False
+KBH,Consumer Discretionary,Homebuilding,,,S&P 400,False
+KBR,Industrials,Diversified Support Services,,,S&P 400,False
+KD,Information Technology,IT Consulting & Other Services,,,S&P 400,False
+KNF,Materials,Construction Materials,,,S&P 400,False
+KRC,Real Estate,Office REITs,,,S&P 400,True
+KRG,Real Estate,Retail REITs,,,S&P 400,True
+LEA,Consumer Discretionary,Automotive Parts & Equipment,,,S&P 400,False
+LIVN,Health Care,Health Care Equipment,,,S&P 400,False
+LOPE,Consumer Discretionary,Education Services,,,S&P 400,False
+LPX,Industrials,Building Products,,,S&P 400,False
+LSTR,Industrials,Cargo Ground Transportation,,,S&P 400,False
+M,Consumer Discretionary,Broadline Retail,,,S&P 400,False
+MAT,Consumer Discretionary,Leisure Products,,,S&P 400,False
+MIDD,Industrials,Industrial Machinery & Supplies & Components,,,S&P 400,False
+MMS,Industrials,Data Processing & Outsourced Services,,,S&P 400,False
+MOG-A,Industrials,Aerospace & Defense,,,S&P 400,False
+MTG,Financials,Reinsurance,,,S&P 400,True
+MTN,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,,S&P 400,False
+MUR,Energy,Oil & Gas Exploration & Production,,,S&P 400,False
+MZTI,Consumer Staples,Packaged Foods & Meats,,,S&P 400,False
+NJR,Utilities,Gas Utilities,,,S&P 400,True
+NOVT,Information Technology,Electronic Equipment & Instruments,,,S&P 400,False
+NVST,Health Care,Health Care Supplies,,,S&P 400,False
+NVT,Industrials,Electrical Components & Equipment,,,S&P 400,False
+OGS,Utilities,Gas Utilities,,,S&P 400,True
+OLED,Information Technology,Semiconductors,,,S&P 400,False
+OLLI,Consumer Discretionary,Broadline Retail,,,S&P 400,False
+OPCH,Health Care,Health Care Facilities,,,S&P 400,False
+ORA,Utilities,Renewable Electricity,,,S&P 400,True
+OVV,Energy,Oil & Gas Exploration & Production,,,S&P 400,False
+OZK,Financials,Regional Banks,,,S&P 400,True
+PEGA,Information Technology,Application Software,,,S&P 400,False
+PII,Consumer Discretionary,Leisure Products,,,S&P 400,False
+PK,Real Estate,Hotel & Resort REITs,,,S&P 400,True
+PLNT,Consumer Discretionary,Leisure Facilities,,,S&P 400,False
+POR,Utilities,Electric Utilities,,,S&P 400,True
+POST,Consumer Staples,Packaged Foods & Meats,,,S&P 400,False
+PVH,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",,,S&P 400,False
+RBA,Industrials,Diversified Support Services,,,S&P 400,False
+RH,Consumer Discretionary,Homefurnishing Retail,,,S&P 400,False
+RNR,Financials,Reinsurance,,,S&P 400,True
+ROIV,Health Care,Biotechnology,,,S&P 400,False
+SBRA,Real Estate,Health Care REITs,,,S&P 400,True
+SFM,Consumer Staples,Food Retail,,,S&P 400,False
+SHC,Health Care,Health Care Services,,,S&P 400,False
+SLGN,Materials,"Metal, Glass & Plastic Containers",,,S&P 400,False
+SLM,Financials,Consumer Finance,,,S&P 400,False
+SMG,Materials,Fertilizers & Agricultural Chemicals,,,S&P 400,False
+SON,Materials,Paper & Plastic Packaging Products & Materials,,,S&P 400,False
+SR,Utilities,Gas Utilities,,,S&P 400,True
+ST,Industrials,Electrical Components & Equipment,,,S&P 400,False
+STWD,Financials,Mortgage REITs,,,S&P 400,True
+SYNA,Information Technology,Semiconductors,,,S&P 400,False
+TCBI,Financials,Regional Banks,,,S&P 400,True
+THO,Consumer Discretionary,Leisure Products,,,S&P 400,False
+TNL,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,,S&P 400,False
+TREX,Industrials,Building Products,,,S&P 400,False
+UFPI,Industrials,Building Products,,,S&P 400,False
+VAL,Energy,Oil & Gas Drilling,,,S&P 400,False
+VC,Consumer Discretionary,Automotive Parts & Equipment,,,S&P 400,False
+VVV,Consumer Discretionary,Automotive Retail,,,S&P 400,False
+WFRD,Energy,Oil & Gas Equipment & Services,,,S&P 400,False
+WH,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,,S&P 400,False
+WHR,Consumer Discretionary,Household Appliances,,,S&P 400,False
+WING,Consumer Discretionary,Restaurants,,,S&P 400,False
+XRAY,Health Care,Health Care Supplies,,,S&P 400,False
+YETI,Consumer Discretionary,Leisure Products,,,S&P 400,False
