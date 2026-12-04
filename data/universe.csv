@@ -502,3 +502,18 @@ YUM,Consumer Discretionary,Restaurants,S&P 500,False
 ZBRA,Information Technology,Electronic Equipment & Instruments,S&P 500,False
 ZBH,Health Care,Health Care Equipment,S&P 500,False
 ZTS,Health Care,Pharmaceuticals,S&P 500,False
+ALNY,Health Care,Biotechnology,Nasdaq-100,False
+ARM,Technology,Semiconductors,Nasdaq-100,False
+ASML,Technology,Industrial Machinery,Nasdaq-100,False
+ALAB,Technology,Semiconductors,Nasdaq-100,False
+CCEP,Consumer Staples,Soft Drinks,Nasdaq-100,False
+CRWV,Technology,Computer Services,Nasdaq-100,False
+FER,Industrials,"Military, Government, Technical",Nasdaq-100,False
+MELI,Consumer Discretionary,Catalog/Specialty Distribution,Nasdaq-100,False
+MSTR,Technology,Software,Nasdaq-100,False
+NBIS,Technology,Computer Services,Nasdaq-100,False
+PDD,Technology,EDP Services,Nasdaq-100,False
+RKLB,Industrials,Aerospace,Nasdaq-100,False
+SHOP,Technology,Software,Nasdaq-100,False
+SPCX,Telecommunications,Telecommunications Services,Nasdaq-100,False
+TRI,Technology,Software,Nasdaq-100,False
