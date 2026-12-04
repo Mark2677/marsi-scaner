@@ -1,103 +1,1011 @@
-ticker,sector,sub_industry,index,excluded
-MMM,Industrials,Industrial Conglomerates,S&P 500,False
-ADBE,Technology,Application Software,Nasdaq-100,False
-AMD,Technology,Semiconductors,Nasdaq-100,False
-ABNB,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",Nasdaq-100,False
-ALNY,Health Care,Biotechnology,Nasdaq-100,False
-GOOGL,Technology,Interactive Media & Services,Nasdaq-100,False
-GOOG,Technology,Interactive Media & Services,Nasdaq-100,False
-AMZN,Consumer Discretionary,Broadline Retail,Nasdaq-100,False
-AEP,Utilities,Electric Utilities,Nasdaq-100,True
-AMGN,Health Care,Biotechnology,Nasdaq-100,False
-ADI,Technology,Semiconductors,Nasdaq-100,False
-AAPL,Technology,"Technology Hardware, Storage & Peripherals",Nasdaq-100,False
-AMAT,Technology,Semiconductor Materials & Equipment,Nasdaq-100,False
-APP,Technology,Advertising,Nasdaq-100,False
-ARM,Technology,Semiconductors,Nasdaq-100,False
-ASML,Technology,Industrial Machinery,Nasdaq-100,False
-ALAB,Technology,Semiconductors,Nasdaq-100,False
-ADSK,Technology,Application Software,Nasdaq-100,False
-ADP,Industrials,Human Resource & Employment Services,Nasdaq-100,False
-AXON,Industrials,Aerospace & Defense,Nasdaq-100,False
-BKR,Energy,Oil & Gas Equipment & Services,Nasdaq-100,False
-BKNG,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",Nasdaq-100,False
-AVGO,Technology,Semiconductors,Nasdaq-100,False
-CDNS,Technology,Application Software,Nasdaq-100,False
-CTAS,Industrials,Diversified Support Services,Nasdaq-100,False
-CSCO,Telecommunications,Communications Equipment,Nasdaq-100,False
-CCEP,Consumer Staples,Soft Drinks,Nasdaq-100,False
-CMCSA,Telecommunications,Cable & Satellite,Nasdaq-100,False
-CEG,Utilities,Electric Utilities,Nasdaq-100,True
-CPRT,Consumer Discretionary,Diversified Support Services,Nasdaq-100,False
-CRWV,Technology,Computer Services,Nasdaq-100,False
-COST,Consumer Discretionary,Consumer Staples Merchandise Retail,Nasdaq-100,False
-CRWD,Technology,Systems Software,Nasdaq-100,False
-CSX,Industrials,Rail Transportation,Nasdaq-100,False
-DDOG,Technology,Application Software,Nasdaq-100,False
-DXCM,Health Care,Health Care Equipment,Nasdaq-100,False
-FANG,Energy,Oil & Gas Exploration & Production,Nasdaq-100,False
-DASH,Technology,Specialized Consumer Services,Nasdaq-100,False
-EXC,Utilities,Electric Utilities,Nasdaq-100,True
-FAST,Industrials,Trading Companies & Distributors,Nasdaq-100,False
-FER,Industrials,"Military, Government, Technical",Nasdaq-100,False
-FTNT,Technology,Systems Software,Nasdaq-100,False
-GEHC,Health Care,Health Care Equipment,Nasdaq-100,False
-GILD,Health Care,Biotechnology,Nasdaq-100,False
-HONA,Industrials,Aerospace & Defense,Nasdaq-100,False
-HON,Industrials,Industrial Conglomerates,Nasdaq-100,False
-IDXX,Health Care,Health Care Equipment,Nasdaq-100,False
-INTC,Technology,Semiconductors,Nasdaq-100,False
-INTU,Technology,Application Software,Nasdaq-100,False
-ISRG,Health Care,Health Care Equipment,Nasdaq-100,False
-KDP,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,Nasdaq-100,False
-KLAC,Technology,Semiconductor Materials & Equipment,Nasdaq-100,False
-LRCX,Technology,Semiconductor Materials & Equipment,Nasdaq-100,False
-LIN,Basic Materials,Industrial Gases,Nasdaq-100,False
-LITE,Technology,Communications Equipment,Nasdaq-100,False
-MAR,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",Nasdaq-100,False
-MRVL,Technology,Semiconductors,Nasdaq-100,False
-MELI,Consumer Discretionary,Catalog/Specialty Distribution,Nasdaq-100,False
-META,Technology,Interactive Media & Services,Nasdaq-100,False
-MCHP,Technology,Semiconductors,Nasdaq-100,False
-MU,Technology,Semiconductors,Nasdaq-100,False
-MSFT,Technology,Systems Software,Nasdaq-100,False
-MSTR,Technology,Software,Nasdaq-100,False
-MRNA,Health Care,Biotechnology,Nasdaq-100,False
-MDLZ,Consumer Staples,Packaged Foods & Meats,Nasdaq-100,False
-MPWR,Technology,Semiconductors,Nasdaq-100,False
-MNST,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,Nasdaq-100,False
-NBIS,Technology,Computer Services,Nasdaq-100,False
-NFLX,Consumer Discretionary,Movies & Entertainment,Nasdaq-100,False
-NVDA,Technology,Semiconductors,Nasdaq-100,False
-NXPI,Technology,Semiconductors,Nasdaq-100,False
-ORLY,Consumer Discretionary,Automotive Retail,Nasdaq-100,False
-ODFL,Industrials,Cargo Ground Transportation,Nasdaq-100,False
-PCAR,Consumer Discretionary,Construction Machinery & Heavy Transportation Equipment,Nasdaq-100,False
-PLTR,Technology,Application Software,Nasdaq-100,False
-PANW,Technology,Systems Software,Nasdaq-100,False
-PAYX,Industrials,Human Resource & Employment Services,Nasdaq-100,False
-PYPL,Industrials,Transaction & Payment Processing Services,Nasdaq-100,False
-PDD,Technology,EDP Services,Nasdaq-100,False
-PEP,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,Nasdaq-100,False
-QCOM,Technology,Semiconductors,Nasdaq-100,False
-REGN,Health Care,Biotechnology,Nasdaq-100,False
-RKLB,Industrials,Aerospace,Nasdaq-100,False
-ROP,Technology,Electronic Equipment & Instruments,Nasdaq-100,False
-ROST,Consumer Discretionary,Apparel Retail,Nasdaq-100,False
-SNDK,Technology,"Technology Hardware, Storage & Peripherals",Nasdaq-100,False
-STX,Technology,"Technology Hardware, Storage & Peripherals",Nasdaq-100,False
-SHOP,Technology,Software,Nasdaq-100,False
-SPCX,Telecommunications,Telecommunications Services,Nasdaq-100,False
-SBUX,Consumer Discretionary,Restaurants,Nasdaq-100,False
-SNPS,Technology,Application Software,Nasdaq-100,False
-TMUS,Telecommunications,Wireless Telecommunication Services,Nasdaq-100,False
-TTWO,Consumer Discretionary,Interactive Home Entertainment,Nasdaq-100,False
-TER,Technology,Semiconductor Materials & Equipment,Nasdaq-100,False
-TSLA,Consumer Discretionary,Automobile Manufacturers,Nasdaq-100,False
-TXN,Technology,Semiconductors,Nasdaq-100,False
-TRI,Technology,Software,Nasdaq-100,False
-VRTX,Health Care,Biotechnology,Nasdaq-100,False
-WMT,Consumer Discretionary,Consumer Staples Merchandise Retail,Nasdaq-100,False
-WDC,Technology,"Technology Hardware, Storage & Peripherals",Nasdaq-100,False
-WDAY,Technology,Application Software,Nasdaq-100,False
-XEL,Utilities,Multi-Utilities,Nasdaq-100,True
+ticker,sector,sub_industry,nasdaq_sector,nasdaq_industry,index,excluded
+AAPL,Information Technology,"Technology Hardware, Storage & Peripherals",Technology,Computer Manufacturing,Top 1000 US,False
+NVDA,Information Technology,Semiconductors,Technology,Semiconductors,Top 1000 US,False
+GOOGL,Communication Services,Interactive Media & Services,Technology,Computer Software: Programming Data Processing,Top 1000 US,False
+GOOG,Communication Services,Interactive Media & Services,Technology,Computer Software: Programming Data Processing,Top 1000 US,False
+MSFT,Information Technology,Systems Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+AMZN,Consumer Discretionary,Broadline Retail,Consumer Discretionary,Catalog/Specialty Distribution,Top 1000 US,False
+SPCX,,,Technology,Computer Software: Programming Data Processing,Top 1000 US,False
+TSLA,Consumer Discretionary,Automobile Manufacturers,Industrials,Auto Manufacturing,Top 1000 US,False
+AVGO,Information Technology,Semiconductors,Technology,Semiconductors,Top 1000 US,False
+META,Communication Services,Interactive Media & Services,Technology,Computer Software: Programming Data Processing,Top 1000 US,False
+ANT,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+LLY,Health Care,Pharmaceuticals,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+BRK-A,,,,,Top 1000 US,False
+BRK-B,Financials,Multi-Sector Holdings,,,Top 1000 US,False
+WMT,Consumer Staples,Consumer Staples Merchandise Retail,Consumer Discretionary,Department/Specialty Retail Stores,Top 1000 US,False
+MU,Information Technology,Semiconductors,Technology,Semiconductors,Top 1000 US,False
+JPM,Financials,Diversified Banks,Finance,Major Banks,Top 1000 US,True
+AMD,Information Technology,Semiconductors,Technology,Semiconductors,Top 1000 US,False
+V,Financials,Transaction & Payment Processing Services,Consumer Discretionary,Business Services,Top 1000 US,False
+XOM,Energy,Integrated Oil & Gas,Energy,Integrated oil Companies,Top 1000 US,False
+JNJ,Health Care,Pharmaceuticals,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+MA,Financials,Transaction & Payment Processing Services,Consumer Discretionary,Business Services,Top 1000 US,False
+GOOGM,,,Technology,Computer Software: Programming Data Processing,Top 1000 US,False
+GOOGN,,,Technology,Computer Software: Programming Data Processing,Top 1000 US,False
+ABBV,Health Care,Biotechnology,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+COST,Consumer Staples,Consumer Staples Merchandise Retail,Consumer Discretionary,Department/Specialty Retail Stores,Top 1000 US,False
+PLTR,Information Technology,Application Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+CSCO,Information Technology,Communications Equipment,Telecommunications,Computer Communications Equipment,Top 1000 US,False
+CVX,Energy,Integrated Oil & Gas,Energy,Integrated oil Companies,Top 1000 US,False
+KO,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,Consumer Staples,Beverages (Production/Distribution),Top 1000 US,False
+PG,Consumer Staples,Personal Care Products,Consumer Discretionary,Package Goods/Cosmetics,Top 1000 US,False
+PANW,Information Technology,Systems Software,Technology,Computer peripheral equipment,Top 1000 US,False
+HD,Consumer Discretionary,Home Improvement Retail,Consumer Discretionary,RETAIL: Building Materials,Top 1000 US,False
+MRK,Health Care,Pharmaceuticals,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+GE,Industrials,Aerospace & Defense,Technology,Consumer Electronics/Appliances,Top 1000 US,False
+INTC,Information Technology,Semiconductors,Technology,Semiconductors,Top 1000 US,False
+BAC,Financials,Diversified Banks,Finance,Major Banks,Top 1000 US,True
+ORCL,Information Technology,Application Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+UNH,Health Care,Managed Health Care,Health Care,Medical Specialities,Top 1000 US,False
+PM,Consumer Staples,Tobacco,Health Care, Medicinal Chemicals and Botanical Products ,Top 1000 US,False
+CRWD,Information Technology,Systems Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+RTX,Industrials,Aerospace & Defense,Industrials,Aerospace,Top 1000 US,False
+AMAT,Information Technology,Semiconductor Materials & Equipment,Technology,Semiconductors,Top 1000 US,False
+CAT,Industrials,Construction Machinery & Heavy Transportation Equipment,Industrials,Construction/Ag Equipment/Trucks,Top 1000 US,False
+MS,Financials,Investment Banking & Brokerage,Finance,Investment Bankers/Brokers/Service,Top 1000 US,True
+TXN,Information Technology,Semiconductors,Technology,Semiconductors,Top 1000 US,False
+LRCX,Information Technology,Semiconductor Materials & Equipment,Technology,Industrial Machinery/Components,Top 1000 US,False
+IBM,Information Technology,IT Consulting & Other Services,Technology,Computer Manufacturing,Top 1000 US,False
+AMGN,Health Care,Biotechnology,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),Top 1000 US,False
+TMO,Health Care,Life Sciences Tools & Services,Industrials,Industrial Machinery/Components,Top 1000 US,False
+ANET,Information Technology,Communications Equipment,Telecommunications,Computer Communications Equipment,Top 1000 US,False
+NFLX,Communication Services,Movies & Entertainment,Consumer Discretionary,Consumer Electronics/Video Chains,Top 1000 US,False
+WFC,Financials,Diversified Banks,Finance,Major Banks,Top 1000 US,True
+GS,Financials,Investment Banking & Brokerage,Finance,Investment Bankers/Brokers/Service,Top 1000 US,True
+LIN,Materials,Industrial Gases,Basic Materials,Major Chemicals,Top 1000 US,False
+DELL,Information Technology,"Technology Hardware, Storage & Peripherals",Technology,Computer Manufacturing,Top 1000 US,False
+GEV,Industrials,Heavy Electrical Equipment,Technology,Consumer Electronics/Appliances,Top 1000 US,False
+DIS,Communication Services,Movies & Entertainment,Consumer Discretionary,Services-Misc. Amusement & Recreation,Top 1000 US,False
+CCZ,,,Telecommunications,Cable & Other Pay Television Services,Top 1000 US,False
+GILD,Health Care,Biotechnology,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),Top 1000 US,False
+AXP,Financials,Consumer Finance,Finance,Finance: Consumer Services,Top 1000 US,False
+APH,Information Technology,Electronic Components,Technology,Electrical Products,Top 1000 US,False
+KLAC,Information Technology,Semiconductor Materials & Equipment,Technology,Electronic Components,Top 1000 US,False
+MCD,Consumer Discretionary,Restaurants,Consumer Discretionary,Restaurants,Top 1000 US,False
+VZ,Communication Services,Integrated Telecommunication Services,Telecommunications,Telecommunications Equipment,Top 1000 US,False
+C,Financials,Diversified Banks,Finance,Major Banks,Top 1000 US,True
+PEP,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,Consumer Staples,Beverages (Production/Distribution),Top 1000 US,False
+WMB,Energy,Oil & Gas Storage & Transportation,Utilities,Natural Gas Distribution,Top 1000 US,False
+WELL,Real Estate,Health Care REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+NEE,Utilities,Multi-Utilities,Utilities,Electric Utilities: Central,Top 1000 US,True
+QCOM,Information Technology,Semiconductors,Technology,Radio And Television Broadcasting And Communications Equipment,Top 1000 US,False
+DE,Industrials,Agricultural & Farm Machinery,Industrials,Industrial Machinery/Components,Top 1000 US,False
+UNP,Industrials,Rail Transportation,Industrials,Railroads,Top 1000 US,False
+TMUS,Communication Services,Wireless Telecommunication Services,Telecommunications,Telecommunications Equipment,Top 1000 US,False
+BLK,Financials,Asset Management & Custody Banks,Finance,Investment Bankers/Brokers/Service,Top 1000 US,True
+ABT,Health Care,Health Care Equipment,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+ADI,Information Technology,Semiconductors,Technology,Semiconductors,Top 1000 US,False
+COP,Energy,Oil & Gas Exploration & Production,Energy,Integrated oil Companies,Top 1000 US,False
+PFE,Health Care,Pharmaceuticals,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+DHR,Health Care,Life Sciences Tools & Services,Industrials,Industrial Machinery/Components,Top 1000 US,False
+SCHW,Financials,Investment Banking & Brokerage,Finance,Investment Bankers/Brokers/Service,Top 1000 US,True
+T,Communication Services,Integrated Telecommunication Services,Telecommunications,Telecommunications Equipment,Top 1000 US,False
+TJX,Consumer Discretionary,Apparel Retail,Consumer Discretionary,Clothing/Shoe/Accessory Stores,Top 1000 US,False
+CRM,Information Technology,Application Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+ISRG,Health Care,Health Care Equipment,Health Care,Industrial Specialties,Top 1000 US,False
+LMT,Industrials,Aerospace & Defense,Industrials,Military/Government/Technical,Top 1000 US,False
+MRVL,Information Technology,Semiconductors,Technology,Semiconductors,Top 1000 US,False
+BA,Industrials,Aerospace & Defense,Industrials,Aerospace,Top 1000 US,False
+VRTX,Health Care,Biotechnology,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+NET,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+SPGI,Financials,Financial Exchanges & Data,Finance,Finance: Consumer Services,Top 1000 US,False
+LOW,Consumer Discretionary,Home Improvement Retail,Consumer Discretionary,RETAIL: Building Materials,Top 1000 US,False
+UBER,Industrials,Passenger Ground Transportation,Consumer Discretionary,Business Services,Top 1000 US,False
+APP,Communication Services,Advertising,Technology,Computer Software: Programming Data Processing,Top 1000 US,False
+PGR,Financials,Property & Casualty Insurance,Finance,Property-Casualty Insurers,Top 1000 US,True
+SNDK,Information Technology,"Technology Hardware, Storage & Peripherals",Technology,Electronic Components,Top 1000 US,False
+METAM,,,Technology,Computer Software: Programming Data Processing,Top 1000 US,False
+BMY,Health Care,Pharmaceuticals,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+TBB,,,Telecommunications,Telecommunications Equipment,Top 1000 US,False
+SCCO,,,Basic Materials,Metal Mining,Top 1000 US,False
+MO,Consumer Staples,Tobacco,Health Care, Medicinal Chemicals and Botanical Products ,Top 1000 US,False
+SBUX,Consumer Discretionary,Restaurants,Consumer Discretionary,Restaurants,Top 1000 US,False
+ADP,Industrials,Human Resource & Employment Services,Technology,EDP Services,Top 1000 US,False
+WDC,Information Technology,"Technology Hardware, Storage & Peripherals",Technology,Electronic Components,Top 1000 US,False
+MCK,Health Care,Health Care Distributors,Health Care,Other Pharmaceuticals,Top 1000 US,False
+PLD,Real Estate,Industrial REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+PH,Industrials,Industrial Machinery & Supplies & Components,Industrials,Metal Fabrications,Top 1000 US,False
+FTNT,Information Technology,Systems Software,Technology,Computer peripheral equipment,Top 1000 US,False
+SYK,Health Care,Health Care Equipment,Health Care,Medical/Dental Instruments,Top 1000 US,False
+NEM,Materials,Gold,Basic Materials,Precious Metals,Top 1000 US,False
+MDT,Health Care,Health Care Equipment,Health Care,Biotechnology: Electromedical & Electrotherapeutic Apparatus,Top 1000 US,False
+CME,Financials,Financial Exchanges & Data,Finance,Investment Bankers/Brokers/Service,Top 1000 US,False
+SO,Utilities,Electric Utilities,Utilities,Electric Utilities: Central,Top 1000 US,True
+BKNG,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",Consumer Discretionary,Transportation Services,Top 1000 US,False
+MAR,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",Consumer Discretionary,Hotels/Resorts,Top 1000 US,False
+CVS,Health Care,Health Care Services,Consumer Staples,Retail-Drug Stores and Proprietary Stores,Top 1000 US,False
+COF,Financials,Consumer Finance,Finance,Major Banks,Top 1000 US,False
+ABNB,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",Consumer Discretionary,Diversified Commercial Services,Top 1000 US,False
+REGN,Health Care,Biotechnology,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+GLW,Information Technology,Electronic Components,Industrials,Telecommunications Equipment,Top 1000 US,False
+PWR,Industrials,Construction & Engineering,Industrials,Engineering & Construction,Top 1000 US,False
+DUK,Utilities,Electric Utilities,Utilities,Power Generation,Top 1000 US,True
+MPC,Energy,Oil & Gas Refining & Marketing,Energy,Integrated oil Companies,Top 1000 US,False
+MRSH,Financials,Insurance Brokers,Finance,Specialty Insurers,Top 1000 US,True
+UPS,Industrials,Air Freight & Logistics,Industrials,Trucking Freight/Courier Services,Top 1000 US,False
+GD,Industrials,Aerospace & Defense,Industrials,Marine Transportation,Top 1000 US,False
+EQIX,Real Estate,Data Center REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+SNOW,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+BNY,Financials,Asset Management & Custody Banks,Finance,Major Banks,Top 1000 US,True
+MRNA,Health Care,Biotechnology,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),Top 1000 US,False
+VLO,Energy,Oil & Gas Refining & Marketing,Energy,Integrated oil Companies,Top 1000 US,False
+ICE,Financials,Financial Exchanges & Data,Finance,Investment Bankers/Brokers/Service,Top 1000 US,False
+MMM,Industrials,Industrial Conglomerates,Health Care,Medical/Dental Instruments,Top 1000 US,False
+PSX,Energy,Oil & Gas Refining & Marketing,Energy,Integrated oil Companies,Top 1000 US,False
+CSX,Industrials,Rail Transportation,Industrials,Railroads,Top 1000 US,False
+HCA,Health Care,Health Care Facilities,Health Care,Hospital/Nursing Management,Top 1000 US,False
+WM,Industrials,Environmental & Facilities Services,Utilities,Environmental Services,Top 1000 US,False
+MSI,Information Technology,Communications Equipment,Technology,Radio And Television Broadcasting And Communications Equipment,Top 1000 US,False
+BX,Financials,Asset Management & Custody Banks,Finance,Investment Managers,Top 1000 US,True
+EMR,Industrials,Electrical Components & Equipment,Technology,Consumer Electronics/Appliances,Top 1000 US,False
+CEG,Utilities,Electric Utilities,Utilities,Electric Utilities: Central,Top 1000 US,True
+HWM,Industrials,Aerospace & Defense,Industrials,Metal Fabrications,Top 1000 US,False
+NOW,Information Technology,Systems Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+RCL,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",Consumer Discretionary,Marine Transportation,Top 1000 US,False
+USB,Financials,Diversified Banks,Finance,Major Banks,Top 1000 US,True
+CMCSA,Communication Services,Cable & Satellite,Telecommunications,Cable & Other Pay Television Services,Top 1000 US,False
+ECL,Materials,Specialty Chemicals,Consumer Discretionary,Package Goods/Cosmetics,Top 1000 US,False
+SHW,Materials,Specialty Chemicals,Consumer Discretionary,RETAIL: Building Materials,Top 1000 US,False
+CTAS,Industrials,Diversified Support Services,Industrials,Garments and Clothing,Top 1000 US,False
+KKR,Financials,Asset Management & Custody Banks,Finance,Investment Managers,Top 1000 US,True
+MNST,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,Consumer Staples,Beverages (Production/Distribution),Top 1000 US,False
+PNC,Financials,Diversified Banks,Finance,Major Banks,Top 1000 US,True
+ADBE,Information Technology,Application Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+AMT,Real Estate,Telecom Tower REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+MDLZ,Consumer Staples,Packaged Foods & Meats,Consumer Staples,Packaged Foods,Top 1000 US,False
+CDNS,Information Technology,Application Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+ELV,Health Care,Managed Health Care,Health Care,Medical Specialities,Top 1000 US,False
+MCO,Financials,Financial Exchanges & Data,Finance,Finance: Consumer Services,Top 1000 US,False
+NOC,Industrials,Aerospace & Defense,Industrials,Industrial Machinery/Components,Top 1000 US,False
+TRV,Financials,Property & Casualty Insurance,Finance,Property-Casualty Insurers,Top 1000 US,True
+HLT,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",Consumer Discretionary,Hotels/Resorts,Top 1000 US,False
+SNPS,Information Technology,Application Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+ITW,Industrials,Industrial Machinery & Supplies & Components,Industrials,Industrial Machinery/Components,Top 1000 US,False
+TGT,Consumer Staples,Consumer Staples Merchandise Retail,Consumer Discretionary,Department/Specialty Retail Stores,Top 1000 US,False
+EPD,,,Utilities,Natural Gas Distribution,Top 1000 US,True
+VRT,Industrials,Electrical Components & Equipment,Technology,Industrial Machinery/Components,Top 1000 US,False
+CVNA,Consumer Discretionary,Automotive Retail,Consumer Discretionary,Retail-Auto Dealers and Gas Stations,Top 1000 US,False
+CL,Consumer Staples,Household Products,Consumer Discretionary,Package Goods/Cosmetics,Top 1000 US,False
+EOG,Energy,Oil & Gas Exploration & Production,Energy,Oil & Gas Production,Top 1000 US,False
+FCX,Materials,Copper,Basic Materials,Metal Mining,Top 1000 US,False
+DASH,Consumer Discretionary,Specialized Consumer Services,Consumer Discretionary,Business Services,Top 1000 US,False
+FDX,Industrials,Air Freight & Logistics,Consumer Discretionary,Air Freight/Delivery Services,Top 1000 US,False
+NSC,Industrials,Rail Transportation,Industrials,Railroads,Top 1000 US,False
+RSG,Industrials,Environmental & Facilities Services,Utilities,Environmental Services,Top 1000 US,False
+HON,Industrials,Industrial Conglomerates,Industrials,Aerospace,Top 1000 US,False
+SPG,Real Estate,Retail REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+AJG,Financials,Insurance Brokers,Finance,Specialty Insurers,Top 1000 US,True
+KMI,Energy,Oil & Gas Storage & Transportation,Utilities,Natural Gas Distribution,Top 1000 US,False
+APO,Financials,Asset Management & Custody Banks,Finance,Investment Managers,Top 1000 US,True
+ORLY,Consumer Discretionary,Automotive Retail,Consumer Discretionary,Auto & Home Supply Stores,Top 1000 US,False
+URI,Industrials,Trading Companies & Distributors,Consumer Discretionary,Diversified Commercial Services,Top 1000 US,False
+APD,Materials,Industrial Gases,Basic Materials,Major Chemicals,Top 1000 US,False
+INTU,Information Technology,Application Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+MPWR,Information Technology,Semiconductors,Technology,Semiconductors,Top 1000 US,False
+AON,Financials,Insurance Brokers,Finance,Specialty Insurers,Top 1000 US,True
+AEP,Utilities,Electric Utilities,Utilities,Electric Utilities: Central,Top 1000 US,True
+CI,Health Care,Health Care Services,Health Care,Medical Specialities,Top 1000 US,False
+DDOG,Information Technology,Application Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+GM,Consumer Discretionary,Automobile Manufacturers,Industrials,Auto Manufacturing,Top 1000 US,False
+BRKRP,,,Industrials,Biotechnology: Laboratory Analytical Instruments,Top 1000 US,False
+GWW,Industrials,Industrial Machinery & Supplies & Components,Industrials,Office Equipment/Supplies/Services,Top 1000 US,False
+KMB,Consumer Staples,Household Products,Consumer Discretionary,Containers/Packaging,Top 1000 US,False
+BE,Industrials,Electrical Components & Equipment,Energy,Industrial Machinery/Components,Top 1000 US,False
+COR,Health Care,Health Care Distributors,Health Care,Other Pharmaceuticals,Top 1000 US,False
+TDG,Industrials,Aerospace & Defense,Industrials,Military/Government/Technical,Top 1000 US,False
+LNG,,,Utilities,Oil/Gas Transmission,Top 1000 US,True
+ROST,Consumer Discretionary,Apparel Retail,Consumer Discretionary,Clothing/Shoe/Accessory Stores,Top 1000 US,False
+HOOD,Financials,Investment Banking & Brokerage,Finance,Investment Bankers/Brokers/Service,Top 1000 US,True
+ALL,Financials,Property & Casualty Insurance,Finance,Property-Casualty Insurers,Top 1000 US,True
+TRGP,Energy,Oil & Gas Storage & Transportation,Utilities,Natural Gas Distribution,Top 1000 US,False
+DLR,Real Estate,Data Center REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+BSX,Health Care,Health Care Equipment,Health Care,Medical/Dental Instruments,Top 1000 US,False
+HPE,Information Technology,"Technology Hardware, Storage & Peripherals",Technology,Retail: Computer Software & Peripheral Equipment,Top 1000 US,False
+CMI,Industrials,Construction Machinery & Heavy Transportation Equipment,Industrials,Industrial Machinery/Components,Top 1000 US,False
+PSA,Real Estate,Self-Storage REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+MET,Financials,Life & Health Insurance,Finance,Life Insurance,Top 1000 US,True
+CAH,Health Care,Health Care Distributors,Health Care,Other Pharmaceuticals,Top 1000 US,False
+NDAQ,Financials,Financial Exchanges & Data,Finance,Investment Bankers/Brokers/Service,Top 1000 US,False
+FAST,Industrials,Trading Companies & Distributors,Consumer Discretionary,RETAIL: Building Materials,Top 1000 US,False
+D,Utilities,Multi-Utilities,Utilities,Electric Utilities: Central,Top 1000 US,True
+AFL,Financials,Life & Health Insurance,Finance,Accident &Health Insurance,Top 1000 US,True
+EW,Health Care,Health Care Equipment,Health Care,Industrial Specialties,Top 1000 US,False
+PCAR,Industrials,Construction Machinery & Heavy Transportation Equipment,Industrials,Auto Manufacturing,Top 1000 US,False
+NUE,Materials,Steel,Industrials,Steel/Iron Ore,Top 1000 US,False
+BDX,Health Care,Health Care Equipment,Health Care,Medical/Dental Instruments,Top 1000 US,False
+SOMN,,,Utilities,Electric Utilities: Central,Top 1000 US,True
+MPLX,,,Energy,Natural Gas Distribution,Top 1000 US,True
+OKE,Energy,Oil & Gas Storage & Transportation,Utilities,Oil & Gas Production,Top 1000 US,False
+O,Real Estate,Retail REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+IDXX,Health Care,Health Care Equipment,Health Care,Biotechnology: In Vitro & In Vivo Diagnostic Substances,Top 1000 US,False
+AME,Industrials,Electrical Components & Equipment,Industrials,Industrial Machinery/Components,Top 1000 US,False
+LITE,Information Technology,Communications Equipment,Telecommunications,Telecommunications Equipment,Top 1000 US,False
+TFC,Financials,Diversified Banks,Finance,Major Banks,Top 1000 US,True
+DAL,Industrials,Passenger Airlines,Consumer Discretionary,Air Freight/Delivery Services,Top 1000 US,False
+OXY,Energy,Oil & Gas Exploration & Production,Energy,Oil & Gas Production,Top 1000 US,False
+HONA,Industrials,Aerospace & Defense,Industrials,Aerospace,Top 1000 US,False
+NKE,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",Consumer Discretionary,Shoe Manufacturing,Top 1000 US,False
+SRE,Utilities,Multi-Utilities,Utilities,Natural Gas Distribution,Top 1000 US,True
+COHR,Information Technology,Electronic Components,Technology,Electronic Components,Top 1000 US,False
+XEL,Utilities,Multi-Utilities,Utilities,Power Generation,Top 1000 US,True
+ETR,Utilities,Electric Utilities,Utilities,Electric Utilities: Central,Top 1000 US,True
+HUM,Health Care,Managed Health Care,Health Care,Medical Specialities,Top 1000 US,False
+KEYS,Information Technology,Electronic Equipment & Instruments,Industrials,Industrial Machinery/Components,Top 1000 US,False
+HEI,,,Industrials,Aerospace,Top 1000 US,False
+A,Health Care,Life Sciences Tools & Services,Industrials,Biotechnology: Laboratory Analytical Instruments,Top 1000 US,False
+AZO,Consumer Discretionary,Automotive Retail,Consumer Discretionary,Auto & Home Supply Stores,Top 1000 US,False
+VMRK,Real Estate,Multi-Family Residential REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+FANG,Energy,Oil & Gas Exploration & Production,Energy,Oil & Gas Production,Top 1000 US,False
+WAB,Industrials,Construction Machinery & Heavy Transportation Equipment,Industrials,Railroads,Top 1000 US,False
+MDLN,,,Health Care,Medical/Dental Instruments,Top 1000 US,False
+LHX,Industrials,Aerospace & Defense,Industrials,Industrial Machinery/Components,Top 1000 US,False
+KDP,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,Consumer Staples,Beverages (Production/Distribution),Top 1000 US,False
+ZS,,,Technology,EDP Services,Top 1000 US,False
+HBANL,,,Finance,Major Banks,Top 1000 US,True
+DVN,Energy,Oil & Gas Exploration & Production,Energy,Oil & Gas Production,Top 1000 US,False
+ADSK,Information Technology,Application Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+BKR,Energy,Oil & Gas Equipment & Services,Consumer Discretionary,Oil and Gas Field Machinery,Top 1000 US,False
+CMG,Consumer Discretionary,Restaurants,Consumer Discretionary,Restaurants,Top 1000 US,False
+PYPL,Financials,Transaction & Payment Processing Services,Industrials,Diversified Commercial Services,Top 1000 US,False
+ROP,Information Technology,Electronic Equipment & Instruments,Industrials,Industrial Machinery/Components,Top 1000 US,False
+EXC,Utilities,Electric Utilities,Utilities,Power Generation,Top 1000 US,True
+VYLR,Consumer Staples,Agricultural Products & Services,Consumer Staples,Farming/Seeds/Milling,Top 1000 US,False
+WAT,Health Care,Life Sciences Tools & Services,Industrials,Biotechnology: Laboratory Analytical Instruments,Top 1000 US,False
+XYZ,Financials,Transaction & Payment Processing Services,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+EBAY,Consumer Discretionary,Broadline Retail,Consumer Discretionary,Business Services,Top 1000 US,False
+VTR,Real Estate,Health Care REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+MSCI,Financials,Financial Exchanges & Data,Consumer Discretionary,Business Services,Top 1000 US,False
+TRI,,,Consumer Discretionary,Publishing,Top 1000 US,False
+ARES,Financials,Asset Management & Custody Banks,Finance,Investment Managers,Top 1000 US,True
+CARR,Industrials,Building Products,Industrials,Industrial Machinery/Components,Top 1000 US,False
+VIK,,,Consumer Discretionary,Marine Transportation,Top 1000 US,False
+BIIB,Health Care,Biotechnology,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),Top 1000 US,False
+UI,,,Technology,Radio And Television Broadcasting And Communications Equipment,Top 1000 US,False
+VST,Utilities,Electric Utilities,Utilities,Electric Utilities: Central,Top 1000 US,True
+F,Consumer Discretionary,Automobile Manufacturers,Industrials,Auto Manufacturing,Top 1000 US,False
+FITB,Financials,Regional Banks,Finance,Major Banks,Top 1000 US,True
+YUM,Consumer Discretionary,Restaurants,Consumer Discretionary,Restaurants,Top 1000 US,False
+ED,Utilities,Multi-Utilities,Utilities,Power Generation,Top 1000 US,True
+STT,Financials,Asset Management & Custody Banks,Finance,Major Banks,Top 1000 US,True
+ROK,Industrials,Electrical Components & Equipment,Industrials,Industrial Machinery/Components,Top 1000 US,False
+LYV,Communication Services,Movies & Entertainment,Consumer Discretionary,Services-Misc. Amusement & Recreation,Top 1000 US,False
+NTRA,,,Health Care,Medical Specialities,Top 1000 US,False
+BTSGU,,,Health Care,Medical/Nursing Services,Top 1000 US,False
+FIX,Industrials,Construction & Engineering,Industrials,Engineering & Construction,Top 1000 US,False
+AMP,Financials,Asset Management & Custody Banks,Finance,Investment Managers,Top 1000 US,True
+VEEV,Health Care,Health Care Technology,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+IQV,Health Care,Life Sciences Tools & Services,Health Care,Biotechnology: Commercial Physical & Biological Resarch,Top 1000 US,False
+TTWO,Communication Services,Interactive Home Entertainment,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+SE,,,Consumer Discretionary,Other Consumer Services,Top 1000 US,False
+RKT,,,Finance,Finance: Consumer Services,Top 1000 US,False
+EL,Consumer Staples,Personal Care Products,Consumer Discretionary,Package Goods/Cosmetics,Top 1000 US,False
+CIEN,Information Technology,Communications Equipment,Utilities,Telecommunications Equipment,Top 1000 US,False
+RPRX,,,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+AIG,Financials,Multi-line Insurance,Finance,Property-Casualty Insurers,Top 1000 US,True
+PAYX,Industrials,Human Resource & Employment Services,Industrials,Diversified Commercial Services,Top 1000 US,False
+PRU,Financials,Life & Health Insurance,Finance,Life Insurance,Top 1000 US,True
+RBLX,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+OKTA,Information Technology,Application Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+WDAY,Information Technology,Application Software,Technology,EDP Services,Top 1000 US,False
+SYY,Consumer Staples,Food Distributors,Consumer Discretionary,Food Distributors,Top 1000 US,False
+RVMD,,,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),Top 1000 US,False
+KR,Consumer Staples,Food Retail,Consumer Staples,Food Chains,Top 1000 US,False
+STRF,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+MLM,Materials,Construction Materials,Industrials,Mining & Quarrying of Nonmetallic Minerals (No Fuels),Top 1000 US,False
+TER,Information Technology,Semiconductor Materials & Equipment,Industrials,Electrical Products,Top 1000 US,False
+P,Information Technology,"Technology Hardware, Storage & Peripherals",Technology,Electronic Components,Top 1000 US,False
+STRC,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+CCL,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",Consumer Discretionary,Marine Transportation,Top 1000 US,False
+DHI,Consumer Discretionary,Homebuilding,Consumer Discretionary,Homebuilding,Top 1000 US,False
+WEC,Utilities,Electric Utilities,Utilities,Power Generation,Top 1000 US,True
+PCG,Utilities,Multi-Utilities,Utilities,Power Generation,Top 1000 US,True
+CBRE,Real Estate,Real Estate Services,Finance,Real Estate,Top 1000 US,False
+TKO,Communication Services,Movies & Entertainment,Consumer Discretionary,Services-Misc. Amusement & Recreation,Top 1000 US,False
+PEG,Utilities,Electric Utilities,Utilities,Power Generation,Top 1000 US,True
+ODFL,Industrials,Cargo Ground Transportation,Industrials,Trucking Freight/Courier Services,Top 1000 US,False
+ALAB,,,Technology,Semiconductors,Top 1000 US,False
+FOXA,Communication Services,Broadcasting,Industrials,Broadcasting,Top 1000 US,False
+RKLB,,,Industrials,Military/Government/Technical,Top 1000 US,False
+INSM,,,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+GEHC,Health Care,Health Care Equipment,Health Care,Medical Electronics,Top 1000 US,False
+VMC,Materials,Construction Materials,Industrials,Mining & Quarrying of Nonmetallic Minerals (No Fuels),Top 1000 US,False
+HBANM,,,Finance,Major Banks,Top 1000 US,True
+HBANZ,,,Finance,Major Banks,Top 1000 US,True
+MCHP,Information Technology,Semiconductors,Technology,Semiconductors,Top 1000 US,False
+SN,Consumer Discretionary,Household Appliances,Consumer Discretionary,Consumer Electronics/Appliances,Top 1000 US,False
+HIG,Financials,Property & Casualty Insurance,Finance,Property-Casualty Insurers,Top 1000 US,True
+HSY,Consumer Staples,Packaged Foods & Meats,Consumer Staples,Specialty Foods,Top 1000 US,False
+UAL,Industrials,Passenger Airlines,Consumer Discretionary,Air Freight/Delivery Services,Top 1000 US,False
+CCI,Real Estate,Telecom Tower REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+PPLC,,,Utilities,Electric Utilities: Central,Top 1000 US,True
+IBKR,Financials,Investment Banking & Brokerage,Finance,Investment Bankers/Brokers/Service,Top 1000 US,True
+SUNB,,,Consumer Discretionary,Diversified Commercial Services,Top 1000 US,False
+NTAP,Information Technology,"Technology Hardware, Storage & Peripherals",Technology,Electronic Components,Top 1000 US,False
+FOX,Communication Services,Broadcasting,Industrials,Broadcasting,Top 1000 US,False
+IR,Industrials,Industrial Machinery & Supplies & Components,Industrials,Industrial Machinery/Components,Top 1000 US,False
+EXR,Real Estate,Self-Storage REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+RMD,Health Care,Health Care Equipment,Health Care,Medical/Dental Instruments,Top 1000 US,False
+OXY.WS,,,Energy,Oil & Gas Production,Top 1000 US,False
+ILMN,Health Care,Life Sciences Tools & Services,Health Care,Medical Specialities,Top 1000 US,False
+SKYD,Communication Services,Movies & Entertainment,Industrials,Broadcasting,Top 1000 US,False
+EQT,Energy,Oil & Gas Exploration & Production,Energy,Oil & Gas Production,Top 1000 US,False
+CNC,Health Care,Managed Health Care,Health Care,Medical Specialities,Top 1000 US,False
+STLD,Materials,Steel,Industrials,Steel/Iron Ore,Top 1000 US,False
+ADM,Consumer Staples,Agricultural Products & Services,Consumer Staples,Packaged Foods,Top 1000 US,False
+ZTS,Health Care,Pharmaceuticals,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+AGNCN,,,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+IRM,Real Estate,Other Specialized REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+VG,,,Utilities,Oil/Gas Transmission,Top 1000 US,True
+AGNCO,,,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+AEE,Utilities,Multi-Utilities,Utilities,Power Generation,Top 1000 US,True
+TDY,Information Technology,Electronic Equipment & Instruments,Industrials,Industrial Machinery/Components,Top 1000 US,False
+MCHPP,,,Technology,Semiconductors,Top 1000 US,False
+HBANP,,,Finance,Major Banks,Top 1000 US,True
+CBRS,,,Technology,Semiconductors,Top 1000 US,False
+RJF,Financials,Investment Banking & Brokerage,Finance,Investment Bankers/Brokers/Service,Top 1000 US,True
+AWK,Utilities,Water Utilities,Utilities,Water Supply,Top 1000 US,True
+NTRS,Financials,Asset Management & Custody Banks,Finance,Major Banks,Top 1000 US,True
+AGNCP,,,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+FTS,,,Utilities,Electric Utilities: Central,Top 1000 US,True
+TW,,,Finance,Investment Bankers/Brokers/Service,Top 1000 US,True
+LH,Health Care,Health Care Services,Health Care,Medical Specialities,Top 1000 US,False
+CRWV,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+EME,Industrials,Construction & Engineering,Industrials,Engineering & Construction,Top 1000 US,False
+AGNCM,,,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+KHC,Consumer Staples,Packaged Foods & Meats,Consumer Staples,Packaged Foods,Top 1000 US,False
+EXPE,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",Consumer Discretionary,Transportation Services,Top 1000 US,False
+MSTR,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+CPNG,,,Consumer Discretionary,Catalog/Specialty Distribution,Top 1000 US,False
+MTB,Financials,Regional Banks,Finance,Major Banks,Top 1000 US,True
+OTIS,Industrials,Industrial Machinery & Supplies & Components,Technology,Consumer Electronics/Appliances,Top 1000 US,False
+TWLO,Information Technology,Systems Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+SMCIP,,,Technology,Computer Manufacturing,Top 1000 US,False
+CQP,,,Utilities,Oil/Gas Transmission,Top 1000 US,True
+CPAY,Financials,Transaction & Payment Processing Services,Consumer Discretionary,Business Services,Top 1000 US,False
+ATO,Utilities,Gas Utilities,Utilities,Oil/Gas Transmission,Top 1000 US,True
+AGNCZ,,,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+AGNCL,,,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+AXON,Industrials,Aerospace & Defense,Industrials,Ordnance And Accessories,Top 1000 US,False
+FISV,Financials,Transaction & Payment Processing Services,Consumer Discretionary,Business Services,Top 1000 US,False
+VRSN,Information Technology,Internet Services & Infrastructure,Technology,EDP Services,Top 1000 US,False
+DG,Consumer Staples,Consumer Staples Merchandise Retail,Consumer Discretionary,Department/Specialty Retail Stores,Top 1000 US,False
+VLTO,Industrials,Environmental & Facilities Services,Industrials,Electrical Products,Top 1000 US,False
+DGX,Health Care,Health Care Services,Health Care,Medical Specialities,Top 1000 US,False
+CTSH,Information Technology,IT Consulting & Other Services,Technology,EDP Services,Top 1000 US,False
+HBAN,Financials,Regional Banks,Finance,Major Banks,Top 1000 US,True
+DTE,Utilities,Multi-Utilities,Utilities,Electric Utilities: Central,Top 1000 US,True
+CINF,Financials,Property & Casualty Insurance,Finance,Property-Casualty Insurers,Top 1000 US,True
+WRB,Financials,Property & Casualty Insurance,Finance,Property-Casualty Insurers,Top 1000 US,True
+HPQ,Information Technology,"Technology Hardware, Storage & Peripherals",Technology,Computer Manufacturing,Top 1000 US,False
+DOV,Industrials,Industrial Machinery & Supplies & Components,Industrials,Industrial Machinery/Components,Top 1000 US,False
+ON,Information Technology,Semiconductors,Technology,Semiconductors,Top 1000 US,False
+CNP,Utilities,Multi-Utilities,Utilities,Electric Utilities: Central,Top 1000 US,True
+DRI,Consumer Discretionary,Restaurants,Consumer Discretionary,Restaurants,Top 1000 US,False
+DLTR,Consumer Staples,Consumer Staples Merchandise Retail,Consumer Discretionary,Department/Specialty Retail Stores,Top 1000 US,False
+FWONK,,,Industrials,Broadcasting,Top 1000 US,False
+PPG,Materials,Specialty Chemicals,Consumer Discretionary,Paints/Coatings,Top 1000 US,False
+ATI,Industrials,Aerospace & Defense,Industrials,Steel/Iron Ore,Top 1000 US,False
+FE,Utilities,Electric Utilities,Utilities,Electric Utilities: Central,Top 1000 US,True
+ECHO,Communication Services,Wireless Telecommunication Services,Consumer Discretionary,Telecommunications Equipment,Top 1000 US,False
+ES,Utilities,Electric Utilities,Utilities,Electric Utilities: Central,Top 1000 US,True
+SYM,,,Industrials,Industrial Machinery/Components,Top 1000 US,False
+VICI,Real Estate,Hotel & Resort REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+PPL,Utilities,Electric Utilities,Utilities,Electric Utilities: Central,Top 1000 US,True
+EXPD,Industrials,Air Freight & Logistics,Industrials,Integrated Freight & Logistics,Top 1000 US,False
+CHD,Consumer Staples,Household Products,Consumer Discretionary,Package Goods/Cosmetics,Top 1000 US,False
+ULTA,Consumer Discretionary,Other Specialty Retail,Consumer Discretionary,Other Specialty Stores,Top 1000 US,False
+DXCM,Health Care,Health Care Equipment,Health Care,Medical/Dental Instruments,Top 1000 US,False
+JBL,Information Technology,Electronic Manufacturing Services,Technology,Electrical Products,Top 1000 US,False
+FWONA,,,Industrials,Broadcasting,Top 1000 US,False
+ZM,,,Technology,Computer Software: Programming Data Processing,Top 1000 US,False
+CASY,Consumer Staples,Food Retail,Consumer Discretionary,Retail-Auto Dealers and Gas Stations,Top 1000 US,False
+HAL,Energy,Oil & Gas Equipment & Services,Energy,Oilfield Services/Equipment,Top 1000 US,False
+ENTG,Information Technology,Semiconductor Materials & Equipment,Industrials,Plastic Products,Top 1000 US,False
+TPR,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",Consumer Discretionary,Apparel,Top 1000 US,False
+COIN,Financials,Financial Exchanges & Data,Finance,Finance: Consumer Services,Top 1000 US,False
+CPRT,Industrials,Diversified Support Services,Consumer Discretionary,Retail-Auto Dealers and Gas Stations,Top 1000 US,False
+WST,Health Care,Health Care Supplies,Health Care,Medical/Dental Instruments,Top 1000 US,False
+Q,Information Technology,Semiconductor Materials & Equipment,Technology,Semiconductors,Top 1000 US,False
+STRD,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+GPN,Financials,Transaction & Payment Processing Services,Consumer Discretionary,Business Services,Top 1000 US,False
+VRSK,Industrials,Research & Consulting Services,Technology,EDP Services,Top 1000 US,False
+OMC,Communication Services,Advertising,Consumer Discretionary,Advertising,Top 1000 US,False
+CFG,Financials,Regional Banks,Finance,Major Banks,Top 1000 US,True
+BRO,Financials,Insurance Brokers,Finance,Specialty Insurers,Top 1000 US,True
+ARXS,,,Industrials,Military/Government/Technical,Top 1000 US,False
+RBRK,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+STE,Health Care,Health Care Equipment,Health Care,Industrial Specialties,Top 1000 US,False
+EIX,Utilities,Electric Utilities,Utilities,Electric Utilities: Central,Top 1000 US,True
+STRK,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+IOT,,,Technology,EDP Services,Top 1000 US,False
+STZ,Consumer Staples,Distillers & Vintners,Consumer Staples,Beverages (Production/Distribution),Top 1000 US,False
+USFD,Consumer Staples,Food Distributors,Consumer Discretionary,Food Distributors,Top 1000 US,False
+UTHR,Health Care,Biotechnology,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+HUBB,Industrials,Industrial Machinery & Supplies & Components,Technology,Electrical Products,Top 1000 US,False
+RL,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",Industrials,Garments and Clothing,Top 1000 US,False
+INCY,Health Care,Biotechnology,Health Care,Biotechnology: Commercial Physical & Biological Resarch,Top 1000 US,False
+ALNY,,,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+MKL,,,Finance,Property-Casualty Insurers,Top 1000 US,False
+PHM,Consumer Discretionary,Homebuilding,Consumer Discretionary,Homebuilding,Top 1000 US,False
+PFG,Financials,Life & Health Insurance,Finance,Accident &Health Insurance,Top 1000 US,True
+FCNCA,,,Finance,Major Banks,Top 1000 US,True
+LUV,Industrials,Passenger Airlines,Consumer Discretionary,Air Freight/Delivery Services,Top 1000 US,False
+XYL,Industrials,Industrial Machinery & Supplies & Components,Industrials,Fluid Controls,Top 1000 US,False
+GFS,,,Technology,Semiconductors,Top 1000 US,False
+VTRS,Health Care,Pharmaceuticals,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+XPO,Industrials,Cargo Ground Transportation,Consumer Discretionary,Transportation Services,Top 1000 US,False
+SMMT,,,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+GH,,,Health Care,Medical Specialities,Top 1000 US,False
+CDW,Information Technology,Technology Distributors,Consumer Discretionary,Catalog/Specialty Distribution,Top 1000 US,False
+WSM,Consumer Discretionary,Homefurnishing Retail,Consumer Discretionary,Home Furnishings,Top 1000 US,False
+RF,Financials,Regional Banks,Finance,Major Banks,Top 1000 US,True
+U,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+LVS,Consumer Discretionary,Casinos & Gaming,Consumer Discretionary,Hotels/Resorts,Top 1000 US,False
+FFIV,Information Technology,Communications Equipment,Telecommunications,Computer Communications Equipment,Top 1000 US,False
+TROW,Financials,Asset Management & Custody Banks,Finance,Investment Managers,Top 1000 US,True
+JBHT,Industrials,Cargo Ground Transportation,Industrials,Trucking Freight/Courier Services,Top 1000 US,False
+CMS,Utilities,Multi-Utilities,Utilities,Power Generation,Top 1000 US,True
+PKG,Materials,Paper & Plastic Packaging Products & Materials,Consumer Discretionary,Containers/Packaging,Top 1000 US,False
+RGLD,Materials,Gold,Industrials,Precious Metals,Top 1000 US,False
+L,Financials,Multi-line Insurance,Finance,Property-Casualty Insurers,Top 1000 US,True
+THC,Health Care,Health Care Facilities,Health Care,Hospital/Nursing Management,Top 1000 US,False
+BBY,Consumer Discretionary,Computer & Electronics Retail,Consumer Discretionary,Consumer Electronics/Video Chains,Top 1000 US,False
+AFRM,,,Finance,Finance: Consumer Services,Top 1000 US,False
+WWD,Industrials,Electrical Components & Equipment,Energy,Industrial Machinery/Components,Top 1000 US,False
+NRG,Utilities,Independent Power Producers & Energy Traders,Utilities,Electric Utilities: Central,Top 1000 US,True
+TSN,Consumer Staples,Packaged Foods & Meats,Consumer Staples,Meat/Poultry/Fish,Top 1000 US,False
+NI,Utilities,Multi-Utilities,Utilities,Power Generation,Top 1000 US,True
+CRDO,,,Technology,Semiconductors,Top 1000 US,False
+LPLA,,,Finance,Investment Bankers/Brokers/Service,Top 1000 US,True
+PTC,Information Technology,Application Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+RS,Materials,Steel,Industrials,Metal Fabrications,Top 1000 US,False
+IFF,Materials,Specialty Chemicals,Industrials,Major Chemicals,Top 1000 US,False
+DD,Industrials,Industrial Conglomerates,Industrials,Major Chemicals,Top 1000 US,False
+DOW,Materials,Commodity Chemicals,Industrials,Major Chemicals,Top 1000 US,False
+MDB,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+ITT,Industrials,Industrial Machinery & Supplies & Components,Industrials,Fluid Controls,Top 1000 US,False
+EFX,Industrials,Research & Consulting Services,Finance,Finance: Consumer Services,Top 1000 US,False
+SYF,Financials,Consumer Finance,Finance,Finance: Consumer Services,Top 1000 US,False
+TOST,Financials,Transaction & Payment Processing Services,Technology,EDP Services,Top 1000 US,False
+EVRG,Utilities,Electric Utilities,Utilities,Power Generation,Top 1000 US,True
+KEY,Financials,Regional Banks,Finance,Major Banks,Top 1000 US,True
+APG,Industrials,Construction & Engineering,Consumer Discretionary,Diversified Commercial Services,Top 1000 US,False
+LSCC,Information Technology,Semiconductors,Technology,Semiconductors,Top 1000 US,False
+BR,Industrials,Data Processing & Outsourced Services,Consumer Discretionary,Business Services,Top 1000 US,False
+FTV,Industrials,Industrial Machinery & Supplies & Components,Industrials,Industrial Machinery/Components,Top 1000 US,False
+ZBH,Health Care,Health Care Equipment,Health Care,Industrial Specialties,Top 1000 US,False
+FDXF,Industrials,Cargo Ground Transportation,Consumer Discretionary,Air Freight/Delivery Services,Top 1000 US,False
+EXE,Energy,Oil & Gas Exploration & Production,Energy,Oil & Gas Production,Top 1000 US,False
+AQNB,,,Utilities,Electric Utilities: Central,Top 1000 US,True
+SOJC,,,Utilities,Electric Utilities: Central,Top 1000 US,True
+TSCO,Consumer Discretionary,Other Specialty Retail,Consumer Discretionary,RETAIL: Building Materials,Top 1000 US,False
+SNX,Information Technology,Technology Distributors,Technology,Retail: Computer Software & Peripheral Equipment,Top 1000 US,False
+TPG,,,Finance,Investment Managers,Top 1000 US,False
+SWKS,Information Technology,Semiconductors,Technology,Semiconductors,Top 1000 US,False
+LNT,Utilities,Electric Utilities,Utilities,Power Generation,Top 1000 US,True
+MTSI,Information Technology,Semiconductors,Technology,Semiconductors,Top 1000 US,False
+FTAI,,,Industrials,Misc Corporate Leasing Services,Top 1000 US,False
+TPL,Energy,Oil & Gas Exploration & Production,Energy,Oil & Gas Production,Top 1000 US,False
+NDSN,Industrials,Industrial Machinery & Supplies & Components,Industrials,Industrial Machinery/Components,Top 1000 US,False
+RDDT,Communication Services,Interactive Media & Services,Technology,EDP Services,Top 1000 US,False
+LEN,Consumer Discretionary,Homebuilding,Consumer Discretionary,Homebuilding,Top 1000 US,False
+SOJD,,,Utilities,Electric Utilities: Central,Top 1000 US,True
+GEN,Information Technology,Systems Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+SNA,Industrials,Industrial Machinery & Supplies & Components,Consumer Discretionary,Industrial Machinery/Components,Top 1000 US,False
+PR,Energy,Oil & Gas Exploration & Production,Energy,Oil & Gas Production,Top 1000 US,False
+LEN.B,,,Consumer Discretionary,Homebuilding,Top 1000 US,False
+SBAC,Real Estate,Telecom Tower REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+SSNC,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+J,Industrials,Construction & Engineering,Industrials,Military/Government/Technical,Top 1000 US,False
+RIVN,,,Industrials,Auto Manufacturing,Top 1000 US,False
+GIS,Consumer Staples,Packaged Foods & Meats,Consumer Staples,Packaged Foods,Top 1000 US,False
+BG,Consumer Staples,Agricultural Products & Services,Consumer Staples,Packaged Foods,Top 1000 US,False
+H,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",Consumer Discretionary,Hotels/Resorts,Top 1000 US,False
+BEN,Financials,Asset Management & Custody Banks,Finance,Investment Managers,Top 1000 US,True
+BBIO,,,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+ESS,Real Estate,Multi-Family Residential REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+ROL,Industrials,Environmental & Facilities Services,Consumer Discretionary,Diversified Commercial Services,Top 1000 US,False
+KYMR,,,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),Top 1000 US,False
+PFGC,Consumer Staples,Food Distributors,Consumer Discretionary,Food Distributors,Top 1000 US,False
+CF,Materials,Fertilizers & Agricultural Chemicals,Industrials,Agricultural Chemicals,Top 1000 US,False
+MEDP,Health Care,Life Sciences Tools & Services,Health Care,Biotechnology: Commercial Physical & Biological Resarch,Top 1000 US,False
+HST,Real Estate,Hotel & Resort REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+IEX,Industrials,Industrial Machinery & Supplies & Components,Industrials,Fluid Controls,Top 1000 US,False
+SOFI,,,Finance,Finance: Consumer Services,Top 1000 US,False
+CW,Industrials,Aerospace & Defense,Technology,Industrial Machinery/Components,Top 1000 US,False
+NBIX,Health Care,Biotechnology,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),Top 1000 US,False
+WES,,,Utilities,Natural Gas Distribution,Top 1000 US,True
+RGA,Financials,Reinsurance,Finance,Life Insurance,Top 1000 US,True
+RVTY,Health Care,Health Care Equipment,Industrials,Biotechnology: Laboratory Analytical Instruments,Top 1000 US,False
+TLN,Utilities,Independent Power Producers & Energy Traders,Utilities,Electric Utilities: Central,Top 1000 US,True
+BALL,Materials,"Metal, Glass & Plastic Containers",Industrials,Containers/Packaging,Top 1000 US,False
+CHTR,Communication Services,Cable & Satellite,Telecommunications,Cable & Other Pay Television Services,Top 1000 US,False
+CRL,Health Care,Life Sciences Tools & Services,Health Care,Biotechnology: Commercial Physical & Biological Resarch,Top 1000 US,False
+LDOS,Industrials,Diversified Support Services,Technology,EDP Services,Top 1000 US,False
+CHRW,Industrials,Air Freight & Logistics,Industrials,Integrated Freight & Logistics,Top 1000 US,False
+WMG,Communication Services,Movies & Entertainment,Consumer Discretionary,Services-Misc. Amusement & Recreation,Top 1000 US,False
+SMCI,Information Technology,"Technology Hardware, Storage & Peripherals",Technology,Computer Manufacturing,Top 1000 US,False
+YUMC,,,Consumer Discretionary,Restaurants,Top 1000 US,False
+PAA,,,Energy,Natural Gas Distribution,Top 1000 US,True
+IP,Materials,Paper & Plastic Packaging Products & Materials,Basic Materials,Paper,Top 1000 US,False
+SOJE,,,Utilities,Electric Utilities: Central,Top 1000 US,True
+GPC,Consumer Discretionary,Distributors,Consumer Discretionary,Automotive Aftermarket,Top 1000 US,False
+KIM,Real Estate,Retail REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+EXEL,Health Care,Biotechnology,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),Top 1000 US,False
+MAS,Industrials,Building Products,Industrials,Industrial Specialties,Top 1000 US,False
+TYL,Information Technology,Application Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+ULS,Industrials,Research & Consulting Services,Health Care,Precision Instruments,Top 1000 US,False
+RBC,Industrials,Industrial Machinery & Supplies & Components,Industrials,Metal Fabrications,Top 1000 US,False
+JLL,Real Estate,Real Estate Services,Finance,Real Estate,Top 1000 US,False
+EWBC,Financials,Regional Banks,Finance,Major Banks,Top 1000 US,True
+FSLR,Information Technology,Semiconductors,Technology,Semiconductors,Top 1000 US,False
+WCC,Industrials,Trading Companies & Distributors,Consumer Discretionary,Telecommunications Equipment,Top 1000 US,False
+SWK,Industrials,Industrial Machinery & Supplies & Components,Consumer Discretionary,Industrial Machinery/Components,Top 1000 US,False
+ALLE,Industrials,Building Products,Consumer Discretionary,Diversified Commercial Services,Top 1000 US,False
+CSL,Industrials,Industrial Conglomerates,Industrials,Specialty Chemicals,Top 1000 US,False
+IONQ,,,Technology,EDP Services,Top 1000 US,False
+ARMK,Consumer Discretionary,Distributors,Consumer Discretionary,Restaurants,Top 1000 US,False
+CRS,Industrials,Industrial Machinery & Supplies & Components,Industrials,Steel/Iron Ore,Top 1000 US,False
+INVH,Real Estate,Single-Family Residential REITs,Finance,Real Estate,Top 1000 US,True
+OWL,,,Finance,Investment Managers,Top 1000 US,False
+DUKB,,,Utilities,Power Generation,Top 1000 US,True
+LAMR,Real Estate,Other Specialized REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+SAIL,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+CACI,Industrials,Diversified Support Services,Technology,EDP Services,Top 1000 US,False
+DINO,Energy,Oil & Gas Refining & Marketing,Energy,Natural Gas Distribution,Top 1000 US,False
+HAS,Consumer Discretionary,Leisure Products,Consumer Discretionary,Recreational Games/Products/Toys,Top 1000 US,False
+GKOS,Health Care,Health Care Equipment,Health Care,Medical/Dental Instruments,Top 1000 US,False
+NWS,Communication Services,Publishing,Consumer Discretionary,Newspapers/Magazines,Top 1000 US,False
+CLH,Industrials,Environmental & Facilities Services,Industrials,Environmental Services,Top 1000 US,False
+ZBRA,Information Technology,Electronic Equipment & Instruments,Industrials,Industrial Machinery/Components,Top 1000 US,False
+MTZ,Industrials,Construction & Engineering,Industrials,Water Sewer Pipeline Comm & Power Line Construction,Top 1000 US,False
+NTSK,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+TME,,,Consumer Discretionary,Broadcasting,Top 1000 US,False
+CRBG,Financials,Asset Management & Custody Banks,Finance,Life Insurance,Top 1000 US,True
+AIZ,Financials,Multi-line Insurance,Finance,Property-Casualty Insurers,Top 1000 US,True
+VNOM,Energy,Oil & Gas Storage & Transportation,Energy,Oil & Gas Production,Top 1000 US,False
+APA,Energy,Oil & Gas Exploration & Production,Energy,Oil & Gas Production,Top 1000 US,False
+WPC,Real Estate,Diversified REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+MKSI,Information Technology,Semiconductor Materials & Equipment,Industrials,Industrial Machinery/Components,Top 1000 US,False
+SGI,Consumer Discretionary,Home Furnishings,Consumer Discretionary,Home Furnishings,Top 1000 US,False
+WY,Real Estate,Timber REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+NVR,Consumer Discretionary,Homebuilding,Consumer Discretionary,Homebuilding,Top 1000 US,False
+SKYD.WS,,,Industrials,Broadcasting,Top 1000 US,False
+QNT,,,Technology,EDP Services,Top 1000 US,False
+MANH,Information Technology,Application Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+FROG,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+COKE,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,Consumer Staples,Beverages (Production/Distribution),Top 1000 US,False
+MAIR,,,Industrials,Pollution Control Equipment,Top 1000 US,False
+PS,,,Finance,Investment Managers,Top 1000 US,False
+CG,Financials,Asset Management & Custody Banks,Finance,Investment Managers,Top 1000 US,True
+AKAM,Information Technology,Internet Services & Infrastructure,Consumer Discretionary,Business Services,Top 1000 US,False
+TRU,Industrials,Research & Consulting Services,Finance,Finance: Consumer Services,Top 1000 US,False
+LECO,Industrials,Industrial Machinery & Supplies & Components,Industrials,Industrial Machinery/Components,Top 1000 US,False
+SUI,Real Estate,Single-Family Residential REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+BURL,Consumer Discretionary,Apparel Retail,Consumer Discretionary,Department/Specialty Retail Stores,Top 1000 US,False
+SOLV,Health Care,Health Care Technology,Health Care,Medical/Dental Instruments,Top 1000 US,False
+OHI,Real Estate,Health Care REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+DT,Information Technology,Application Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+EQH,Financials,Diversified Financial Services,Finance,Specialty Insurers,Top 1000 US,False
+DOCU,Information Technology,Application Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+APOS,,,Finance,Investment Managers,Top 1000 US,False
+SITM,Information Technology,Semiconductors,Technology,Semiconductors,Top 1000 US,False
+PNFP,Financials,Regional Banks,Finance,Major Banks,Top 1000 US,True
+SJM,Consumer Staples,Packaged Foods & Meats,Consumer Staples,Packaged Foods,Top 1000 US,False
+FICO,Information Technology,Application Software,Consumer Discretionary,Business Services,Top 1000 US,False
+TXT,Industrials,Aerospace & Defense,Industrials,Aerospace,Top 1000 US,False
+DOC,Real Estate,Health Care REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+AHR,Real Estate,Health Care REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+LOGI,,,Technology,Computer peripheral equipment,Top 1000 US,False
+PAG,Consumer Discretionary,Automotive Retail,Consumer Discretionary,Retail-Auto Dealers and Gas Stations,Top 1000 US,False
+AVY,Materials,Paper & Plastic Packaging Products & Materials,Consumer Discretionary,Containers/Packaging,Top 1000 US,False
+NLY,Financials,Mortgage REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+NWSA,Communication Services,Publishing,Consumer Discretionary,Newspapers/Magazines,Top 1000 US,False
+GNRC,Industrials,Heavy Electrical Equipment,Consumer Discretionary,Metal Fabrications,Top 1000 US,False
+ARCC,,,Finance,Finance: Consumer Services,Top 1000 US,False
+VLYPN,,,Finance,Major Banks,Top 1000 US,True
+RPM,Materials,Specialty Chemicals,Consumer Discretionary,Paints/Coatings,Top 1000 US,False
+REG,Real Estate,Retail REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+KKRS,,,Finance,Investment Managers,Top 1000 US,False
+ELAN,Health Care,Pharmaceuticals,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+CHYM,Financials,Consumer Finance,Finance,Finance: Consumer Services,Top 1000 US,False
+MAA,Real Estate,Multi-Family Residential REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+CLX,Consumer Staples,Household Products,Consumer Discretionary,Specialty Chemicals,Top 1000 US,False
+W,,,Consumer Discretionary,Catalog/Specialty Distribution,Top 1000 US,False
+FIS,Financials,Transaction & Payment Processing Services,Consumer Discretionary,Business Services,Top 1000 US,False
+CART,Consumer Staples,Food Retail,Consumer Discretionary,Business Services,Top 1000 US,False
+BAX,Health Care,Health Care Equipment,Health Care,Medical/Dental Instruments,Top 1000 US,False
+CDE,Materials,Gold,Basic Materials,Precious Metals,Top 1000 US,False
+WTRG,Utilities,Water Utilities,Utilities,Water Supply,Top 1000 US,True
+BTSG,Health Care,Health Care Services,Health Care,Medical/Nursing Services,Top 1000 US,False
+VLYPP,,,Finance,Major Banks,Top 1000 US,True
+CCK,Materials,Paper & Plastic Packaging Products & Materials,Industrials,Containers/Packaging,Top 1000 US,False
+CR,Industrials,Industrial Machinery & Supplies & Components,Industrials,Metal Fabrications,Top 1000 US,False
+TOL,Consumer Discretionary,Homebuilding,Consumer Discretionary,Homebuilding,Top 1000 US,False
+BEPC,,,Utilities,Electric Utilities: Central,Top 1000 US,True
+WSO,Industrials,Trading Companies & Distributors,Consumer Discretionary,Industrial Machinery/Components,Top 1000 US,False
+CSGP,Real Estate,Real Estate Services,Finance,Real Estate,Top 1000 US,False
+EHC,Health Care,Health Care Facilities,Health Care,Hospital/Nursing Management,Top 1000 US,False
+MKC.V,,,Consumer Staples,Packaged Foods,Top 1000 US,False
+MKC,Consumer Staples,Packaged Foods & Meats,Consumer Staples,Packaged Foods,Top 1000 US,False
+NTNX,Information Technology,Systems Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+CET,,,Finance,Finance/Investors Services,Top 1000 US,False
+BMRN,Health Care,Biotechnology,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+IVZ,Financials,Asset Management & Custody Banks,Finance,Investment Managers,Top 1000 US,True
+BSY,Information Technology,Application Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+GME,Consumer Discretionary,Computer & Electronics Retail,Consumer Discretionary,Electronics Distribution,Top 1000 US,False
+TXRH,Consumer Discretionary,Restaurants,Consumer Discretionary,Restaurants,Top 1000 US,False
+VLYPO,,,Finance,Major Banks,Top 1000 US,True
+CNA,,,Finance,Property-Casualty Insurers,Top 1000 US,False
+SEIC,Financials,Asset Management & Custody Banks,Finance,Investment Bankers/Brokers/Service,Top 1000 US,True
+BJ,Consumer Staples,Consumer Staples Merchandise Retail,Consumer Discretionary,Department/Specialty Retail Stores,Top 1000 US,False
+AFG,Financials,Multi-line Insurance,Finance,Property-Casualty Insurers,Top 1000 US,True
+UNM,Financials,Life & Health Insurance,Finance,Accident &Health Insurance,Top 1000 US,True
+PEN,Health Care,Health Care Equipment,Health Care,Medical/Dental Instruments,Top 1000 US,False
+ERIE,Financials,Insurance Brokers,Finance,Specialty Insurers,Top 1000 US,True
+QXO,,,Consumer Discretionary,RETAIL: Building Materials,Top 1000 US,False
+PNW,Utilities,Multi-Utilities,Utilities,Electric Utilities: Central,Top 1000 US,True
+TEM,,,Technology,Computer Software: Programming Data Processing,Top 1000 US,False
+RTO,,,Consumer Discretionary,Other Consumer Services,Top 1000 US,False
+DTM,Energy,Oil & Gas Storage & Transportation,Utilities,Natural Gas Distribution,Top 1000 US,False
+GWRE,Information Technology,Application Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+TRMB,Information Technology,Application Software,Industrials,Industrial Machinery/Components,Top 1000 US,False
+WTS,Industrials,Building Products,Industrials,Metal Fabrications,Top 1000 US,False
+LII,Industrials,Building Products,Industrials,Industrial Machinery/Components,Top 1000 US,False
+PINS,Communication Services,Interactive Home Entertainment,Technology,Computer Software: Programming Data Processing,Top 1000 US,False
+ELS,Real Estate,Single-Family Residential REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+RYAN,Financials,Insurance Brokers,Finance,Specialty Insurers,Top 1000 US,True
+DKS,Consumer Discretionary,Other Specialty Retail,Consumer Discretionary,Other Specialty Stores,Top 1000 US,False
+HII,Industrials,Aerospace & Defense,Industrials,Marine Transportation,Top 1000 US,False
+AMH,Real Estate,Single-Family Residential REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+SLMBP,,,Finance,Finance: Consumer Services,Top 1000 US,False
+PCOR,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+ASTS,,,Consumer Discretionary,Telecommunications Equipment,Top 1000 US,False
+BWXT,Industrials,Aerospace & Defense,Industrials,Industrial Machinery/Components,Top 1000 US,False
+JKHY,Financials,Transaction & Payment Processing Services,Technology,EDP Services,Top 1000 US,False
+JAN,,,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+GDDY,Information Technology,Internet Services & Infrastructure,Technology,EDP Services,Top 1000 US,False
+RRC,Energy,Oil & Gas Exploration & Production,Energy,Oil & Gas Production,Top 1000 US,False
+UDR,Real Estate,Multi-Family Residential REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+DPZ,Consumer Discretionary,Restaurants,Consumer Discretionary,Food Distributors,Top 1000 US,False
+MLI,Industrials,Industrial Machinery & Supplies & Components,Industrials,Metal Fabrications,Top 1000 US,False
+CRCL,,,Finance,Finance: Consumer Services,Top 1000 US,False
+IT,Information Technology,IT Consulting & Other Services,Consumer Discretionary,Other Consumer Services,Top 1000 US,False
+GGG,Industrials,Industrial Machinery & Supplies & Components,Industrials,Fluid Controls,Top 1000 US,False
+BAH,Industrials,Research & Consulting Services,Consumer Discretionary,Professional Services,Top 1000 US,False
+GL,Financials,Life & Health Insurance,Finance,Life Insurance,Top 1000 US,True
+R,Industrials,Cargo Ground Transportation,Consumer Discretionary,Rental/Leasing Companies,Top 1000 US,False
+AR,Energy,Oil & Gas Exploration & Production,Energy,Oil & Gas Production,Top 1000 US,False
+NXT,Industrials,Electrical Components & Equipment,Technology,Semiconductors,Top 1000 US,False
+EVR,Financials,Investment Banking & Brokerage,Finance,Investment Managers,Top 1000 US,True
+NYT,Communication Services,Publishing,Consumer Discretionary,Newspapers/Magazines,Top 1000 US,False
+FNF,Financials,Property & Casualty Insurance,Finance,Specialty Insurers,Top 1000 US,True
+SREA,,,Utilities,Natural Gas Distribution,Top 1000 US,True
+FDS,Financials,Financial Exchanges & Data,Technology,Computer Software: Programming Data Processing,Top 1000 US,False
+FIVE,Consumer Discretionary,Other Specialty Retail,Consumer Discretionary,Department/Specialty Retail Stores,Top 1000 US,False
+RRX,Industrials,Electrical Components & Equipment,Industrials,Industrial Machinery/Components,Top 1000 US,False
+SOLS,Materials,Specialty Chemicals,Industrials,Major Chemicals,Top 1000 US,False
+SIRI,Communication Services,Broadcasting,Consumer Discretionary,Broadcasting,Top 1000 US,False
+PAYC,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+GSAT,,,Consumer Discretionary,Telecommunications Equipment,Top 1000 US,False
+LTH,,,Consumer Discretionary,Hotels/Resorts,Top 1000 US,False
+HZN,Utilities,Multi-Utilities,Utilities,Electric Utilities: Central,Top 1000 US,True
+FLS,Industrials,Industrial Machinery & Supplies & Components,Industrials,Fluid Controls,Top 1000 US,False
+AIT,Industrials,Trading Companies & Distributors,Consumer Discretionary,Industrial Specialties,Top 1000 US,False
+RGEN,Health Care,Biotechnology,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),Top 1000 US,False
+HALO,Health Care,Biotechnology,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),Top 1000 US,False
+ALLY,Financials,Consumer Finance,Finance,Major Banks,Top 1000 US,False
+COO,Health Care,Health Care Supplies,Health Care,Ophthalmic Goods,Top 1000 US,False
+MOH,Health Care,Managed Health Care,Health Care,Medical Specialities,Top 1000 US,False
+ENSG,Health Care,Health Care Facilities,Health Care,Hospital/Nursing Management,Top 1000 US,False
+MOG.B,,,Industrials,Military/Government/Technical,Top 1000 US,False
+ALGN,Health Care,Health Care Supplies,Health Care,Industrial Specialties,Top 1000 US,False
+GLPI,Real Estate,Other Specialized REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+UHAL,,,Consumer Discretionary,Rental/Leasing Companies,Top 1000 US,False
+ALSN,Industrials,Construction Machinery & Heavy Transportation Equipment,Consumer Discretionary,Auto Parts:O.E.M.,Top 1000 US,False
+PRAX,,,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+DECK,Consumer Discretionary,Footwear,Consumer Discretionary,Shoe Manufacturing,Top 1000 US,False
+ACM,Industrials,Construction & Engineering,Consumer Discretionary,Military/Government/Technical,Top 1000 US,False
+OGE,Utilities,Multi-Utilities,Utilities,Electric Utilities: Central,Top 1000 US,True
+HRL,Consumer Staples,Packaged Foods & Meats,Consumer Staples,Meat/Poultry/Fish,Top 1000 US,False
+DCI,Industrials,Industrial Machinery & Supplies & Components,Industrials,Pollution Control Equipment,Top 1000 US,False
+SATA,,,Finance,Finance: Consumer Services,Top 1000 US,False
+TGTX,,,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+SATS,,,Finance,Finance: Consumer Services,Top 1000 US,False
+SMTC,Information Technology,Semiconductors,Technology,Semiconductors,Top 1000 US,False
+KRYS,Health Care,Biotechnology,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),Top 1000 US,False
+KNX,Industrials,Cargo Ground Transportation,Industrials,Trucking Freight/Courier Services,Top 1000 US,False
+EGP,Real Estate,Industrial REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+MDGL,,,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+BWA,Consumer Discretionary,Automotive Parts & Equipment,Consumer Discretionary,Auto Parts:O.E.M.,Top 1000 US,False
+VSAT,,,Consumer Discretionary,Telecommunications Equipment,Top 1000 US,False
+LLYVK,,,Consumer Discretionary,Services-Misc. Amusement & Recreation,Top 1000 US,False
+LFUS,Information Technology,Electronic Components,Energy,Electrical Products,Top 1000 US,False
+DVA,Health Care,Health Care Services,Health Care,Misc Health and Biotechnology Services,Top 1000 US,False
+LLYVA,,,Consumer Discretionary,Services-Misc. Amusement & Recreation,Top 1000 US,False
+UHS,Health Care,Health Care Facilities,Health Care,Hospital/Nursing Management,Top 1000 US,False
+ALB,Materials,Specialty Chemicals,Industrials,Major Chemicals,Top 1000 US,False
+AGNC,Financials,Mortgage REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+FHN,Financials,Regional Banks,Finance,Major Banks,Top 1000 US,True
+BXP,Real Estate,Office REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+TTC,Industrials,Agricultural & Farm Machinery,Consumer Discretionary,Tools/Hardware,Top 1000 US,False
+AM,Energy,Oil & Gas Storage & Transportation,Utilities,Natural Gas Distribution,Top 1000 US,False
+SF,Financials,Investment Banking & Brokerage,Finance,Investment Bankers/Brokers/Service,Top 1000 US,True
+CUBE,Real Estate,Industrial REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+SCI,Consumer Discretionary,Specialized Consumer Services,Consumer Discretionary,Other Consumer Services,Top 1000 US,False
+ONTO,Information Technology,Semiconductor Materials & Equipment,Industrials,Industrial Machinery/Components,Top 1000 US,False
+AVTR,Health Care,Life Sciences Tools & Services,Industrials,Biotechnology: Laboratory Analytical Instruments,Top 1000 US,False
+STRL,Industrials,Construction & Engineering,Industrials,Military/Government/Technical,Top 1000 US,False
+AMG,Financials,Asset Management & Custody Banks,Finance,Investment Managers,Top 1000 US,True
+AYI,Industrials,Electrical Components & Equipment,Consumer Discretionary,Building Products,Top 1000 US,False
+BIO,Health Care,Life Sciences Tools & Services,Industrials,Biotechnology: Laboratory Analytical Instruments,Top 1000 US,False
+SYRE,,,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+CPT,Real Estate,Multi-Family Residential REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+DOCN,Information Technology,Internet Services & Infrastructure,Technology,Computer Software: Programming Data Processing,Top 1000 US,False
+CTRE,Real Estate,Health Care REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+JEF,Financials,Multi-Sector Holdings,Finance,Investment Bankers/Brokers/Service,Top 1000 US,False
+AA,Materials,Aluminum,Industrials,Aluminum,Top 1000 US,False
+SARO,Industrials,Aerospace & Defense,Industrials,Aerospace,Top 1000 US,False
+UHAL.B,,,Consumer Discretionary,Rental/Leasing Companies,Top 1000 US,False
+GMED,Health Care,Health Care Equipment,Health Care,Medical/Dental Instruments,Top 1000 US,False
+WTFC,Financials,Regional Banks,Finance,Major Banks,Top 1000 US,True
+SNAP,,,Technology,Computer Software: Programming Data Processing,Top 1000 US,False
+FRT,Real Estate,Retail REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+RHP,,,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+HLI,Financials,Investment Banking & Brokerage,Finance,Investment Managers,Top 1000 US,True
+MTCH,,,Technology,Computer Software: Programming Data Processing,Top 1000 US,False
+AEIS,Information Technology,Semiconductor Materials & Equipment,Technology,Industrial Machinery/Components,Top 1000 US,False
+TTEK,Industrials,Construction & Engineering,Consumer Discretionary,Military/Government/Technical,Top 1000 US,False
+FIG,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+PCTY,Industrials,Human Resource & Employment Services,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+SAIA,Industrials,Cargo Ground Transportation,Industrials,Trucking Freight/Courier Services,Top 1000 US,False
+HNGE,,,Technology,EDP Services,Top 1000 US,False
+ORI,Financials,Property & Casualty Insurance,Finance,Property-Casualty Insurers,Top 1000 US,True
+UMBF,Financials,Regional Banks,Finance,Major Banks,Top 1000 US,True
+KNTK,,,Utilities,Natural Gas Distribution,Top 1000 US,True
+OC,Industrials,Building Products,Industrials,Industrial Machinery/Components,Top 1000 US,False
+BRKR,Health Care,Health Care Equipment,Industrials,Biotechnology: Laboratory Analytical Instruments,Top 1000 US,False
+ADC,Real Estate,Retail REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+HUBS,Information Technology,Application Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+PTGX,,,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+BRX,Real Estate,Retail REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+SSB,Financials,Regional Banks,Finance,Major Banks,Top 1000 US,True
+ZETA,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+HSIC,Health Care,Health Care Distributors,Health Care,Medical Specialities,Top 1000 US,False
+ARW,Information Technology,Technology Distributors,Technology,Electronic Components,Top 1000 US,False
+VIRT,,,Finance,Investment Bankers/Brokers/Service,Top 1000 US,True
+S,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+LEVI,,,Consumer Discretionary,Apparel,Top 1000 US,False
+PODD,Health Care,Health Care Equipment,Health Care,Medical/Dental Instruments,Top 1000 US,False
+KNSL,Financials,Property & Casualty Insurance,Finance,Property-Casualty Insurers,Top 1000 US,True
+MUSA,Consumer Discretionary,Automotive Retail,Consumer Discretionary,Retail-Auto Dealers and Gas Stations,Top 1000 US,False
+GTLB,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+ATR,Materials,"Metal, Glass & Plastic Containers",Industrials,Plastic Products,Top 1000 US,False
+RMBS,Information Technology,Semiconductors,Technology,Semiconductors,Top 1000 US,False
+AMKR,Information Technology,Semiconductors,Technology,Semiconductors,Top 1000 US,False
+BPOP,,,Finance,Major Banks,Top 1000 US,True
+WMS,Industrials,Building Products,Consumer Discretionary,Containers/Packaging,Top 1000 US,False
+AOS,Industrials,Building Products,Consumer Discretionary,Consumer Electronics/Appliances,Top 1000 US,False
+DKNG,,,Consumer Discretionary,Services-Misc. Amusement & Recreation,Top 1000 US,False
+EAT,Consumer Discretionary,Restaurants,Consumer Discretionary,Restaurants,Top 1000 US,False
+VOYA,Financials,Multi-Sector Holdings,Finance,Life Insurance,Top 1000 US,False
+CYTK,Health Care,Biotechnology,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+NCLH,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",Consumer Discretionary,Marine Transportation,Top 1000 US,False
+ENJ,,,Utilities,Power Generation,Top 1000 US,True
+SANM,Information Technology,Electronic Manufacturing Services,Technology,Electrical Products,Top 1000 US,False
+ONB,Financials,Regional Banks,Finance,Major Banks,Top 1000 US,True
+MHK,,,Consumer Discretionary,Home Furnishings,Top 1000 US,False
+ZION,Financials,Regional Banks,Finance,Major Banks,Top 1000 US,True
+CGNX,Information Technology,Electronic Equipment & Instruments,Industrials,Industrial Machinery/Components,Top 1000 US,False
+MORN,Financials,Financial Exchanges & Data,Finance,Investment Managers,Top 1000 US,False
+HL,Materials,Silver,Industrials,Mining & Quarrying of Nonmetallic Minerals (No Fuels),Top 1000 US,False
+CBC,,,Finance,Major Banks,Top 1000 US,True
+EAI,,,Utilities,Electric Utilities: Central,Top 1000 US,True
+PRI,Financials,Life & Health Insurance,Finance,Life Insurance,Top 1000 US,True
+JXN,,,Finance,Life Insurance,Top 1000 US,True
+OSK,Industrials,Construction Machinery & Heavy Transportation Equipment,Industrials,Auto Manufacturing,Top 1000 US,False
+ONBPO,,,Finance,Major Banks,Top 1000 US,True
+ESTC,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+ONBPP,,,Finance,Major Banks,Top 1000 US,True
+IDA,Utilities,Electric Utilities,Utilities,Electric Utilities: Central,Top 1000 US,True
+EMP,,,Utilities,Electric Utilities: Central,Top 1000 US,True
+QLYS,Information Technology,Systems Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+EPAM,,,Technology,EDP Services,Top 1000 US,False
+PRMB,,,Consumer Staples,Beverages (Production/Distribution),Top 1000 US,False
+MGM,Consumer Discretionary,Casinos & Gaming,Consumer Discretionary,Hotels/Resorts,Top 1000 US,False
+VMI,Industrials,Industrial Machinery & Supplies & Components,Industrials,Metal Fabrications,Top 1000 US,False
+RAL,,,Industrials,Industrial Machinery/Components,Top 1000 US,False
+CELH,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,Consumer Staples,Beverages (Production/Distribution),Top 1000 US,False
+WYNN,Consumer Discretionary,Casinos & Gaming,Consumer Discretionary,Hotels/Resorts,Top 1000 US,False
+PCVX,,,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),Top 1000 US,False
+COMP,,,Finance,Real Estate,Top 1000 US,False
+RYTM,,,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+AAL,Industrials,Passenger Airlines,Consumer Discretionary,Air Freight/Delivery Services,Top 1000 US,False
+PB,Financials,Regional Banks,Finance,Major Banks,Top 1000 US,True
+KNSA,,,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+THG,Financials,Property & Casualty Insurance,Finance,Property-Casualty Insurers,Top 1000 US,True
+BMNR,,,Finance,Finance: Consumer Services,Top 1000 US,False
+DBX,Information Technology,Application Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+AXTA,Materials,Specialty Chemicals,Consumer Discretionary,Paints/Coatings,Top 1000 US,False
+CHWY,Consumer Discretionary,Other Specialty Retail,Consumer Discretionary,Catalog/Specialty Distribution,Top 1000 US,False
+AMRX,,,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+ESI,,,Industrials,Major Chemicals,Top 1000 US,False
+VCTR,,,Finance,Investment Managers,Top 1000 US,False
+CORT,Health Care,Pharmaceuticals,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+VIAV,Information Technology,Communications Equipment,Technology,Semiconductors,Top 1000 US,False
+IESC,Industrials,Construction & Engineering,Industrials,Engineering & Construction,Top 1000 US,False
+IMVT,,,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),Top 1000 US,False
+AUR,,,Technology,EDP Services,Top 1000 US,False
+TWST,,,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),Top 1000 US,False
+HQY,Health Care,Managed Health Care,Consumer Discretionary,Business Services,Top 1000 US,False
+NNN,Real Estate,Retail REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+SSD,Industrials,Building Products,Consumer Discretionary,Industrial Machinery/Components,Top 1000 US,False
+OSCR,,,Health Care,Medical Specialities,Top 1000 US,False
+KOD,,,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),Top 1000 US,False
+DAR,Consumer Staples,Agricultural Products & Services,Consumer Staples,Packaged Foods,Top 1000 US,False
+MOD,,,Consumer Discretionary,Auto Parts:O.E.M.,Top 1000 US,False
+NAVN,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+CNM,Industrials,Trading Companies & Distributors,Consumer Discretionary,Durable Goods,Top 1000 US,False
+TXG,,,Industrials,Biotechnology: Laboratory Analytical Instruments,Top 1000 US,False
+POOL,,,Consumer Discretionary,Industrial Specialties,Top 1000 US,False
+LNC,,,Finance,Life Insurance,Top 1000 US,True
+WLK,Materials,Specialty Chemicals,Industrials,Major Chemicals,Top 1000 US,False
+ZWS,,,Industrials,Industrial Machinery/Components,Top 1000 US,False
+AXSM,,,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+TTMI,Information Technology,Electronic Manufacturing Services,Technology,Electrical Products,Top 1000 US,False
+REXR,Real Estate,Industrial REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+FCFS,Financials,Consumer Finance,Consumer Discretionary,Other Specialty Stores,Top 1000 US,False
+MSGK,,,Consumer Discretionary,Services-Misc. Amusement & Recreation,Top 1000 US,False
+HUT,,,Finance,Finance: Consumer Services,Top 1000 US,False
+VFC,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",Industrials,Garments and Clothing,Top 1000 US,False
+RIOT,,,Finance,Finance: Consumer Services,Top 1000 US,False
+TPGXL,,,,,Top 1000 US,False
+GAP,Consumer Discretionary,Apparel Retail,Consumer Discretionary,Clothing/Shoe/Accessory Stores,Top 1000 US,False
+CGON,,,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),Top 1000 US,False
+AWI,,,Industrials,Plastic Products,Top 1000 US,False
+SPXC,Industrials,Industrial Machinery & Supplies & Components,Industrials,Industrial Machinery/Components,Top 1000 US,False
+COLB,Financials,Regional Banks,Finance,Major Banks,Top 1000 US,True
+TKR,Industrials,Industrial Machinery & Supplies & Components,Industrials,Metal Fabrications,Top 1000 US,False
+ANF,Consumer Discretionary,Apparel Retail,Consumer Discretionary,Clothing/Shoe/Accessory Stores,Top 1000 US,False
+CROX,Consumer Discretionary,Footwear,Consumer Discretionary,Shoe Manufacturing,Top 1000 US,False
+APPF,Information Technology,Application Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+SFD,,,Consumer Staples,Meat/Poultry/Fish,Top 1000 US,False
+MP,Materials,Diversified Metals & Mining,Basic Materials,Metal Mining,Top 1000 US,False
+PACS,,,Health Care,Hospital/Nursing Management,Top 1000 US,False
+ARWR,Health Care,Biotechnology,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+PBF,Energy,Oil & Gas Refining & Marketing,Energy,Integrated oil Companies,Top 1000 US,False
+SLAB,Information Technology,Semiconductors,Technology,Semiconductors,Top 1000 US,False
+FR,Real Estate,Industrial REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+ELF,Consumer Staples,Personal Care Products,Consumer Discretionary,Package Goods/Cosmetics,Top 1000 US,False
+DUOL,Consumer Discretionary,Education Services,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+AGCO,Industrials,Agricultural & Farm Machinery,Industrials,Industrial Machinery/Components,Top 1000 US,False
+VLY,Financials,Regional Banks,Finance,Major Banks,Top 1000 US,True
+FPS,,,Energy,Industrial Machinery/Components,Top 1000 US,False
+ADT,,,Consumer Discretionary,Diversified Commercial Services,Top 1000 US,False
+LINE,,,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+VICR,Industrials,Electrical Components & Equipment,Technology,Industrial Machinery/Components,Top 1000 US,False
+CAVA,Consumer Discretionary,Restaurants,Consumer Discretionary,Restaurants,Top 1000 US,False
+GJS,,,Finance,Finance: Consumer Services,Top 1000 US,False
+PRH,,,Finance,Life Insurance,Top 1000 US,True
+UGI,Utilities,Gas Utilities,Utilities,Natural Gas Distribution,Top 1000 US,True
+CBSH,Financials,Regional Banks,Finance,Major Banks,Top 1000 US,True
+MSA,Industrials,Office Services & Supplies,Health Care,Industrial Specialties,Top 1000 US,False
+TRNO,,,Finance,Real Estate,Top 1000 US,False
+ESE,,,Telecommunications,Telecommunications Equipment,Top 1000 US,False
+BOKF,,,Finance,Major Banks,Top 1000 US,True
+LW,,,Consumer Staples,Packaged Foods,Top 1000 US,False
+CVLT,Information Technology,Systems Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+KEX,Industrials,Marine Transportation,Consumer Discretionary,Marine Transportation,Top 1000 US,False
+WAL,Financials,Regional Banks,Finance,Major Banks,Top 1000 US,True
+YOU,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+FSS,,,Industrials,Auto Manufacturing,Top 1000 US,False
+PPC,Consumer Staples,Packaged Foods & Meats,Consumer Staples,Meat/Poultry/Fish,Top 1000 US,False
+ORKA,,,Health Care,Biotechnology: In Vitro & In Vivo Diagnostic Substances,Top 1000 US,False
+STAG,Real Estate,Industrial REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+KMX,,,Consumer Discretionary,Retail-Auto Dealers and Gas Stations,Top 1000 US,False
+ETSY,,,Consumer Discretionary,Business Services,Top 1000 US,False
+SAIC,Industrials,Diversified Support Services,Technology,EDP Services,Top 1000 US,False
+MBGL,,,Consumer Discretionary,Business Services,Top 1000 US,False
+CAG,,,Consumer Staples,Packaged Foods,Top 1000 US,False
+CPB,,,Consumer Staples,Packaged Foods,Top 1000 US,False
+CHE,Health Care,Health Care Services,Health Care,Medical/Nursing Services,Top 1000 US,False
+NFG,Utilities,Gas Utilities,Utilities,Oil/Gas Transmission,Top 1000 US,True
+EMN,,,Industrials,Major Chemicals,Top 1000 US,False
+TEX,Industrials,Construction Machinery & Heavy Transportation Equipment,Industrials,Construction/Ag Equipment/Trucks,Top 1000 US,False
+TTD,,,Technology,Computer Software: Programming Data Processing,Top 1000 US,False
+HR,Real Estate,Health Care REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+AAON,Industrials,Building Products,Industrials,Industrial Machinery/Components,Top 1000 US,False
+MOS,Materials,Fertilizers & Agricultural Chemicals,Industrials,Agricultural Chemicals,Top 1000 US,False
+MIRM,,,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+IBP,,,Consumer Discretionary,Homebuilding,Top 1000 US,False
+SM,,,Energy,Oil & Gas Production,Top 1000 US,False
+TTAN,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+PRS,,,Finance,Life Insurance,Top 1000 US,True
+ARE,Real Estate,Office REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+CHRD,Energy,Oil & Gas Exploration & Production,Energy,Oil & Gas Production,Top 1000 US,False
+CWEN,,,Utilities,Electric Utilities: Central,Top 1000 US,True
+GATX,Industrials,Construction Machinery & Heavy Transportation Equipment,Consumer Discretionary,Transportation Services,Top 1000 US,False
+MAC,,,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+EXLS,Industrials,Data Processing & Outsourced Services,Consumer Discretionary,Business Services,Top 1000 US,False
+COGT,,,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+RUSHB,,,Consumer Discretionary,Retail-Auto Dealers and Gas Stations,Top 1000 US,False
+FORM,Information Technology,Semiconductor Materials & Equipment,Technology,Semiconductors,Top 1000 US,False
+LOAR,,,Industrials,Military/Government/Technical,Top 1000 US,False
+GXO,Industrials,Air Freight & Logistics,Consumer Discretionary,Transportation Services,Top 1000 US,False
+SRRK,,,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),Top 1000 US,False
+IDCC,Information Technology,Communications Equipment,Miscellaneous,Multi-Sector Companies,Top 1000 US,False
+LNTH,Health Care,Health Care Supplies,Health Care,Biotechnology: In Vitro & In Vivo Diagnostic Substances,Top 1000 US,False
+FLR,Industrials,Construction & Engineering,Industrials,Military/Government/Technical,Top 1000 US,False
+POWL,,,Energy,Electrical Products,Top 1000 US,False
+VNO,Real Estate,Office REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+BOX,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+ZG,,,Consumer Discretionary,Business Services,Top 1000 US,False
+KVYO,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+MSM,Industrials,Trading Companies & Distributors,Industrials,Industrial Machinery/Components,Top 1000 US,False
+NEU,Materials,Specialty Chemicals,Industrials,Major Chemicals,Top 1000 US,False
+XMTR,,,Consumer Discretionary,Business Services,Top 1000 US,False
+ERAS,,,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+Z,,,Consumer Discretionary,Business Services,Top 1000 US,False
+NXST,Communication Services,Broadcasting,Industrials,Broadcasting,Top 1000 US,False
+CLF,Materials,Steel,Basic Materials,Metal Mining,Top 1000 US,False
+TFX,,,Health Care,Medical/Dental Instruments,Top 1000 US,False
+TXNM,Utilities,Electric Utilities,Utilities,Electric Utilities: Central,Top 1000 US,True
+CMC,Materials,Steel,Industrials,Steel/Iron Ore,Top 1000 US,False
+WULF,,,Finance,Finance: Consumer Services,Top 1000 US,False
+CHDN,Consumer Discretionary,Casinos & Gaming,Consumer Discretionary,Services-Misc. Amusement & Recreation,Top 1000 US,False
+BLDR,,,Consumer Discretionary,RETAIL: Building Materials,Top 1000 US,False
+AVT,Information Technology,Technology Distributors,Technology,Electronic Components,Top 1000 US,False
+FTDR,,,Consumer Discretionary,Diversified Commercial Services,Top 1000 US,False
+SWX,Utilities,Gas Utilities,Utilities,Oil & Gas Production,Top 1000 US,True
+LYFT,,,Consumer Discretionary,Business Services,Top 1000 US,False
+MWH,,,Industrials,Military/Government/Technical,Top 1000 US,False
+JBTM,,,Industrials,Industrial Machinery/Components,Top 1000 US,False
+NOV,Energy,Oil & Gas Equipment & Services,Consumer Discretionary,Oil and Gas Field Machinery,Top 1000 US,False
+BROS,Consumer Discretionary,Restaurants,Consumer Discretionary,Restaurants,Top 1000 US,False
+OMF,,,Finance,Finance: Consumer Services,Top 1000 US,False
+WEX,Financials,Transaction & Payment Processing Services,Consumer Discretionary,Business Services,Top 1000 US,False
+EPRT,,,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+FAF,Financials,Property & Casualty Insurance,Finance,Specialty Insurers,Top 1000 US,True
+NIO,,,Industrials,Auto Manufacturing,Top 1000 US,False
+NE,,,Energy,Oil & Gas Production,Top 1000 US,False
+ALGM,Information Technology,Semiconductors,Technology,Semiconductors,Top 1000 US,False
+LAD,Consumer Discretionary,Automotive Retail,Consumer Discretionary,Retail-Auto Dealers and Gas Stations,Top 1000 US,False
+INGM,,,Technology,Retail: Computer Software & Peripheral Equipment,Top 1000 US,False
+CWST,,,Utilities,Environmental Services,Top 1000 US,True
+LGND,,,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+ANDG,,,Consumer Discretionary,Business Services,Top 1000 US,False
+RNG,,,Technology,EDP Services,Top 1000 US,False
+RYN,Real Estate,Timber REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+PSN,Industrials,Aerospace & Defense,Technology,EDP Services,Top 1000 US,False
+VNT,Information Technology,Electronic Equipment & Instruments,Industrials,Industrial Machinery/Components,Top 1000 US,False
+AMTM,,,Consumer Discretionary,Business Services,Top 1000 US,False
+RLI,Financials,Property & Casualty Insurance,Finance,Property-Casualty Insurers,Top 1000 US,True
+URBN,,,Consumer Discretionary,Clothing/Shoe/Accessory Stores,Top 1000 US,False
+OCTV,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+MGY,,,Energy,Oil & Gas Production,Top 1000 US,False
+KTOS,Industrials,Aerospace & Defense,Industrials,Military/Government/Technical,Top 1000 US,False
+PI,,,Technology,Industrial Machinery/Components,Top 1000 US,False
+SIGI,Financials,Property & Casualty Insurance,Finance,Property-Casualty Insurers,Top 1000 US,True
+UBSI,Financials,Regional Banks,Finance,Major Banks,Top 1000 US,True
+HXL,Industrials,Aerospace & Defense,Industrials,Major Chemicals,Top 1000 US,False
+MTDR,Energy,Oil & Gas Exploration & Production,Energy,Oil & Gas Production,Top 1000 US,False
+AUGO,,,Basic Materials,Metal Mining,Top 1000 US,False
+SEI,,,Consumer Discretionary,Oil and Gas Field Machinery,Top 1000 US,False
+PATH,Information Technology,Systems Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+CZR,,,Consumer Discretionary,Hotels/Resorts,Top 1000 US,False
+IBRX,,,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),Top 1000 US,False
+NPO,,,Industrials,Metal Fabrications,Top 1000 US,False
+MATX,,,Consumer Discretionary,Marine Transportation,Top 1000 US,False
+STEP,,,Finance,Investment Managers,Top 1000 US,False
+ACT,,,Finance,Specialty Insurers,Top 1000 US,False
+ARM,,,Technology,Semiconductors,Nasdaq-100,False
+ASML,,,Technology,Industrial Machinery,Nasdaq-100,False
+CCEP,,,Consumer Staples,Soft Drinks,Nasdaq-100,False
+FER,,,Industrials,"Military, Government, Technical",Nasdaq-100,False
+MELI,,,Consumer Discretionary,Catalog/Specialty Distribution,Nasdaq-100,False
+NBIS,,,Technology,Computer Services,Nasdaq-100,False
+NXPI,Information Technology,Semiconductors,Technology,Semiconductors,Nasdaq-100,False
+PDD,,,Technology,EDP Services,Nasdaq-100,False
+STX,Information Technology,"Technology Hardware, Storage & Peripherals",Technology,Electronic Components,Nasdaq-100,False
+SHOP,,,Technology,Software,Nasdaq-100,False
