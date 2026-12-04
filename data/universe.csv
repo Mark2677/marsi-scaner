@@ -1,0 +1,504 @@
+ticker,sector,sub_industry,index,excluded
+MMM,Industrials,Industrial Conglomerates,S&P 500,False
+AOS,Industrials,Building Products,S&P 500,False
+ABT,Health Care,Health Care Equipment,S&P 500,False
+ABBV,Health Care,Biotechnology,S&P 500,False
+ACN,Information Technology,IT Consulting & Other Services,S&P 500,False
+ADBE,Information Technology,Application Software,S&P 500,False
+AMD,Information Technology,Semiconductors,S&P 500,False
+AES,Utilities,Independent Power Producers & Energy Traders,S&P 500,True
+AFL,Financials,Life & Health Insurance,S&P 500,True
+A,Health Care,Life Sciences Tools & Services,S&P 500,False
+APD,Materials,Industrial Gases,S&P 500,False
+ABNB,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",S&P 500,False
+AKAM,Information Technology,Internet Services & Infrastructure,S&P 500,False
+ALB,Materials,Specialty Chemicals,S&P 500,False
+ARE,Real Estate,Office REITs,S&P 500,True
+ALGN,Health Care,Health Care Supplies,S&P 500,False
+ALLE,Industrials,Building Products,S&P 500,False
+LNT,Utilities,Electric Utilities,S&P 500,True
+ALL,Financials,Property & Casualty Insurance,S&P 500,True
+GOOGL,Communication Services,Interactive Media & Services,S&P 500,False
+GOOG,Communication Services,Interactive Media & Services,S&P 500,False
+MO,Consumer Staples,Tobacco,S&P 500,False
+AMZN,Consumer Discretionary,Broadline Retail,S&P 500,False
+AMCR,Materials,Paper & Plastic Packaging Products & Materials,S&P 500,False
+AEE,Utilities,Multi-Utilities,S&P 500,True
+AEP,Utilities,Electric Utilities,S&P 500,True
+AXP,Financials,Consumer Finance,S&P 500,True
+AIG,Financials,Multi-line Insurance,S&P 500,True
+AMT,Real Estate,Telecom Tower REITs,S&P 500,True
+AWK,Utilities,Water Utilities,S&P 500,True
+AMP,Financials,Asset Management & Custody Banks,S&P 500,True
+AME,Industrials,Electrical Components & Equipment,S&P 500,False
+AMGN,Health Care,Biotechnology,S&P 500,False
+APH,Information Technology,Electronic Components,S&P 500,False
+ADI,Information Technology,Semiconductors,S&P 500,False
+AON,Financials,Insurance Brokers,S&P 500,True
+APA,Energy,Oil & Gas Exploration & Production,S&P 500,False
+APO,Financials,Asset Management & Custody Banks,S&P 500,True
+AAPL,Information Technology,"Technology Hardware, Storage & Peripherals",S&P 500,False
+AMAT,Information Technology,Semiconductor Materials & Equipment,S&P 500,False
+APP,Communication Services,Advertising,S&P 500,False
+APTV,Consumer Discretionary,Automotive Parts & Equipment,S&P 500,False
+ACGL,Financials,Property & Casualty Insurance,S&P 500,True
+ADM,Consumer Staples,Agricultural Products & Services,S&P 500,False
+ARES,Financials,Asset Management & Custody Banks,S&P 500,True
+ANET,Information Technology,Communications Equipment,S&P 500,False
+AJG,Financials,Insurance Brokers,S&P 500,True
+AIZ,Financials,Multi-line Insurance,S&P 500,True
+T,Communication Services,Integrated Telecommunication Services,S&P 500,False
+ATO,Utilities,Gas Utilities,S&P 500,True
+ADSK,Information Technology,Application Software,S&P 500,False
+ADP,Industrials,Human Resource & Employment Services,S&P 500,False
+AZO,Consumer Discretionary,Automotive Retail,S&P 500,False
+AVY,Materials,Paper & Plastic Packaging Products & Materials,S&P 500,False
+AXON,Industrials,Aerospace & Defense,S&P 500,False
+BKR,Energy,Oil & Gas Equipment & Services,S&P 500,False
+BALL,Materials,"Metal, Glass & Plastic Containers",S&P 500,False
+BAC,Financials,Diversified Banks,S&P 500,True
+BAX,Health Care,Health Care Equipment,S&P 500,False
+BDX,Health Care,Health Care Equipment,S&P 500,False
+BRK-B,Financials,Multi-Sector Holdings,S&P 500,True
+BBY,Consumer Discretionary,Computer & Electronics Retail,S&P 500,False
+TECH,Health Care,Life Sciences Tools & Services,S&P 500,False
+BIIB,Health Care,Biotechnology,S&P 500,False
+BLK,Financials,Asset Management & Custody Banks,S&P 500,True
+BX,Financials,Asset Management & Custody Banks,S&P 500,True
+XYZ,Financials,Transaction & Payment Processing Services,S&P 500,False
+BE,Industrials,Electrical Components & Equipment,S&P 500,False
+BNY,Financials,Asset Management & Custody Banks,S&P 500,True
+BA,Industrials,Aerospace & Defense,S&P 500,False
+BKNG,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",S&P 500,False
+BSX,Health Care,Health Care Equipment,S&P 500,False
+BMY,Health Care,Pharmaceuticals,S&P 500,False
+AVGO,Information Technology,Semiconductors,S&P 500,False
+BR,Industrials,Data Processing & Outsourced Services,S&P 500,False
+BRO,Financials,Insurance Brokers,S&P 500,True
+BF-B,Consumer Staples,Distillers & Vintners,S&P 500,False
+BG,Consumer Staples,Agricultural Products & Services,S&P 500,False
+BXP,Real Estate,Office REITs,S&P 500,True
+CHRW,Industrials,Air Freight & Logistics,S&P 500,False
+CDNS,Information Technology,Application Software,S&P 500,False
+CPT,Real Estate,Multi-Family Residential REITs,S&P 500,True
+COF,Financials,Consumer Finance,S&P 500,True
+CAH,Health Care,Health Care Distributors,S&P 500,False
+CCL,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",S&P 500,False
+CARR,Industrials,Building Products,S&P 500,False
+CVNA,Consumer Discretionary,Automotive Retail,S&P 500,False
+CASY,Consumer Staples,Food Retail,S&P 500,False
+CAT,Industrials,Construction Machinery & Heavy Transportation Equipment,S&P 500,False
+CBOE,Financials,Financial Exchanges & Data,S&P 500,False
+CBRE,Real Estate,Real Estate Services,S&P 500,True
+CDW,Information Technology,Technology Distributors,S&P 500,False
+COR,Health Care,Health Care Distributors,S&P 500,False
+CNC,Health Care,Managed Health Care,S&P 500,False
+CNP,Utilities,Multi-Utilities,S&P 500,True
+CF,Materials,Fertilizers & Agricultural Chemicals,S&P 500,False
+CRL,Health Care,Life Sciences Tools & Services,S&P 500,False
+SCHW,Financials,Investment Banking & Brokerage,S&P 500,True
+CHTR,Communication Services,Cable & Satellite,S&P 500,False
+CVX,Energy,Integrated Oil & Gas,S&P 500,False
+CMG,Consumer Discretionary,Restaurants,S&P 500,False
+CB,Financials,Property & Casualty Insurance,S&P 500,True
+CHD,Consumer Staples,Household Products,S&P 500,False
+CIEN,Information Technology,Communications Equipment,S&P 500,False
+CI,Health Care,Health Care Services,S&P 500,False
+CINF,Financials,Property & Casualty Insurance,S&P 500,True
+CTAS,Industrials,Diversified Support Services,S&P 500,False
+CSCO,Information Technology,Communications Equipment,S&P 500,False
+C,Financials,Diversified Banks,S&P 500,True
+CFG,Financials,Regional Banks,S&P 500,True
+CLX,Consumer Staples,Household Products,S&P 500,False
+CME,Financials,Financial Exchanges & Data,S&P 500,False
+CMS,Utilities,Multi-Utilities,S&P 500,True
+KO,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,S&P 500,False
+CTSH,Information Technology,IT Consulting & Other Services,S&P 500,False
+COHR,Information Technology,Electronic Components,S&P 500,False
+COIN,Financials,Financial Exchanges & Data,S&P 500,False
+CL,Consumer Staples,Household Products,S&P 500,False
+CMCSA,Communication Services,Cable & Satellite,S&P 500,False
+FIX,Industrials,Construction & Engineering,S&P 500,False
+COP,Energy,Oil & Gas Exploration & Production,S&P 500,False
+ED,Utilities,Multi-Utilities,S&P 500,True
+STZ,Consumer Staples,Distillers & Vintners,S&P 500,False
+CEG,Utilities,Electric Utilities,S&P 500,True
+COO,Health Care,Health Care Supplies,S&P 500,False
+CPRT,Industrials,Diversified Support Services,S&P 500,False
+GLW,Information Technology,Electronic Components,S&P 500,False
+CPAY,Financials,Transaction & Payment Processing Services,S&P 500,False
+CSGP,Real Estate,Real Estate Services,S&P 500,True
+COST,Consumer Staples,Consumer Staples Merchandise Retail,S&P 500,False
+CRH,Materials,Construction Materials,S&P 500,False
+CRWD,Information Technology,Systems Software,S&P 500,False
+CCI,Real Estate,Telecom Tower REITs,S&P 500,True
+CSX,Industrials,Rail Transportation,S&P 500,False
+CMI,Industrials,Construction Machinery & Heavy Transportation Equipment,S&P 500,False
+CVS,Health Care,Health Care Services,S&P 500,False
+DHR,Health Care,Life Sciences Tools & Services,S&P 500,False
+DRI,Consumer Discretionary,Restaurants,S&P 500,False
+DDOG,Information Technology,Application Software,S&P 500,False
+DVA,Health Care,Health Care Services,S&P 500,False
+DECK,Consumer Discretionary,Footwear,S&P 500,False
+DE,Industrials,Agricultural & Farm Machinery,S&P 500,False
+DELL,Information Technology,"Technology Hardware, Storage & Peripherals",S&P 500,False
+DAL,Industrials,Passenger Airlines,S&P 500,False
+DVN,Energy,Oil & Gas Exploration & Production,S&P 500,False
+DXCM,Health Care,Health Care Equipment,S&P 500,False
+FANG,Energy,Oil & Gas Exploration & Production,S&P 500,False
+DLR,Real Estate,Data Center REITs,S&P 500,True
+DG,Consumer Staples,Consumer Staples Merchandise Retail,S&P 500,False
+DLTR,Consumer Staples,Consumer Staples Merchandise Retail,S&P 500,False
+D,Utilities,Multi-Utilities,S&P 500,True
+DPZ,Consumer Discretionary,Restaurants,S&P 500,False
+DASH,Consumer Discretionary,Specialized Consumer Services,S&P 500,False
+DOV,Industrials,Industrial Machinery & Supplies & Components,S&P 500,False
+DOW,Materials,Commodity Chemicals,S&P 500,False
+DHI,Consumer Discretionary,Homebuilding,S&P 500,False
+DTE,Utilities,Multi-Utilities,S&P 500,True
+DUK,Utilities,Electric Utilities,S&P 500,True
+DD,Industrials,Industrial Conglomerates,S&P 500,False
+ETN,Industrials,Electrical Components & Equipment,S&P 500,False
+EBAY,Consumer Discretionary,Broadline Retail,S&P 500,False
+ECHO,Communication Services,Wireless Telecommunication Services,S&P 500,False
+ECL,Materials,Specialty Chemicals,S&P 500,False
+EIX,Utilities,Electric Utilities,S&P 500,True
+EW,Health Care,Health Care Equipment,S&P 500,False
+ELV,Health Care,Managed Health Care,S&P 500,False
+EME,Industrials,Construction & Engineering,S&P 500,False
+EMR,Industrials,Electrical Components & Equipment,S&P 500,False
+ETR,Utilities,Electric Utilities,S&P 500,True
+EOG,Energy,Oil & Gas Exploration & Production,S&P 500,False
+EQT,Energy,Oil & Gas Exploration & Production,S&P 500,False
+EFX,Industrials,Research & Consulting Services,S&P 500,False
+EQIX,Real Estate,Data Center REITs,S&P 500,True
+ERIE,Financials,Insurance Brokers,S&P 500,True
+ESS,Real Estate,Multi-Family Residential REITs,S&P 500,True
+EL,Consumer Staples,Personal Care Products,S&P 500,False
+EG,Financials,Reinsurance,S&P 500,True
+EVRG,Utilities,Electric Utilities,S&P 500,True
+P,Information Technology,"Technology Hardware, Storage & Peripherals",S&P 500,False
+ES,Utilities,Electric Utilities,S&P 500,True
+EXC,Utilities,Electric Utilities,S&P 500,True
+EXE,Energy,Oil & Gas Exploration & Production,S&P 500,False
+EXPE,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",S&P 500,False
+EXPD,Industrials,Air Freight & Logistics,S&P 500,False
+EXR,Real Estate,Self-Storage REITs,S&P 500,True
+XOM,Energy,Integrated Oil & Gas,S&P 500,False
+FFIV,Information Technology,Communications Equipment,S&P 500,False
+FDS,Financials,Financial Exchanges & Data,S&P 500,False
+FICO,Information Technology,Application Software,S&P 500,False
+FAST,Industrials,Trading Companies & Distributors,S&P 500,False
+FRT,Real Estate,Retail REITs,S&P 500,True
+FDX,Industrials,Air Freight & Logistics,S&P 500,False
+FDXF,Industrials,Cargo Ground Transportation,S&P 500,False
+FERG,Industrials,Trading Companies & Distributors,S&P 500,False
+FIS,Financials,Transaction & Payment Processing Services,S&P 500,False
+FITB,Financials,Regional Banks,S&P 500,True
+FSLR,Information Technology,Semiconductors,S&P 500,False
+FE,Utilities,Electric Utilities,S&P 500,True
+FISV,Financials,Transaction & Payment Processing Services,S&P 500,False
+FLEX,Information Technology,Electronic Manufacturing Services,S&P 500,False
+F,Consumer Discretionary,Automobile Manufacturers,S&P 500,False
+FTNT,Information Technology,Systems Software,S&P 500,False
+FTV,Industrials,Industrial Machinery & Supplies & Components,S&P 500,False
+FOXA,Communication Services,Broadcasting,S&P 500,False
+FOX,Communication Services,Broadcasting,S&P 500,False
+BEN,Financials,Asset Management & Custody Banks,S&P 500,True
+FCX,Materials,Copper,S&P 500,False
+GRMN,Consumer Discretionary,Consumer Electronics,S&P 500,False
+IT,Information Technology,IT Consulting & Other Services,S&P 500,False
+GE,Industrials,Aerospace & Defense,S&P 500,False
+GEHC,Health Care,Health Care Equipment,S&P 500,False
+GEV,Industrials,Heavy Electrical Equipment,S&P 500,False
+GEN,Information Technology,Systems Software,S&P 500,False
+GNRC,Industrials,Heavy Electrical Equipment,S&P 500,False
+GD,Industrials,Aerospace & Defense,S&P 500,False
+GIS,Consumer Staples,Packaged Foods & Meats,S&P 500,False
+GM,Consumer Discretionary,Automobile Manufacturers,S&P 500,False
+GPC,Consumer Discretionary,Distributors,S&P 500,False
+GILD,Health Care,Biotechnology,S&P 500,False
+GPN,Financials,Transaction & Payment Processing Services,S&P 500,False
+GL,Financials,Life & Health Insurance,S&P 500,True
+GDDY,Information Technology,Internet Services & Infrastructure,S&P 500,False
+GS,Financials,Investment Banking & Brokerage,S&P 500,True
+HAL,Energy,Oil & Gas Equipment & Services,S&P 500,False
+HIG,Financials,Property & Casualty Insurance,S&P 500,True
+HAS,Consumer Discretionary,Leisure Products,S&P 500,False
+HCA,Health Care,Health Care Facilities,S&P 500,False
+DOC,Real Estate,Health Care REITs,S&P 500,True
+HSIC,Health Care,Health Care Distributors,S&P 500,False
+HSY,Consumer Staples,Packaged Foods & Meats,S&P 500,False
+HPE,Information Technology,"Technology Hardware, Storage & Peripherals",S&P 500,False
+HLT,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",S&P 500,False
+HD,Consumer Discretionary,Home Improvement Retail,S&P 500,False
+HONA,Industrials,Aerospace & Defense,S&P 500,False
+HON,Industrials,Industrial Conglomerates,S&P 500,False
+HRL,Consumer Staples,Packaged Foods & Meats,S&P 500,False
+HST,Real Estate,Hotel & Resort REITs,S&P 500,True
+HWM,Industrials,Aerospace & Defense,S&P 500,False
+HPQ,Information Technology,"Technology Hardware, Storage & Peripherals",S&P 500,False
+HUBB,Industrials,Industrial Machinery & Supplies & Components,S&P 500,False
+HUM,Health Care,Managed Health Care,S&P 500,False
+HBAN,Financials,Regional Banks,S&P 500,True
+HII,Industrials,Aerospace & Defense,S&P 500,False
+IBM,Information Technology,IT Consulting & Other Services,S&P 500,False
+IEX,Industrials,Industrial Machinery & Supplies & Components,S&P 500,False
+IDXX,Health Care,Health Care Equipment,S&P 500,False
+ITW,Industrials,Industrial Machinery & Supplies & Components,S&P 500,False
+ILMN,Health Care,Life Sciences Tools & Services,S&P 500,False
+INCY,Health Care,Biotechnology,S&P 500,False
+IR,Industrials,Industrial Machinery & Supplies & Components,S&P 500,False
+PODD,Health Care,Health Care Equipment,S&P 500,False
+INTC,Information Technology,Semiconductors,S&P 500,False
+IBKR,Financials,Investment Banking & Brokerage,S&P 500,True
+ICE,Financials,Financial Exchanges & Data,S&P 500,False
+IFF,Materials,Specialty Chemicals,S&P 500,False
+IP,Materials,Paper & Plastic Packaging Products & Materials,S&P 500,False
+INTU,Information Technology,Application Software,S&P 500,False
+ISRG,Health Care,Health Care Equipment,S&P 500,False
+IVZ,Financials,Asset Management & Custody Banks,S&P 500,True
+INVH,Real Estate,Single-Family Residential REITs,S&P 500,True
+IQV,Health Care,Life Sciences Tools & Services,S&P 500,False
+IRM,Real Estate,Other Specialized REITs,S&P 500,True
+JBHT,Industrials,Cargo Ground Transportation,S&P 500,False
+JBL,Information Technology,Electronic Manufacturing Services,S&P 500,False
+JKHY,Financials,Transaction & Payment Processing Services,S&P 500,False
+J,Industrials,Construction & Engineering,S&P 500,False
+JNJ,Health Care,Pharmaceuticals,S&P 500,False
+JCI,Industrials,Building Products,S&P 500,False
+JPM,Financials,Diversified Banks,S&P 500,True
+KDP,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,S&P 500,False
+KEY,Financials,Regional Banks,S&P 500,True
+KEYS,Information Technology,Electronic Equipment & Instruments,S&P 500,False
+KMB,Consumer Staples,Household Products,S&P 500,False
+KIM,Real Estate,Retail REITs,S&P 500,True
+KMI,Energy,Oil & Gas Storage & Transportation,S&P 500,False
+KKR,Financials,Asset Management & Custody Banks,S&P 500,True
+KLAC,Information Technology,Semiconductor Materials & Equipment,S&P 500,False
+KHC,Consumer Staples,Packaged Foods & Meats,S&P 500,False
+KR,Consumer Staples,Food Retail,S&P 500,False
+LHX,Industrials,Aerospace & Defense,S&P 500,False
+LH,Health Care,Health Care Services,S&P 500,False
+LRCX,Information Technology,Semiconductor Materials & Equipment,S&P 500,False
+LVS,Consumer Discretionary,Casinos & Gaming,S&P 500,False
+LDOS,Industrials,Diversified Support Services,S&P 500,False
+LEN,Consumer Discretionary,Homebuilding,S&P 500,False
+LII,Industrials,Building Products,S&P 500,False
+LLY,Health Care,Pharmaceuticals,S&P 500,False
+LIN,Materials,Industrial Gases,S&P 500,False
+LYV,Communication Services,Movies & Entertainment,S&P 500,False
+LMT,Industrials,Aerospace & Defense,S&P 500,False
+L,Financials,Multi-line Insurance,S&P 500,True
+LOW,Consumer Discretionary,Home Improvement Retail,S&P 500,False
+LULU,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",S&P 500,False
+LITE,Information Technology,Communications Equipment,S&P 500,False
+LYB,Materials,Specialty Chemicals,S&P 500,False
+MTB,Financials,Regional Banks,S&P 500,True
+MPC,Energy,Oil & Gas Refining & Marketing,S&P 500,False
+MAR,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",S&P 500,False
+MRSH,Financials,Insurance Brokers,S&P 500,True
+MLM,Materials,Construction Materials,S&P 500,False
+MRVL,Information Technology,Semiconductors,S&P 500,False
+MAS,Industrials,Building Products,S&P 500,False
+MA,Financials,Transaction & Payment Processing Services,S&P 500,False
+MKC,Consumer Staples,Packaged Foods & Meats,S&P 500,False
+MCD,Consumer Discretionary,Restaurants,S&P 500,False
+MCK,Health Care,Health Care Distributors,S&P 500,False
+MDT,Health Care,Health Care Equipment,S&P 500,False
+MRK,Health Care,Pharmaceuticals,S&P 500,False
+META,Communication Services,Interactive Media & Services,S&P 500,False
+MET,Financials,Life & Health Insurance,S&P 500,True
+MTD,Health Care,Life Sciences Tools & Services,S&P 500,False
+MGM,Consumer Discretionary,Casinos & Gaming,S&P 500,False
+MCHP,Information Technology,Semiconductors,S&P 500,False
+MU,Information Technology,Semiconductors,S&P 500,False
+MSFT,Information Technology,Systems Software,S&P 500,False
+MAA,Real Estate,Multi-Family Residential REITs,S&P 500,True
+MRNA,Health Care,Biotechnology,S&P 500,False
+MDLZ,Consumer Staples,Packaged Foods & Meats,S&P 500,False
+MPWR,Information Technology,Semiconductors,S&P 500,False
+MNST,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,S&P 500,False
+MCO,Financials,Financial Exchanges & Data,S&P 500,False
+MS,Financials,Investment Banking & Brokerage,S&P 500,True
+MOS,Materials,Fertilizers & Agricultural Chemicals,S&P 500,False
+MSI,Information Technology,Communications Equipment,S&P 500,False
+MSCI,Financials,Financial Exchanges & Data,S&P 500,False
+NDAQ,Financials,Financial Exchanges & Data,S&P 500,False
+NTAP,Information Technology,"Technology Hardware, Storage & Peripherals",S&P 500,False
+NFLX,Communication Services,Movies & Entertainment,S&P 500,False
+NEM,Materials,Gold,S&P 500,False
+NWSA,Communication Services,Publishing,S&P 500,False
+NWS,Communication Services,Publishing,S&P 500,False
+NEE,Utilities,Multi-Utilities,S&P 500,True
+NKE,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",S&P 500,False
+NI,Utilities,Multi-Utilities,S&P 500,True
+NDSN,Industrials,Industrial Machinery & Supplies & Components,S&P 500,False
+NSC,Industrials,Rail Transportation,S&P 500,False
+NTRS,Financials,Asset Management & Custody Banks,S&P 500,True
+NOC,Industrials,Aerospace & Defense,S&P 500,False
+NCLH,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",S&P 500,False
+NRG,Utilities,Independent Power Producers & Energy Traders,S&P 500,True
+NUE,Materials,Steel,S&P 500,False
+NVDA,Information Technology,Semiconductors,S&P 500,False
+NVR,Consumer Discretionary,Homebuilding,S&P 500,False
+NXPI,Information Technology,Semiconductors,S&P 500,False
+ORLY,Consumer Discretionary,Automotive Retail,S&P 500,False
+OXY,Energy,Oil & Gas Exploration & Production,S&P 500,False
+OKTA,Information Technology,Application Software,S&P 500,False
+ODFL,Industrials,Cargo Ground Transportation,S&P 500,False
+OMC,Communication Services,Advertising,S&P 500,False
+ON,Information Technology,Semiconductors,S&P 500,False
+OKE,Energy,Oil & Gas Storage & Transportation,S&P 500,False
+ORCL,Information Technology,Application Software,S&P 500,False
+OTIS,Industrials,Industrial Machinery & Supplies & Components,S&P 500,False
+PCAR,Industrials,Construction Machinery & Heavy Transportation Equipment,S&P 500,False
+PKG,Materials,Paper & Plastic Packaging Products & Materials,S&P 500,False
+PLTR,Information Technology,Application Software,S&P 500,False
+PANW,Information Technology,Systems Software,S&P 500,False
+PH,Industrials,Industrial Machinery & Supplies & Components,S&P 500,False
+PAYX,Industrials,Human Resource & Employment Services,S&P 500,False
+PYPL,Financials,Transaction & Payment Processing Services,S&P 500,False
+PNR,Industrials,Industrial Machinery & Supplies & Components,S&P 500,False
+PEP,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,S&P 500,False
+PFE,Health Care,Pharmaceuticals,S&P 500,False
+PCG,Utilities,Multi-Utilities,S&P 500,True
+PM,Consumer Staples,Tobacco,S&P 500,False
+PSX,Energy,Oil & Gas Refining & Marketing,S&P 500,False
+PNW,Utilities,Multi-Utilities,S&P 500,True
+PNC,Financials,Diversified Banks,S&P 500,True
+PPG,Materials,Specialty Chemicals,S&P 500,False
+PPL,Utilities,Electric Utilities,S&P 500,True
+PFG,Financials,Life & Health Insurance,S&P 500,True
+PG,Consumer Staples,Personal Care Products,S&P 500,False
+PGR,Financials,Property & Casualty Insurance,S&P 500,True
+PLD,Real Estate,Industrial REITs,S&P 500,True
+PRU,Financials,Life & Health Insurance,S&P 500,True
+PTC,Information Technology,Application Software,S&P 500,False
+PEG,Utilities,Electric Utilities,S&P 500,True
+PSA,Real Estate,Self-Storage REITs,S&P 500,True
+PHM,Consumer Discretionary,Homebuilding,S&P 500,False
+Q,Information Technology,Semiconductor Materials & Equipment,S&P 500,False
+QCOM,Information Technology,Semiconductors,S&P 500,False
+PWR,Industrials,Construction & Engineering,S&P 500,False
+DGX,Health Care,Health Care Services,S&P 500,False
+RL,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",S&P 500,False
+RJF,Financials,Investment Banking & Brokerage,S&P 500,True
+RDDT,Communication Services,Interactive Media & Services,S&P 500,False
+O,Real Estate,Retail REITs,S&P 500,True
+REG,Real Estate,Retail REITs,S&P 500,True
+REGN,Health Care,Biotechnology,S&P 500,False
+RF,Financials,Regional Banks,S&P 500,True
+RSG,Industrials,Environmental & Facilities Services,S&P 500,False
+RMD,Health Care,Health Care Equipment,S&P 500,False
+RVTY,Health Care,Health Care Equipment,S&P 500,False
+HOOD,Financials,Investment Banking & Brokerage,S&P 500,True
+ROK,Industrials,Electrical Components & Equipment,S&P 500,False
+ROL,Industrials,Environmental & Facilities Services,S&P 500,False
+ROP,Information Technology,Electronic Equipment & Instruments,S&P 500,False
+ROST,Consumer Discretionary,Apparel Retail,S&P 500,False
+RCL,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",S&P 500,False
+RTX,Industrials,Aerospace & Defense,S&P 500,False
+SPGI,Financials,Financial Exchanges & Data,S&P 500,False
+CRM,Information Technology,Application Software,S&P 500,False
+SNDK,Information Technology,"Technology Hardware, Storage & Peripherals",S&P 500,False
+SBAC,Real Estate,Telecom Tower REITs,S&P 500,True
+SLB,Energy,Oil & Gas Equipment & Services,S&P 500,False
+STX,Information Technology,"Technology Hardware, Storage & Peripherals",S&P 500,False
+SRE,Utilities,Multi-Utilities,S&P 500,True
+NOW,Information Technology,Systems Software,S&P 500,False
+SHW,Materials,Specialty Chemicals,S&P 500,False
+SPG,Real Estate,Retail REITs,S&P 500,True
+SKYD,Communication Services,Movies & Entertainment,S&P 500,False
+SWKS,Information Technology,Semiconductors,S&P 500,False
+SJM,Consumer Staples,Packaged Foods & Meats,S&P 500,False
+SW,Materials,Paper & Plastic Packaging Products & Materials,S&P 500,False
+SNA,Industrials,Industrial Machinery & Supplies & Components,S&P 500,False
+SOLV,Health Care,Health Care Technology,S&P 500,False
+SO,Utilities,Electric Utilities,S&P 500,True
+LUV,Industrials,Passenger Airlines,S&P 500,False
+SWK,Industrials,Industrial Machinery & Supplies & Components,S&P 500,False
+SBUX,Consumer Discretionary,Restaurants,S&P 500,False
+STT,Financials,Asset Management & Custody Banks,S&P 500,True
+STLD,Materials,Steel,S&P 500,False
+STE,Health Care,Health Care Equipment,S&P 500,False
+SYK,Health Care,Health Care Equipment,S&P 500,False
+SMCI,Information Technology,"Technology Hardware, Storage & Peripherals",S&P 500,False
+SYF,Financials,Consumer Finance,S&P 500,True
+SNPS,Information Technology,Application Software,S&P 500,False
+SYY,Consumer Staples,Food Distributors,S&P 500,False
+TMUS,Communication Services,Wireless Telecommunication Services,S&P 500,False
+TROW,Financials,Asset Management & Custody Banks,S&P 500,True
+TTWO,Communication Services,Interactive Home Entertainment,S&P 500,False
+TPR,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",S&P 500,False
+TRGP,Energy,Oil & Gas Storage & Transportation,S&P 500,False
+TGT,Consumer Staples,Consumer Staples Merchandise Retail,S&P 500,False
+TEL,Information Technology,Electronic Manufacturing Services,S&P 500,False
+TDY,Information Technology,Electronic Equipment & Instruments,S&P 500,False
+TER,Information Technology,Semiconductor Materials & Equipment,S&P 500,False
+TSLA,Consumer Discretionary,Automobile Manufacturers,S&P 500,False
+TXN,Information Technology,Semiconductors,S&P 500,False
+TPL,Energy,Oil & Gas Exploration & Production,S&P 500,False
+TXT,Industrials,Aerospace & Defense,S&P 500,False
+TMO,Health Care,Life Sciences Tools & Services,S&P 500,False
+TJX,Consumer Discretionary,Apparel Retail,S&P 500,False
+TKO,Communication Services,Movies & Entertainment,S&P 500,False
+TSCO,Consumer Discretionary,Other Specialty Retail,S&P 500,False
+TT,Industrials,Building Products,S&P 500,False
+TDG,Industrials,Aerospace & Defense,S&P 500,False
+TRV,Financials,Property & Casualty Insurance,S&P 500,True
+TRMB,Information Technology,Application Software,S&P 500,False
+TFC,Financials,Diversified Banks,S&P 500,True
+TWLO,Information Technology,Systems Software,S&P 500,False
+TYL,Information Technology,Application Software,S&P 500,False
+TSN,Consumer Staples,Packaged Foods & Meats,S&P 500,False
+USB,Financials,Diversified Banks,S&P 500,True
+UBER,Industrials,Passenger Ground Transportation,S&P 500,False
+UDR,Real Estate,Multi-Family Residential REITs,S&P 500,True
+ULTA,Consumer Discretionary,Other Specialty Retail,S&P 500,False
+UNP,Industrials,Rail Transportation,S&P 500,False
+UAL,Industrials,Passenger Airlines,S&P 500,False
+UPS,Industrials,Air Freight & Logistics,S&P 500,False
+URI,Industrials,Trading Companies & Distributors,S&P 500,False
+UNH,Health Care,Managed Health Care,S&P 500,False
+UHS,Health Care,Health Care Facilities,S&P 500,False
+VLO,Energy,Oil & Gas Refining & Marketing,S&P 500,False
+VEEV,Health Care,Health Care Technology,S&P 500,False
+VTR,Real Estate,Health Care REITs,S&P 500,True
+VLTO,Industrials,Environmental & Facilities Services,S&P 500,False
+VRSN,Information Technology,Internet Services & Infrastructure,S&P 500,False
+VRSK,Industrials,Research & Consulting Services,S&P 500,False
+VZ,Communication Services,Integrated Telecommunication Services,S&P 500,False
+VRTX,Health Care,Biotechnology,S&P 500,False
+VRT,Industrials,Electrical Components & Equipment,S&P 500,False
+VTRS,Health Care,Pharmaceuticals,S&P 500,False
+VICI,Real Estate,Hotel & Resort REITs,S&P 500,True
+V,Financials,Transaction & Payment Processing Services,S&P 500,False
+VST,Utilities,Electric Utilities,S&P 500,True
+VMRK,Real Estate,Multi-Family Residential REITs,S&P 500,True
+VMC,Materials,Construction Materials,S&P 500,False
+VYLR,Consumer Staples,Agricultural Products & Services,S&P 500,False
+WRB,Financials,Property & Casualty Insurance,S&P 500,True
+GWW,Industrials,Industrial Machinery & Supplies & Components,S&P 500,False
+WAB,Industrials,Construction Machinery & Heavy Transportation Equipment,S&P 500,False
+WMT,Consumer Staples,Consumer Staples Merchandise Retail,S&P 500,False
+DIS,Communication Services,Movies & Entertainment,S&P 500,False
+WM,Industrials,Environmental & Facilities Services,S&P 500,False
+WAT,Health Care,Life Sciences Tools & Services,S&P 500,False
+WEC,Utilities,Electric Utilities,S&P 500,True
+WFC,Financials,Diversified Banks,S&P 500,True
+WELL,Real Estate,Health Care REITs,S&P 500,True
+WST,Health Care,Health Care Supplies,S&P 500,False
+WDC,Information Technology,"Technology Hardware, Storage & Peripherals",S&P 500,False
+WY,Real Estate,Timber REITs,S&P 500,True
+WSM,Consumer Discretionary,Homefurnishing Retail,S&P 500,False
+WMB,Energy,Oil & Gas Storage & Transportation,S&P 500,False
+WTW,Financials,Insurance Brokers,S&P 500,True
+WDAY,Information Technology,Application Software,S&P 500,False
+WYNN,Consumer Discretionary,Casinos & Gaming,S&P 500,False
+XEL,Utilities,Multi-Utilities,S&P 500,True
+XYL,Industrials,Industrial Machinery & Supplies & Components,S&P 500,False
+YUM,Consumer Discretionary,Restaurants,S&P 500,False
+ZBRA,Information Technology,Electronic Equipment & Instruments,S&P 500,False
+ZBH,Health Care,Health Care Equipment,S&P 500,False
+ZTS,Health Care,Pharmaceuticals,S&P 500,False
