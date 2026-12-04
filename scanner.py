@@ -64,9 +64,14 @@ def _read_tables(url):
 
 
 def _pick(df, *names):
+    cols = [(c, " ".join(map(str, c)) if isinstance(c, tuple) else str(c)) for c in df.columns]
     for n in names:
-        for c in df.columns:
-            if str(c).strip().lower() == n.lower():
+        for c, label in cols:
+            if label.strip().lower() == n.lower():
+                return c
+    for n in names:
+        for c, label in cols:
+            if n.lower() in label.lower():
                 return c
     return None
 
@@ -78,15 +83,20 @@ def load_universe():
         t, s, sub = _pick(sp, "Symbol"), _pick(sp, "GICS Sector"), _pick(sp, "GICS Sub-Industry")
         for _, r in sp.iterrows():
             rows.append({"ticker": str(r[t]), "sector": str(r[s]), "sub_industry": str(r[sub]) if sub else "", "index": "S&P 500"})
+        ndx_found = False
         for tbl in _read_tables(NDX_URL):
             t = _pick(tbl, "Ticker", "Symbol")
-            if t is None or len(tbl) < 90:
+            if t is None or not 90 <= len(tbl) <= 110:
                 continue
+            ndx_found = True
+            print(f"Nasdaq-100 table: {len(tbl)} rows, columns {list(tbl.columns)}", file=sys.stderr)
             s = _pick(tbl, "GICS Sector", "ICB Industry")
             sub = _pick(tbl, "GICS Sub-Industry", "ICB Subsector")
             for _, r in tbl.iterrows():
                 rows.append({"ticker": str(r[t]), "sector": str(r[s]) if s else "", "sub_industry": str(r[sub]) if sub else "", "index": "Nasdaq-100"})
             break
+        if not ndx_found:
+            print("WARNING: Nasdaq-100 table not found; scanning S&P 500 only", file=sys.stderr)
     except Exception as e:  # fall back to the last saved universe
         cached = DATA / "universe.csv"
         if cached.exists():
