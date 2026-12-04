@@ -1,8 +1,8 @@
 """Marsi scanner — daily swing signals for the desk.
 
 Rule (PM decision 2026-12-04):
-  EMA30 crossed above EMA50 within the last GC_DAYS bars, and is above it today.
-  RSI(35) vs its EMA(10) is reported for Steffi, but is not a filter.
+  1. EMA30 above EMA50 today (golden cross and/or already above). Days since the cross are reported.
+  2. RSI(35) above its EMA(10) today, or crossed above it within the last RSI_RECENT_DAYS bars.
 
 Universe: S&P 500 + Nasdaq-100, without banks, insurance, REITs and utilities
 (payment networks, exchanges, data companies and real-estate services stay in).
@@ -33,7 +33,7 @@ SETTINGS = {
     "rsi_ema": 10,
     "atr_len": 14,
     "vol_ma": 50,
-    "gc_days": 30,       # golden cross counts if it happened within this many bars
+    "rsi_recent_days": 10,  # RSI35 crossed above its EMA10 within this many bars counts even if it slipped back
         "gap_check_days": 3, # gap EMA30-EMA50 compared with N bars ago
     "slope_days": 5,     # EMA50 slope measured over N bars
     "history_period": "2y",
@@ -165,12 +165,18 @@ def analyze(df, S=SETTINGS):
     r_ema = ema(r, S["rsi_ema"])
     a = atr(h, l, c, S["atr_len"])
 
-    gc_i = crossed_up_within(e30, e50, S["gc_days"])
-    if gc_i is None:
+    above = e30 > e50
+    if not above.iloc[-1]:
         return None
+    gcs = np.flatnonzero((above & ~above.shift(1, fill_value=False)).values)
+    gc_i = gcs[-1] if len(gcs) else 0
     r_above = r > r_ema
     r_up = np.flatnonzero((r_above & ~r_above.shift(1, fill_value=False)).values)
     rc_i = r_up[-1] if len(r_up) else None
+    last = len(c) - 1
+    rsi_recent = rc_i is not None and last - rc_i < S["rsi_recent_days"]
+    if not (r_above.iloc[-1] or rsi_recent):
+        return None
 
     # previous opposite (bearish) cross before the golden cross
     below = e30 < e50
@@ -264,7 +270,7 @@ table{{border-collapse:collapse;width:100%;background:#161c24}} th,td{{padding:7
 th{{background:#1d2530}} a{{color:#4ea1ff}}
 </style></head><body><main>
 <h1>סורק מארסי</h1>
-<div class="meta">נתוני סגירה {run_date} · נסרקו {n_scanned} מניות · {len(sig)} סיגנלים · EMA30 חצה את EMA50 ב-{SETTINGS['gc_days']} הימים האחרונים</div>
+<div class="meta">נתוני סגירה {run_date} · נסרקו {n_scanned} מניות · {len(sig)} סיגנלים · EMA30 מעל EMA50 · RSI35 מעל EMA10 (או חצה ב-{SETTINGS['rsi_recent_days']} הימים האחרונים)</div>
 <div class="wrap"><table><tr>{head}</tr>{body}</table></div>
 </main></body></html>"""
     DOCS.mkdir(exist_ok=True)
