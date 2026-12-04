@@ -1,11 +1,11 @@
 """Marsi scanner — daily swing signals for the desk.
 
-Rules (MASTER_THESIS / steffi.md):
-  1. EMA30 crossed above EMA50 within the last GC_DAYS bars, and is above it today.
-  2. RSI(35) crossed above its EMA(10) within the last RSI_DAYS bars, and is above it today.
+Rule (PM decision 2026-12-04):
+  EMA30 crossed above EMA50 within the last GC_DAYS bars, and is above it today.
+  RSI(35) vs its EMA(10) is reported for Steffi, but is not a filter.
 
 Universe: S&P 500 + Nasdaq-100, without banks, insurance, REITs and utilities
-(payment networks, exchanges and data companies stay in).
+(payment networks, exchanges, data companies and real-estate services stay in).
 
 Outputs:
   data/marsi_signals.csv        — today's signals (Houston reads this file)
@@ -33,9 +33,8 @@ SETTINGS = {
     "rsi_ema": 10,
     "atr_len": 14,
     "vol_ma": 50,
-    "gc_days": 5,        # golden cross counts if it happened within this many bars
-    "rsi_days": 3,       # RSI35 cross counts if it happened within this many bars
-    "gap_check_days": 3, # gap EMA30-EMA50 compared with N bars ago
+    "gc_days": 30,       # golden cross counts if it happened within this many bars
+        "gap_check_days": 3, # gap EMA30-EMA50 compared with N bars ago
     "slope_days": 5,     # EMA50 slope measured over N bars
     "history_period": "2y",
 }
@@ -44,7 +43,7 @@ ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
 DOCS = ROOT / "docs"
 
-EXCLUDED_SECTORS = {"Utilities", "Real Estate"}
+EXCLUDED_SECTORS = {"Utilities"}
 FINANCIALS_KEEP = {
     "Transaction & Payment Processing Services",
     "Financial Exchanges & Data",
@@ -112,6 +111,9 @@ def load_universe():
     def excluded(r):
         if r["sector"] in EXCLUDED_SECTORS:
             return True
+        sub_all = str(r["sub_industry"])
+        if r["sector"] == "Real Estate" and ("REIT" in sub_all or "Investment Trust" in sub_all):
+            return True
         if r["index"] == "S&P 500":  # GICS
             return r["sector"] == "Financials" and r["sub_industry"] not in FINANCIALS_KEEP
         # Nasdaq-only members use ICB: drop banks and insurers
@@ -166,9 +168,9 @@ def analyze(df, S=SETTINGS):
     gc_i = crossed_up_within(e30, e50, S["gc_days"])
     if gc_i is None:
         return None
-    rc_i = crossed_up_within(r, r_ema, S["rsi_days"])
-    if rc_i is None:
-        return None
+    r_above = r > r_ema
+    r_up = np.flatnonzero((r_above & ~r_above.shift(1, fill_value=False)).values)
+    rc_i = r_up[-1] if len(r_up) else None
 
     # previous opposite (bearish) cross before the golden cross
     below = e30 < e50
@@ -194,8 +196,9 @@ def analyze(df, S=SETTINGS):
         "gc_days_ago": last - gc_i,
         "rsi35": round(r.iloc[-1], 2),
         "rsi35_ema10": round(r_ema.iloc[-1], 2),
-        "rsi_cross_days_ago": last - rc_i,
-        "rsi_at_cross": round(r.iloc[rc_i], 2),
+        "rsi_above_ema10": bool(r_above.iloc[-1]),
+        "rsi_cross_days_ago": (last - rc_i) if rc_i is not None else None,
+        "rsi_at_cross": round(r.iloc[rc_i], 2) if rc_i is not None else None,
         "gap_pct": round(gap_now, 2),
         "gap_widening": bool(gap_now > gap_then),
         "ema50_slope_pct": round(slope, 2),
@@ -229,7 +232,7 @@ def download(tickers):
 COLS_HE = [
     ("ticker", "מניה"), ("sector", "סקטור"), ("close", "מחיר"), ("gc_days_ago", "חצייה לפני (ימים)"),
     ("gap_pct", "פער 30/50 %"), ("gap_widening", "פער מתרחב"), ("ema50_slope_pct", "שיפוע EMA50 %"),
-    ("rsi_at_cross", "RSI35 בחצייה"), ("days_since_prev_bear_cross", "חצייה הפוכה קודמת (ימים)"),
+    ("rsi35", "RSI35"), ("rsi_above_ema10", "RSI35 מעל EMA10"), ("rsi_cross_days_ago", "חציית RSI לפני (ימים)"), ("days_since_prev_bear_cross", "חצייה הפוכה קודמת (ימים)"),
     ("dist_ema30_atr", "מרחק EMA30 (ATR)"), ("dist_ema200_atr", "מרחק EMA200 (ATR)"),
     ("vol_ratio", "ווליום/ממוצע"), ("atr", "ATR"),
 ]
@@ -243,7 +246,7 @@ def write_html(sig, run_date, n_scanned):
             val = r.get(k, "")
             if k == "ticker":
                 val = f'<a href="https://www.tradingview.com/chart/?symbol={val}" target="_blank">{val}</a>'
-            elif k == "gap_widening":
+            elif k in ("gap_widening", "rsi_above_ema10"):
                 val = "כן" if val else "לא"
             elif pd.isna(val):
                 val = "—"
@@ -261,7 +264,7 @@ table{{border-collapse:collapse;width:100%;background:#161c24}} th,td{{padding:7
 th{{background:#1d2530}} a{{color:#4ea1ff}}
 </style></head><body><main>
 <h1>סורק מארסי</h1>
-<div class="meta">נתוני סגירה {run_date} · נסרקו {n_scanned} מניות · {len(sig)} סיגנלים · EMA30 חוצה EMA50 (עד {SETTINGS['gc_days']} ימים) + RSI35 חוצה EMA10 (עד {SETTINGS['rsi_days']} ימים)</div>
+<div class="meta">נתוני סגירה {run_date} · נסרקו {n_scanned} מניות · {len(sig)} סיגנלים · EMA30 חצה את EMA50 ב-{SETTINGS['gc_days']} הימים האחרונים</div>
 <div class="wrap"><table><tr>{head}</tr>{body}</table></div>
 </main></body></html>"""
     DOCS.mkdir(exist_ok=True)
