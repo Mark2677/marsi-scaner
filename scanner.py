@@ -1,0 +1,292 @@
+"""Marsi scanner — daily swing signals for the desk.
+
+Rules (MASTER_THESIS / steffi.md):
+  1. EMA30 crossed above EMA50 within the last GC_DAYS bars, and is above it today.
+  2. RSI(35) crossed above its EMA(10) within the last RSI_DAYS bars, and is above it today.
+
+Universe: S&P 500 + Nasdaq-100, without banks, insurance, REITs and utilities
+(payment networks, exchanges and data companies stay in).
+
+Outputs:
+  data/marsi_signals.csv        — today's signals (Houston reads this file)
+  data/history/YYYY-MM-DD.csv   — dated copy
+  data/universe.csv             — the universe used
+  docs/index.html               — readable page (Hebrew, RTL, dark)
+
+Data: Yahoo Finance via yfinance, daily bars. This script only reads data; it never trades.
+"""
+
+import io
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+# ---------------------------------------------------------------- settings
+SETTINGS = {
+    "ema_fast": 30,
+    "ema_slow": 50,
+    "ema_long": 200,
+    "rsi_len": 35,
+    "rsi_ema": 10,
+    "atr_len": 14,
+    "vol_ma": 50,
+    "gc_days": 5,        # golden cross counts if it happened within this many bars
+    "rsi_days": 3,       # RSI35 cross counts if it happened within this many bars
+    "gap_check_days": 3, # gap EMA30-EMA50 compared with N bars ago
+    "slope_days": 5,     # EMA50 slope measured over N bars
+    "history_period": "2y",
+}
+
+ROOT = Path(__file__).resolve().parent
+DATA = ROOT / "data"
+DOCS = ROOT / "docs"
+
+EXCLUDED_SECTORS = {"Utilities", "Real Estate"}
+FINANCIALS_KEEP = {
+    "Transaction & Payment Processing Services",
+    "Financial Exchanges & Data",
+}
+
+SP500_URL = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+NDX_URL = "https://en.wikipedia.org/wiki/Nasdaq-100"
+
+
+# ---------------------------------------------------------------- universe
+def _read_tables(url):
+    import urllib.request
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (marsi-scanner)"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        html = r.read().decode("utf-8")
+    return pd.read_html(io.StringIO(html))
+
+
+def _pick(df, *names):
+    for n in names:
+        for c in df.columns:
+            if str(c).strip().lower() == n.lower():
+                return c
+    return None
+
+
+def load_universe():
+    rows = []
+    try:
+        sp = _read_tables(SP500_URL)[0]
+        t, s, sub = _pick(sp, "Symbol"), _pick(sp, "GICS Sector"), _pick(sp, "GICS Sub-Industry")
+        for _, r in sp.iterrows():
+            rows.append({"ticker": str(r[t]), "sector": str(r[s]), "sub_industry": str(r[sub]) if sub else "", "index": "S&P 500"})
+        for tbl in _read_tables(NDX_URL):
+            t = _pick(tbl, "Ticker", "Symbol")
+            if t is None or len(tbl) < 90:
+                continue
+            s = _pick(tbl, "GICS Sector", "ICB Industry")
+            sub = _pick(tbl, "GICS Sub-Industry", "ICB Subsector")
+            for _, r in tbl.iterrows():
+                rows.append({"ticker": str(r[t]), "sector": str(r[s]) if s else "", "sub_industry": str(r[sub]) if sub else "", "index": "Nasdaq-100"})
+            break
+    except Exception as e:  # fall back to the last saved universe
+        cached = DATA / "universe.csv"
+        if cached.exists():
+            print(f"universe download failed ({e}); using cached universe.csv", file=sys.stderr)
+            return pd.read_csv(cached)
+        raise
+
+    uni = pd.DataFrame(rows)
+    uni["ticker"] = uni["ticker"].str.replace(".", "-", regex=False).str.strip()
+    # one row per ticker; S&P 500 classification wins
+    uni = uni.drop_duplicates("ticker", keep="first")
+
+    def excluded(r):
+        if r["sector"] in EXCLUDED_SECTORS:
+            return True
+        if r["sector"] == "Financials" and r["sub_industry"] not in FINANCIALS_KEEP:
+            return True
+        return False
+
+    uni["excluded"] = uni.apply(excluded, axis=1)
+    return uni
+
+
+# ---------------------------------------------------------------- indicators
+def ema(s, n):
+    return s.ewm(span=n, adjust=False).mean()
+
+
+def rsi(close, n):
+    d = close.diff()
+    up = d.clip(lower=0).ewm(alpha=1 / n, adjust=False).mean()
+    dn = (-d.clip(upper=0)).ewm(alpha=1 / n, adjust=False).mean()
+    rs = up / dn.replace(0, np.nan)
+    return 100 - 100 / (1 + rs)
+
+
+def atr(high, low, close, n):
+    prev = close.shift(1)
+    tr = pd.concat([high - low, (high - prev).abs(), (low - prev).abs()], axis=1).max(axis=1)
+    return tr.ewm(alpha=1 / n, adjust=False).mean()
+
+
+def crossed_up_within(a, b, days):
+    """Index of the most recent upward cross of a over b within the last `days` bars, else None."""
+    above = a > b
+    cross = above & ~above.shift(1, fill_value=False)
+    recent = cross.iloc[-days:]
+    hits = np.flatnonzero(recent.values)
+    if len(hits) == 0 or not above.iloc[-1]:
+        return None
+    return len(a) - days + hits[-1]
+
+
+def analyze(df, S=SETTINGS):
+    """Return a dict of signal fields, or None if the Marsi rules are not met."""
+    df = df.dropna(subset=["Close"])
+    if len(df) < S["ema_long"] + 10:
+        return None
+    c, h, l, v = df["Close"], df["High"], df["Low"], df["Volume"]
+    e30, e50, e200 = ema(c, S["ema_fast"]), ema(c, S["ema_slow"]), ema(c, S["ema_long"])
+    r = rsi(c, S["rsi_len"])
+    r_ema = ema(r, S["rsi_ema"])
+    a = atr(h, l, c, S["atr_len"])
+
+    gc_i = crossed_up_within(e30, e50, S["gc_days"])
+    if gc_i is None:
+        return None
+    rc_i = crossed_up_within(r, r_ema, S["rsi_days"])
+    if rc_i is None:
+        return None
+
+    # previous opposite (bearish) cross before the golden cross
+    below = e30 < e50
+    bear = below & ~below.shift(1, fill_value=False)
+    prev_bear = np.flatnonzero(bear.values[:gc_i])
+    days_since_prev = (len(c) - 1 - prev_bear[-1]) if len(prev_bear) else None
+
+    last = len(c) - 1
+    k = S["gap_check_days"]
+    gap_now = (e30.iloc[-1] - e50.iloc[-1]) / c.iloc[-1] * 100
+    gap_then = (e30.iloc[-1 - k] - e50.iloc[-1 - k]) / c.iloc[-1 - k] * 100
+    slope = (e50.iloc[-1] / e50.iloc[-1 - S["slope_days"]] - 1) * 100
+    atr_now = a.iloc[-1]
+    vol_ma = v.rolling(S["vol_ma"]).mean().iloc[-1]
+
+    return {
+        "date": df.index[-1].strftime("%Y-%m-%d"),
+        "close": round(c.iloc[-1], 2),
+        "atr": round(atr_now, 2),
+        "ema30": round(e30.iloc[-1], 2),
+        "ema50": round(e50.iloc[-1], 2),
+        "ema200": round(e200.iloc[-1], 2),
+        "gc_days_ago": last - gc_i,
+        "rsi35": round(r.iloc[-1], 2),
+        "rsi35_ema10": round(r_ema.iloc[-1], 2),
+        "rsi_cross_days_ago": last - rc_i,
+        "rsi_at_cross": round(r.iloc[rc_i], 2),
+        "gap_pct": round(gap_now, 2),
+        "gap_widening": bool(gap_now > gap_then),
+        "ema50_slope_pct": round(slope, 2),
+        "days_since_prev_bear_cross": days_since_prev,
+        "dist_ema30_atr": round((c.iloc[-1] - e30.iloc[-1]) / atr_now, 2),
+        "dist_ema200_atr": round((c.iloc[-1] - e200.iloc[-1]) / atr_now, 2),
+        "vol_ratio": round(v.iloc[-1] / vol_ma, 2) if vol_ma else None,
+    }
+
+
+# ---------------------------------------------------------------- data
+def download(tickers):
+    import yfinance as yf
+    out = {}
+    for i in range(0, len(tickers), 100):
+        chunk = tickers[i:i + 100]
+        raw = yf.download(chunk, period=SETTINGS["history_period"], interval="1d",
+                          auto_adjust=False, group_by="ticker", threads=True, progress=False)
+        for t in chunk:
+            try:
+                df = raw[t] if len(chunk) > 1 else raw
+                df = df[["Open", "High", "Low", "Close", "Volume"]].dropna(how="all")
+                if len(df):
+                    out[t] = df
+            except KeyError:
+                pass
+    return out
+
+
+# ---------------------------------------------------------------- output
+COLS_HE = [
+    ("ticker", "מניה"), ("sector", "סקטור"), ("close", "מחיר"), ("gc_days_ago", "חצייה לפני (ימים)"),
+    ("gap_pct", "פער 30/50 %"), ("gap_widening", "פער מתרחב"), ("ema50_slope_pct", "שיפוע EMA50 %"),
+    ("rsi_at_cross", "RSI35 בחצייה"), ("days_since_prev_bear_cross", "חצייה הפוכה קודמת (ימים)"),
+    ("dist_ema30_atr", "מרחק EMA30 (ATR)"), ("dist_ema200_atr", "מרחק EMA200 (ATR)"),
+    ("vol_ratio", "ווליום/ממוצע"), ("atr", "ATR"),
+]
+
+
+def write_html(sig, run_date, n_scanned):
+    rows = []
+    for _, r in sig.iterrows():
+        cells = []
+        for k, _ in COLS_HE:
+            val = r.get(k, "")
+            if k == "ticker":
+                val = f'<a href="https://www.tradingview.com/chart/?symbol={val}" target="_blank">{val}</a>'
+            elif k == "gap_widening":
+                val = "כן" if val else "לא"
+            elif pd.isna(val):
+                val = "—"
+            cells.append(f"<td>{val}</td>")
+        rows.append("<tr>" + "".join(cells) + "</tr>")
+    head = "".join(f"<th>{h}</th>" for _, h in COLS_HE)
+    body = "\n".join(rows) if rows else f'<tr><td colspan="{len(COLS_HE)}">אין סיגנלים היום</td></tr>'
+    html = f"""<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>סורק מארסי</title>
+<style>
+body{{margin:0;background:#0f1419;color:#e6e9ee;font:15px/1.5 "Segoe UI",Arial,sans-serif}}
+main{{max-width:1200px;margin:0 auto;padding:20px 16px}} h1{{font-size:22px;margin:0 0 4px}}
+.meta{{color:#9aa5b1;font-size:13px;margin-bottom:14px}} .wrap{{overflow-x:auto;border:1px solid #2a3441;border-radius:8px}}
+table{{border-collapse:collapse;width:100%;background:#161c24}} th,td{{padding:7px 9px;border-bottom:1px solid #2a3441;white-space:nowrap;text-align:start}}
+th{{background:#1d2530}} a{{color:#4ea1ff}}
+</style></head><body><main>
+<h1>סורק מארסי</h1>
+<div class="meta">נתוני סגירה {run_date} · נסרקו {n_scanned} מניות · {len(sig)} סיגנלים · EMA30 חוצה EMA50 (עד {SETTINGS['gc_days']} ימים) + RSI35 חוצה EMA10 (עד {SETTINGS['rsi_days']} ימים)</div>
+<div class="wrap"><table><tr>{head}</tr>{body}</table></div>
+</main></body></html>"""
+    DOCS.mkdir(exist_ok=True)
+    (DOCS / "index.html").write_text(html, encoding="utf-8")
+
+
+def main():
+    DATA.mkdir(exist_ok=True)
+    (DATA / "history").mkdir(exist_ok=True)
+
+    uni = load_universe()
+    uni.to_csv(DATA / "universe.csv", index=False)
+    active = uni[~uni["excluded"]]
+    tickers = sorted(active["ticker"].unique().tolist())
+
+    prices = download(tickers)
+    signals = []
+    for t, df in prices.items():
+        try:
+            res = analyze(df)
+        except Exception as e:
+            print(f"{t}: {e}", file=sys.stderr)
+            continue
+        if res:
+            meta = active[active["ticker"] == t].iloc[0]
+            signals.append({"ticker": t, "sector": meta["sector"], "sub_industry": meta["sub_industry"], **res})
+
+    sig = pd.DataFrame(signals)
+    if len(sig):
+        sig = sig.sort_values(["gap_widening", "gc_days_ago"], ascending=[False, True])
+    run_date = sig["date"].max() if len(sig) else datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+    sig.to_csv(DATA / "marsi_signals.csv", index=False)
+    sig.to_csv(DATA / "history" / f"{run_date}.csv", index=False)
+    write_html(sig, run_date, len(prices))
+    print(f"scanned {len(prices)} / {len(tickers)} tickers, {len(sig)} signals ({run_date})")
+
+
+if __name__ == "__main__":
+    main()
