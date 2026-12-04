@@ -4,7 +4,7 @@ Rule (PM decision 2026-12-04):
   1. EMA30 above EMA50 today (golden cross and/or already above). Days since the cross are reported.
   2. RSI(35) above its EMA(10) today, or crossed above it within the last RSI_RECENT_DAYS bars.
 
-Universe: S&P 500 + Nasdaq-100, without banks, insurance, REITs and utilities
+Universe: Russell 1000 + Nasdaq-100, without banks, insurance, REITs and utilities
 (payment networks, exchanges, data companies and real-estate services stay in).
 
 Outputs:
@@ -75,50 +75,113 @@ def _pick(df, *names):
     return None
 
 
+IWB_URL = ("https://www.ishares.com/us/products/239707/ishares-russell-1000-etf/"
+           "1467271812596.ajax?fileType=csv&fileName=IWB_holdings&dataType=fund")
+TICKER_FIX = {"BRKB": "BRK-B", "BFB": "BF-B", "BFA": "BF-A", "LENB": "LEN-B", "HEIA": "HEI-A"}
+
+
+def _get(url):
+    import urllib.request
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (marsi-scanner)"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return r.read().decode("utf-8-sig", errors="replace")
+
+
+def _russell1000():
+    """Russell 1000 members from the iShares IWB holdings file (GICS sector, no sub-industry)."""
+    text = _get(IWB_URL)
+    lines = text.splitlines()
+    start = next(i for i, l in enumerate(lines) if l.startswith("Ticker,"))
+    df = pd.read_csv(io.StringIO("\n".join(lines[start:])), on_bad_lines="skip")
+    df = df[df["Asset Class"].astype(str).str.strip() == "Equity"]
+    out = []
+    for _, r in df.iterrows():
+        t = str(r["Ticker"]).strip()
+        if not t or t == "-" or t == "nan":
+            continue
+        out.append({"ticker": TICKER_FIX.get(t, t), "sector": str(r["Sector"]).strip(),
+                    "sub_industry": "", "index": "Russell 1000"})
+    return out
+
+
+def _yahoo_industry(tickers):
+    """Yahoo industry for the few names that need it (Financials / Real Estate), cached."""
+    cache_path = DATA / "industry_cache.csv"
+    cache = pd.read_csv(cache_path) if cache_path.exists() else pd.DataFrame(columns=["ticker", "industry"])
+    known = dict(zip(cache["ticker"], cache["industry"]))
+    missing = [t for t in tickers if t not in known]
+    if missing:
+        import yfinance as yf
+        for t in missing:
+            try:
+                known[t] = yf.Ticker(t).info.get("industry", "") or ""
+            except Exception:
+                known[t] = ""
+        DATA.mkdir(exist_ok=True)
+        pd.DataFrame({"ticker": list(known), "industry": list(known.values())}).to_csv(cache_path, index=False)
+    return known
+
+
 def load_universe():
     rows = []
+    try:
+        rows += _russell1000()
+        print(f"Russell 1000: {len(rows)} equities", file=sys.stderr)
+    except Exception as e:
+        print(f"WARNING: Russell 1000 download failed ({e})", file=sys.stderr)
+
+    gics_sub = {}
     try:
         sp = _read_tables(SP500_URL)[0]
         t, s, sub = _pick(sp, "Symbol"), _pick(sp, "GICS Sector"), _pick(sp, "GICS Sub-Industry")
         for _, r in sp.iterrows():
-            rows.append({"ticker": str(r[t]), "sector": str(r[s]), "sub_industry": str(r[sub]) if sub else "", "index": "S&P 500"})
-        ndx_found = False
+            tk = str(r[t]).replace(".", "-").strip()
+            gics_sub[tk] = str(r[sub]) if sub else ""
+            if not rows:  # Russell file failed: fall back to S&P 500 members
+                rows.append({"ticker": tk, "sector": str(r[s]), "sub_industry": "", "index": "S&P 500"})
         for tbl in _read_tables(NDX_URL):
             t = _pick(tbl, "Ticker", "Symbol")
             if t is None or not 90 <= len(tbl) <= 110:
                 continue
-            ndx_found = True
-            print(f"Nasdaq-100 table: {len(tbl)} rows, columns {list(tbl.columns)}", file=sys.stderr)
             s = _pick(tbl, "GICS Sector", "ICB Industry")
             sub = _pick(tbl, "GICS Sub-Industry", "ICB Subsector")
             for _, r in tbl.iterrows():
-                rows.append({"ticker": str(r[t]), "sector": str(r[s]) if s else "", "sub_industry": str(r[sub]) if sub else "", "index": "Nasdaq-100"})
+                rows.append({"ticker": str(r[t]), "sector": str(r[s]) if s else "",
+                             "sub_industry": str(r[sub]) if sub else "", "index": "Nasdaq-100"})
             break
-        if not ndx_found:
-            print("WARNING: Nasdaq-100 table not found; scanning S&P 500 only", file=sys.stderr)
-    except Exception as e:  # fall back to the last saved universe
+    except Exception as e:
+        print(f"WARNING: Wikipedia lists failed ({e})", file=sys.stderr)
+
+    if not rows:
         cached = DATA / "universe.csv"
         if cached.exists():
-            print(f"universe download failed ({e}); using cached universe.csv", file=sys.stderr)
+            print("universe download failed; using cached universe.csv", file=sys.stderr)
             return pd.read_csv(cached)
-        raise
+        raise RuntimeError("no universe source available")
 
     uni = pd.DataFrame(rows)
     uni["ticker"] = uni["ticker"].str.replace(".", "-", regex=False).str.strip()
-    # one row per ticker; S&P 500 classification wins
-    uni = uni.drop_duplicates("ticker", keep="first")
+    uni = uni.drop_duplicates("ticker", keep="first")  # Russell 1000 (GICS) wins over Nasdaq-100 (ICB)
+
+    # sub-industry: GICS from the S&P 500 list, else Yahoo industry for Financials / Real Estate
+    uni["sub_industry"] = [gics_sub.get(t, s) or s for t, s in zip(uni["ticker"], uni["sub_industry"])]
+    need = uni[(uni["sector"].isin(["Financials", "Real Estate"])) & (uni["sub_industry"].isin(["", "nan"]))]["ticker"].tolist()
+    if need:
+        ind = _yahoo_industry(need)
+        uni["sub_industry"] = [ind.get(t, s) if t in need else s for t, s in zip(uni["ticker"], uni["sub_industry"])]
 
     def excluded(r):
-        if r["sector"] in EXCLUDED_SECTORS:
+        sector, sub = str(r["sector"]), str(r["sub_industry"])
+        low = sub.lower()
+        if sector == "Utilities":
             return True
-        sub_all = str(r["sub_industry"])
-        if r["sector"] == "Real Estate" and ("REIT" in sub_all or "Investment Trust" in sub_all):
-            return True
-        if r["index"] == "S&P 500":  # GICS
-            return r["sector"] == "Financials" and r["sub_industry"] not in FINANCIALS_KEEP
-        # Nasdaq-only members use ICB: drop banks and insurers
-        sub = str(r["sub_industry"]).lower()
-        return r["sector"] == "Financials" and ("bank" in sub or "insur" in sub)
+        if sector == "Real Estate":
+            return "reit" in low or "investment trust" in low
+        if sector == "Financials":
+            if sub in FINANCIALS_KEEP:
+                return False
+            return any(k in low for k in ("bank", "insur", "thrift", "mortgage", "reinsur"))
+        return False
 
     uni["excluded"] = uni.apply(excluded, axis=1)
     return uni
