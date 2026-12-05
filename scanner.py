@@ -17,6 +17,8 @@ Data: Yahoo Finance via yfinance, daily bars. This script only reads data; it ne
 """
 
 import io
+import json
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -103,7 +105,8 @@ def _largest_us(n=TOP_N):
     df = df[~df["symbol"].str.contains(r"[\^ ]", regex=True)]
     df["symbol"] = df["symbol"].str.replace("/", "-", regex=False).str.strip()
     df = df.sort_values("mc", ascending=False).head(n)
-    return [{"ticker": r.symbol, "sector": "", "sub_industry": "", "nasdaq_sector": r.sector,
+    clean = lambda x: re.sub(r"\s+(Class [A-C] )?(Common Stock|Ordinary Shares|Common Shares).*$", "", str(x)).strip()
+    return [{"ticker": r.symbol, "name": clean(r.name), "sector": "", "sub_industry": "", "nasdaq_sector": r.sector,
              "nasdaq_industry": r.industry, "index": f"Top {n} US"} for r in df.itertuples()]
 
 
@@ -113,8 +116,9 @@ def _gics_lists():
     for url, name in ((SP500_URL, "S&P 500"), (SP400_URL, "S&P 400")):
         tbl = _read_tables(url)[0]
         t, s, sub = _pick(tbl, "Symbol"), _pick(tbl, "GICS Sector"), _pick(tbl, "GICS Sub-Industry")
+        sec = _pick(tbl, "Security")
         for _, r in tbl.iterrows():
-            gics[str(r[t]).replace(".", "-").strip()] = (str(r[s]), str(r[sub]), name)
+            gics[str(r[t]).replace(".", "-").strip()] = (str(r[s]), str(r[sub]), name, str(r[sec]) if sec else "")
     return gics
 
 
@@ -123,8 +127,8 @@ def _nasdaq100():
         t = _pick(tbl, "Ticker", "Symbol")
         if t is None or not 90 <= len(tbl) <= 110:
             continue
-        s, sub = _pick(tbl, "ICB Industry"), _pick(tbl, "ICB Subsector")
-        return [{"ticker": str(r[t]).replace(".", "-").strip(), "sector": "", "sub_industry": "",
+        s, sub, co = _pick(tbl, "ICB Industry"), _pick(tbl, "ICB Subsector"), _pick(tbl, "Company")
+        return [{"ticker": str(r[t]).replace(".", "-").strip(), "name": str(r[co]) if co else "", "sector": "", "sub_industry": "",
                  "nasdaq_sector": str(r[s]) if s else "", "nasdaq_industry": str(r[sub]) if sub else "",
                  "index": "Nasdaq-100"} for _, r in tbl.iterrows()]
     return []
@@ -147,7 +151,7 @@ def load_universe():
 
     # S&P 500 + S&P 400 members are always in (catches mid caps below the top-1,000 cut, e.g. EXPO)
     present = {r["ticker"] for r in rows}
-    rows += [{"ticker": t, "sector": "", "sub_industry": "", "nasdaq_sector": "", "nasdaq_industry": "",
+    rows += [{"ticker": t, "name": v[3], "sector": "", "sub_industry": "", "nasdaq_sector": "", "nasdaq_industry": "",
               "index": v[2]} for t, v in gics.items() if t not in present]
     if not rows:
         if True:
@@ -160,6 +164,7 @@ def load_universe():
     uni = pd.DataFrame(rows).drop_duplicates("ticker", keep="first")
     uni["sector"] = [gics[t][0] if t in gics else "" for t in uni["ticker"]]
     uni["sub_industry"] = [gics[t][1] if t in gics else "" for t in uni["ticker"]]
+    uni["name"] = [gics[t][3] if t in gics and gics[t][3] else n for t, n in zip(uni["ticker"], uni["name"])]
 
     def excluded(r):
         sector, sub = str(r["sector"]), str(r["sub_industry"])
@@ -269,6 +274,11 @@ def analyze(df, S=SETTINGS):
         "dist_ema30_atr": round((c.iloc[-1] - e30.iloc[-1]) / atr_now, 2),
         "dist_ema200_atr": round((c.iloc[-1] - e200.iloc[-1]) / atr_now, 2),
         "vol_ratio": round(v.iloc[-1] / vol_ma, 2) if vol_ma else None,
+        "chg_pct": round((c.iloc[-1] / c.iloc[-2] - 1) * 100, 2),
+        "above_ema200": bool(c.iloc[-1] > e200.iloc[-1]),
+        "chart": {"c": [round(x, 2) for x in c.iloc[-90:]],
+                  "e30": [round(x, 2) for x in e30.iloc[-90:]],
+                  "e50": [round(x, 2) for x in e50.iloc[-90:]]},
     }
 
 
@@ -292,46 +302,36 @@ def download(tickers):
 
 
 # ---------------------------------------------------------------- output
-COLS_HE = [
-    ("ticker", "מניה"), ("sector", "סקטור"), ("close", "מחיר"), ("gc_days_ago", "חצייה לפני (ימים)"),
-    ("gap_pct", "פער 30/50 %"), ("gap_widening", "פער מתרחב"), ("ema50_slope_pct", "שיפוע EMA50 %"),
-    ("rsi35", "RSI35"), ("rsi_above_ema10", "RSI35 מעל EMA10"), ("rsi_cross_days_ago", "חציית RSI לפני (ימים)"), ("days_since_prev_bear_cross", "חצייה הפוכה קודמת (ימים)"),
-    ("dist_ema30_atr", "מרחק EMA30 (ATR)"), ("dist_ema200_atr", "מרחק EMA200 (ATR)"),
-    ("vol_ratio", "ווליום/ממוצע"), ("atr", "ATR"), ("roic_median", "ROIC חציון"), ("fcf_positive_years", "שנות FCF חיובי"),
-]
+def _clean(x):
+    if isinstance(x, (np.integer,)):
+        return int(x)
+    if isinstance(x, (np.floating, float)):
+        return None if np.isnan(x) else round(float(x), 4)
+    if isinstance(x, (np.bool_,)):
+        return bool(x)
+    if isinstance(x, dict):
+        return {k: _clean(v) for k, v in x.items()}
+    if isinstance(x, list):
+        return [_clean(v) for v in x]
+    return x
 
 
-def write_html(sig, run_date, n_scanned):
-    rows = []
-    for _, r in sig.iterrows():
-        cells = []
-        for k, _ in COLS_HE:
-            val = r.get(k, "")
-            if k == "ticker":
-                val = f'<a href="https://www.tradingview.com/chart/?symbol={val}" target="_blank">{val}</a>'
-            elif k in ("gap_widening", "rsi_above_ema10"):
-                val = "כן" if val else "לא"
-            elif pd.isna(val):
-                val = "—"
-            cells.append(f"<td>{val}</td>")
-        rows.append("<tr>" + "".join(cells) + "</tr>")
-    head = "".join(f"<th>{h}</th>" for _, h in COLS_HE)
-    body = "\n".join(rows) if rows else f'<tr><td colspan="{len(COLS_HE)}">אין סיגנלים היום</td></tr>'
-    html = f"""<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1"><title>סורק מארסי</title>
-<style>
-body{{margin:0;background:#0f1419;color:#e6e9ee;font:15px/1.5 "Segoe UI",Arial,sans-serif}}
-main{{max-width:1200px;margin:0 auto;padding:20px 16px}} h1{{font-size:22px;margin:0 0 4px}}
-.meta{{color:#9aa5b1;font-size:13px;margin-bottom:14px}} .wrap{{overflow-x:auto;border:1px solid #2a3441;border-radius:8px}}
-table{{border-collapse:collapse;width:100%;background:#161c24}} th,td{{padding:7px 9px;border-bottom:1px solid #2a3441;white-space:nowrap;text-align:start}}
-th{{background:#1d2530}} a{{color:#4ea1ff}}
-</style></head><body><main>
-<h1>סורק מארסי</h1>
-<div class="meta">נתוני סגירה {run_date} · נסרקו {n_scanned} מניות · {len(sig)} סיגנלים · EMA30 מעל EMA50 (חצייה ב-{SETTINGS['max_gc_days']} הימים האחרונים) · ROIC ≥ {SETTINGS['min_roic']:.0%} · RSI35 מעל EMA10 (או חצה ב-{SETTINGS['rsi_recent_days']} הימים האחרונים)</div>
-<div class="wrap"><table><tr>{head}</tr>{body}</table></div>
-</main></body></html>"""
+def write_page(signals, run_date, n_scanned, n_universe):
+    hist = []
+    for f in sorted((DATA / "history").glob("*.csv"), reverse=True)[:30]:
+        try:
+            h = pd.read_csv(f)
+            hist.append({"date": f.stem, "n": len(h), "fresh": h.loc[h["gc_days_ago"] <= 10, "ticker"].tolist() if len(h) else []})
+        except Exception:
+            pass
+    order = sorted(signals, key=lambda r: (not r["gap_widening"], r["gc_days_ago"]))
+    payload = _clean({
+        "asof": run_date, "generated": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+        "scanned": n_scanned, "universe": n_universe, "params": SETTINGS, "results": order, "history": hist,
+    })
+    tpl = (ROOT / "template.html").read_text(encoding="utf-8")
     DOCS.mkdir(exist_ok=True)
-    (DOCS / "index.html").write_text(html, encoding="utf-8")
+    (DOCS / "index.html").write_text(tpl.replace("/*__DATA__*/null", json.dumps(payload, ensure_ascii=False)), encoding="utf-8")
 
 
 def main():
@@ -366,16 +366,19 @@ def main():
                 qr = quality[quality["ticker"] == t]
                 res["roic_median"] = qr["roic_median"].iloc[0] if len(qr) else None
                 res["fcf_positive_years"] = qr["fcf_positive_years"].iloc[0] if len(qr) else None
-            signals.append({"ticker": t, "sector": meta["sector"] or meta.get("nasdaq_sector", ""), "sub_industry": meta["sub_industry"] or meta.get("nasdaq_industry", ""), "index": meta["index"], **res})
+            txt = lambda *ks: next((str(meta[k]) for k in ks if k in meta and isinstance(meta[k], str) and meta[k] and meta[k] != "nan"), "")
+            signals.append({"ticker": t, "name": txt("name"), "sector": txt("sector", "nasdaq_sector"),
+                            "sub_industry": txt("sub_industry", "nasdaq_industry"), "index": meta["index"], **res})
 
     sig = pd.DataFrame(signals)
     if len(sig):
         sig = sig.sort_values(["gap_widening", "gc_days_ago"], ascending=[False, True])
     run_date = sig["date"].max() if len(sig) else datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
-    sig.to_csv(DATA / "marsi_signals.csv", index=False)
-    sig.to_csv(DATA / "history" / f"{run_date}.csv", index=False)
-    write_html(sig, run_date, len(prices))
+    lean = sig.drop(columns=["chart"]) if "chart" in sig else sig
+    lean.to_csv(DATA / "marsi_signals.csv", index=False)
+    lean.to_csv(DATA / "history" / f"{run_date}.csv", index=False)
+    write_page(signals, run_date, len(prices), len(tickers))
     print(f"scanned {len(prices)} / {len(tickers)} tickers, {len(sig)} signals ({run_date})")
 
 
