@@ -4,7 +4,7 @@ Rule (PM decision 2026-12-04):
   1. EMA30 above EMA50 today, with the golden cross within the last MAX_GC_DAYS bars.
   2. RSI(35) above its EMA(10) today, or crossed above it within the last RSI_RECENT_DAYS bars.
 
-Universe: the 1,000 largest US companies (Russell 1000 proxy) + S&P 500 + S&P 400 + Nasdaq-100, without banks, insurance, REITs and utilities
+Universe: the 1,000 largest US companies (Russell 1000 proxy) + S&P 500 + S&P 400 + Nasdaq-100, without banks, insurance (incl. managed health care), REITs and utilities
 (payment networks, exchanges, data companies and real-estate services stay in).
 
 Outputs:
@@ -83,6 +83,8 @@ SP400_URL = "https://en.wikipedia.org/wiki/List_of_S%26P_400_companies"
 NASDAQ_SCREENER = "https://api.nasdaq.com/api/screener/stocks?tableonly=true&limit=10000&download=true"
 TOP_N = 1000  # Russell 1000 proxy: the 1,000 largest US companies by market cap
 
+MANAGED_CARE_EXTRA = {"CI", "OSCR", "ALHC", "CLOV"}  # health insurers GICS files elsewhere or not at all
+MANAGED_CARE_KEEP = {"HQY"}  # HealthEquity: HSA custodian, not an insurer
 NASDAQ_EXCLUDE_WORDS = ("bank", "savings institution", "insurance", "real estate investment trust",
                         "electric utilities", "water supply", "natural gas distribution", "power generation")
 
@@ -172,11 +174,15 @@ def load_universe():
             low = sub.lower()
             if sector == "Utilities":
                 return True
+            if (sub == "Managed Health Care" and r["ticker"] not in MANAGED_CARE_KEEP) or r["ticker"] in MANAGED_CARE_EXTRA:
+                return True  # health insurers = insurance
             if sector == "Real Estate":
                 return "reit" in low
             if sector == "Financials":
                 return sub not in FINANCIALS_KEEP and any(k in low for k in ("bank", "insur", "thrift", "mortgage"))
             return False
+        if r["ticker"] in MANAGED_CARE_EXTRA:
+            return True
         text = (str(r["nasdaq_sector"]) + " " + str(r["nasdaq_industry"])).lower()
         return any(k in text for k in NASDAQ_EXCLUDE_WORDS) or "utilities" in str(r["nasdaq_sector"]).lower()
 
