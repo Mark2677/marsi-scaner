@@ -1,7 +1,7 @@
 """Marsi scanner — daily swing signals for the desk.
 
 Rule (PM decision 2026-12-04):
-  1. EMA30 above EMA50 today (golden cross and/or already above). Days since the cross are reported.
+  1. EMA30 above EMA50 today, with the golden cross within the last MAX_GC_DAYS bars.
   2. RSI(35) above its EMA(10) today, or crossed above it within the last RSI_RECENT_DAYS bars.
 
 Universe: the 1,000 largest US companies (Russell 1000 proxy) + S&P 500 + S&P 400 + Nasdaq-100, without banks, insurance, REITs and utilities
@@ -33,6 +33,8 @@ SETTINGS = {
     "rsi_ema": 10,
     "atr_len": 14,
     "vol_ma": 50,
+    "max_gc_days": 60,      # golden cross no older than this (PM decision 2026-12-05)
+    "min_roic": 0.15,       # quality filter: ROIC median (PM decision 2026-12-05)
     "rsi_recent_days": 10,  # RSI35 crossed above its EMA10 within this many bars counts even if it slipped back
         "gap_check_days": 3, # gap EMA30-EMA50 compared with N bars ago
     "slope_days": 5,     # EMA50 slope measured over N bars
@@ -223,6 +225,8 @@ def analyze(df, S=SETTINGS):
         return None
     gcs = np.flatnonzero((above & ~above.shift(1, fill_value=False)).values)
     gc_i = gcs[-1] if len(gcs) else 0
+    if len(c) - 1 - gc_i > S["max_gc_days"]:
+        return None
     r_above = r > r_ema
     r_up = np.flatnonzero((r_above & ~r_above.shift(1, fill_value=False)).values)
     rc_i = r_up[-1] if len(r_up) else None
@@ -323,7 +327,7 @@ table{{border-collapse:collapse;width:100%;background:#161c24}} th,td{{padding:7
 th{{background:#1d2530}} a{{color:#4ea1ff}}
 </style></head><body><main>
 <h1>סורק מארסי</h1>
-<div class="meta">נתוני סגירה {run_date} · נסרקו {n_scanned} מניות · {len(sig)} סיגנלים · EMA30 מעל EMA50 · RSI35 מעל EMA10 (או חצה ב-{SETTINGS['rsi_recent_days']} הימים האחרונים)</div>
+<div class="meta">נתוני סגירה {run_date} · נסרקו {n_scanned} מניות · {len(sig)} סיגנלים · EMA30 מעל EMA50 (חצייה ב-{SETTINGS['max_gc_days']} הימים האחרונים) · ROIC ≥ {SETTINGS['min_roic']:.0%} · RSI35 מעל EMA10 (או חצה ב-{SETTINGS['rsi_recent_days']} הימים האחרונים)</div>
 <div class="wrap"><table><tr>{head}</tr>{body}</table></div>
 </main></body></html>"""
     DOCS.mkdir(exist_ok=True)
@@ -340,7 +344,10 @@ def main():
     qpath = DATA / "quality.csv"
     quality = pd.read_csv(qpath) if qpath.exists() else None
     if quality is not None:
-        failed = set(quality.loc[~quality["passed"].astype(bool), "ticker"])
+        ok = quality["passed"].astype(bool) & (
+            quality["roic_median"].fillna(-1).ge(SETTINGS["min_roic"])
+            | quality["note"].astype(str).str.startswith("negative invested capital"))
+        failed = set(quality.loc[~ok, "ticker"])
         active = active[~active["ticker"].isin(failed)]  # not yet checked = kept
         print(f"quality filter: {len(failed)} names removed", file=sys.stderr)
     tickers = sorted(active["ticker"].unique().tolist())

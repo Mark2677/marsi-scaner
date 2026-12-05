@@ -18,7 +18,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-MIN_ROIC = 0.10      # pre-filter is looser than Research's 15% "pass": borderline names still reach Research
+MIN_ROIC = 0.15      # same as Research's "pass" (PM decision 2026-12-05)
 MIN_FCF_YEARS = 3    # of the ~4 annual years Yahoo provides
 DATA = Path(__file__).resolve().parent / "data"
 
