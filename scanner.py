@@ -91,8 +91,12 @@ NASDAQ_EXCLUDE_WORDS = ("bank", "savings institution", "insurance", "real estate
 
 def _get(url, accept="text/html"):
     import urllib.request
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-                                               "Accept": accept, "Accept-Language": "en-US,en;q=0.9"})
+    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+                             "Chrome/131.0 Safari/537.36",
+               "Accept": accept, "Accept-Language": "en-US,en;q=0.9"}
+    if "nasdaq.com" in url:  # the Nasdaq API answers 403 without browser-like origin headers
+        headers.update({"Origin": "https://www.nasdaq.com", "Referer": "https://www.nasdaq.com/"})
+    req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=60) as r:
         return r.read().decode("utf-8-sig", errors="replace")
 
@@ -138,13 +142,23 @@ def _nasdaq100():
 
 def load_universe():
     rows, gics = [], {}
+    cached = DATA / "universe.csv"
     for name, fn in (("largest US", _largest_us), ("Nasdaq-100", _nasdaq100)):
         try:
             got = fn()
-            rows += got
-            print(f"{name}: {len(got)}", file=sys.stderr)
         except Exception as e:
             print(f"WARNING: {name} failed ({type(e).__name__}: {e})", file=sys.stderr)
+            got = []
+        if name == "largest US" and len(got) < TOP_N * 0.9 and cached.exists():
+            # never scan a silently shrunken universe: fall back to the last good top-1,000 list
+            old = pd.read_csv(cached).fillna("")
+            old = old[old["index"].astype(str).str.startswith("Top ")]
+            got = [{"ticker": r.ticker, "name": r.name, "sector": "", "sub_industry": "",
+                    "nasdaq_sector": r.nasdaq_sector, "nasdaq_industry": r.nasdaq_industry,
+                    "index": r.index} for r in old.itertuples()]
+            print(f"WARNING: largest US list unavailable; using cached universe.csv ({len(got)})", file=sys.stderr)
+        rows += got
+        print(f"{name}: {len(got)}", file=sys.stderr)
     try:
         gics = _gics_lists()
         print(f"GICS lists: {len(gics)}", file=sys.stderr)
@@ -157,7 +171,6 @@ def load_universe():
               "index": v[2]} for t, v in gics.items() if t not in present]
     if not rows:
         if True:
-            cached = DATA / "universe.csv"
             if cached.exists():
                 print("universe download failed; using cached universe.csv", file=sys.stderr)
                 return pd.read_csv(cached)
