@@ -350,7 +350,6 @@ AGNCM,AGNC Investment Corp. Depositary Shares rep 6.875% Series D Fixed-to-Float
 AGNCL,AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 7.75% Series G Fixed-Rate Reset Cumulative Redeemable Preferred Stock,,,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
 TDY,Teledyne Technologies,Information Technology,Electronic Equipment & Instruments,Industrials,Industrial Machinery/Components,Top 1000 US,False
 KHC,Kraft Heinz,Consumer Staples,Packaged Foods & Meats,Consumer Staples,Packaged Foods,Top 1000 US,False
-CPRT,Copart,Industrials,Diversified Support Services,Consumer Discretionary,Retail-Auto Dealers and Gas Stations,Top 1000 US,False
 DG,Dollar General,Consumer Staples,Consumer Staples Merchandise Retail,Consumer Discretionary,Department/Specialty Retail Stores,Top 1000 US,False
 EXPE,Expedia Group,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",Consumer Discretionary,Transportation Services,Top 1000 US,False
 RJF,Raymond James Financial,Financials,Investment Banking & Brokerage,Finance,Investment Bankers/Brokers/Service,Top 1000 US,True
@@ -369,6 +368,7 @@ WRB,W. R. Berkley Corporation,Financials,Property & Casualty Insurance,Finance,P
 FWONK,Liberty Media Corporation Series C,,,Industrials,Broadcasting,Top 1000 US,False
 CTSH,Cognizant,Information Technology,IT Consulting & Other Services,Technology,EDP Services,Top 1000 US,False
 MTB,M&T Bank,Financials,Regional Banks,Finance,Major Banks,Top 1000 US,True
+CPRT,Copart,Industrials,Diversified Support Services,Consumer Discretionary,Retail-Auto Dealers and Gas Stations,Top 1000 US,False
 CINF,Cincinnati Financial,Financials,Property & Casualty Insurance,Finance,Property-Casualty Insurers,Top 1000 US,True
 EME,Emcor,Industrials,Construction & Engineering,Industrials,Engineering & Construction,Top 1000 US,False
 MCHPP,Microchip Technology Incorporated Depositary Shares Each Representing a 1/20th Interest in a Share of 7.50% Series A Mandatory Convertible Preferred Stock,,,Technology,Semiconductors,Top 1000 US,False
@@ -402,8 +402,8 @@ PPL,PPL Corporation,Utilities,Electric Utilities,Utilities,Electric Utilities: C
 OMC,Omnicom Group,Communication Services,Advertising,Consumer Discretionary,Advertising,Top 1000 US,False
 HAL,Halliburton,Energy,Oil & Gas Equipment & Services,Energy,Oilfield Services/Equipment,Top 1000 US,False
 STRD,Strategy Inc 10.00% Series A Perpetual Stride Preferred Stock,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
-BRO,Brown & Brown,Financials,Insurance Brokers,Finance,Specialty Insurers,Top 1000 US,True
 CRWV,CoreWeave Inc.,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+BRO,Brown & Brown,Financials,Insurance Brokers,Finance,Specialty Insurers,Top 1000 US,True
 CBRS,Cerebras Systems Inc.,,,Technology,Semiconductors,Top 1000 US,False
 STRK,Strategy Inc 8.00% Series A Perpetual Strike Preferred Stock,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
 STE,Steris,Health Care,Health Care Equipment,Health Care,Industrial Specialties,Top 1000 US,False
@@ -528,10 +528,10 @@ SOFI,SoFi Technologies Inc.,,,Finance,Finance: Consumer Services,Top 1000 US,Fal
 HAS,Hasbro,Consumer Discretionary,Leisure Products,Consumer Discretionary,Recreational Games/Products/Toys,Top 1000 US,False
 CRDO,Credo Technology Group Holding Ltd,,,Technology,Semiconductors,Top 1000 US,False
 JLL,Jones Lang LaSalle,Real Estate,Real Estate Services,Finance,Real Estate,Top 1000 US,False
+RIVN,Rivian Automotive Inc.,,,Industrials,Auto Manufacturing,Top 1000 US,False
 RGA,Reinsurance Group of America,Financials,Reinsurance,Finance,Life Insurance,Top 1000 US,True
 TME,Tencent Music Entertainment Group American Depositary Shares each representing two,,,Consumer Discretionary,Broadcasting,Top 1000 US,False
 CHRW,C.H. Robinson,Industrials,Air Freight & Logistics,Industrials,Integrated Freight & Logistics,Top 1000 US,False
-RIVN,Rivian Automotive Inc.,,,Industrials,Auto Manufacturing,Top 1000 US,False
 CACI,CACI International,Industrials,Diversified Support Services,Technology,EDP Services,Top 1000 US,False
 ULS,UL Solutions,Industrials,Research & Consulting Services,Health Care,Precision Instruments,Top 1000 US,False
 MAS,Masco,Industrials,Building Products,Industrials,Industrial Specialties,Top 1000 US,False
@@ -596,11 +596,11 @@ DOC,Healthpeak Properties,Real Estate,Health Care REITs,Real Estate,Real Estate 
 AVY,Avery Dennison,Materials,Paper & Plastic Packaging Products & Materials,Consumer Discretionary,Containers/Packaging,Top 1000 US,False
 BTSG,BrightSpring Health Services,Health Care,Health Care Services,Health Care,Medical/Nursing Services,Top 1000 US,False
 MOD,Modexus Solutions Inc.,,,Consumer Discretionary,Auto Parts:O.E.M.,Top 1000 US,False
+SAIL,SailPoint Inc.,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
 LOGI,Logitech International S.A.,,,Technology,Computer peripheral equipment,Top 1000 US,False
 DT,Dynatrace,Information Technology,Application Software,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
 FICO,Fair Isaac,Information Technology,Application Software,Consumer Discretionary,Business Services,Top 1000 US,False
 BURL,Burlington Stores,Consumer Discretionary,Apparel Retail,Consumer Discretionary,Department/Specialty Retail Stores,Top 1000 US,False
-SAIL,SailPoint Inc.,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
 MAA,Mid-America Apartment Communities,Real Estate,Multi-Family Residential REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
 KKRS,KKR Group Finance Co. IX LLC 4.625% Subordinated Notes due 2061,,,Finance,Investment Managers,Top 1000 US,False
 CART,Maplebear Inc.,Consumer Staples,Food Retail,Consumer Discretionary,Business Services,Top 1000 US,False
@@ -699,12 +699,12 @@ HZN,Bright Horizon Energy Corporation,Utilities,Multi-Utilities,Utilities,Electr
 R,Ryder,Industrials,Cargo Ground Transportation,Consumer Discretionary,Rental/Leasing Companies,Top 1000 US,False
 OGE,OGE Energy,Utilities,Multi-Utilities,Utilities,Electric Utilities: Central,Top 1000 US,True
 ACM,AECOM,Industrials,Construction & Engineering,Consumer Discretionary,Military/Government/Technical,Top 1000 US,False
+LTH,Life Time Group Holdings Inc.,,,Consumer Discretionary,Hotels/Resorts,Top 1000 US,False
 HRL,Hormel Foods,Consumer Staples,Packaged Foods & Meats,Consumer Staples,Meat/Poultry/Fish,Top 1000 US,False
 UHAL,U-Haul Holding Company,,,Consumer Discretionary,Rental/Leasing Companies,Top 1000 US,False
 LLYVK,Liberty Live Holdings Inc. Series C Liberty Live Group,,,Consumer Discretionary,Services-Misc. Amusement & Recreation,Top 1000 US,False
 KRYS,Krystal Biotech,Health Care,Biotechnology,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),Top 1000 US,False
 EVR,Evercore,Financials,Investment Banking & Brokerage,Finance,Investment Managers,Top 1000 US,True
-CHWY,Chewy,Consumer Discretionary,Other Specialty Retail,Consumer Discretionary,Catalog/Specialty Distribution,Top 1000 US,False
 EGP,EastGroup Properties,Real Estate,Industrial REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
 AIT,Applied Industrial Technologies,Industrials,Trading Companies & Distributors,Consumer Discretionary,Industrial Specialties,Top 1000 US,False
 UHS,Universal Health Services,Health Care,Health Care Facilities,Health Care,Hospital/Nursing Management,Top 1000 US,False
@@ -715,7 +715,7 @@ FIVE,Five Below,Consumer Discretionary,Other Specialty Retail,Consumer Discretio
 LLYVA,Liberty Live Holdings Inc. Series A Liberty Live Group,,,Consumer Discretionary,Services-Misc. Amusement & Recreation,Top 1000 US,False
 ALGN,Align Technology,Health Care,Health Care Supplies,Health Care,Industrial Specialties,Top 1000 US,False
 TGTX,TG Therapeutics Inc.,,,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
-LTH,Life Time Group Holdings Inc.,,,Consumer Discretionary,Hotels/Resorts,Top 1000 US,False
+CHWY,Chewy,Consumer Discretionary,Other Specialty Retail,Consumer Discretionary,Catalog/Specialty Distribution,Top 1000 US,False
 ALSN,Allison Transmission,Industrials,Construction Machinery & Heavy Transportation Equipment,Consumer Discretionary,Auto Parts:O.E.M.,Top 1000 US,False
 DVA,DaVita,Health Care,Health Care Services,Health Care,Misc Health and Biotechnology Services,Top 1000 US,False
 AGNC,AGNC Investment,Financials,Mortgage REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
