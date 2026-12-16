@@ -1,0 +1,79 @@
+ticker,name,sector,sub_industry,index,date,close,atr,ema30,ema50,ema200,gc_days_ago,rsi35,rsi35_ema10,rsi_above_ema10,rsi_cross_days_ago,rsi_at_cross,gap_pct,gap_widening,ema50_slope_pct,days_since_prev_bear_cross,dist_ema30_atr,dist_ema200_atr,vol_ratio,chg_pct,above_ema200,roic_median,fcf_positive_years
+CSCO,Cisco,Information Technology,Communications Equipment,Top 1000 US,2026-12-14,119.01,4.75,106.56,106.24,102.28,0,57.67,54.27,True,14,44.23,0.27,True,2.53,39,2.62,3.52,1.46,1.22,True,0.1872,4.0
+FTNT,Fortinet,Information Technology,Systems Software,Top 1000 US,2026-12-14,168.37,10.01,154.9,154.74,140.68,0,53.93,53.6,True,14,42.88,0.1,True,2.89,28,1.35,2.77,0.92,-2.74,True,,4.0
+INCY,Incyte,Health Care,Biotechnology,Top 1000 US,2026-12-14,123.46,3.93,118.9,118.82,111.98,0,53.66,50.45,True,0,53.66,0.07,True,-0.06,1,1.16,2.92,1.31,5.9,True,0.2671,4.0
+DNTH,Dianthus Therapeutics Inc.,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,2026-12-14,99.0,6.66,91.05,90.63,84.53,1,54.15,51.78,True,3,54.15,0.42,True,1.07,7,1.19,2.17,0.78,-1.7,True,,
+CHWY,Chewy,Consumer Discretionary,Other Specialty Retail,Top 1000 US,2026-12-14,27.56,1.34,22.1,21.72,23.41,2,63.85,55.82,True,7,48.09,1.39,True,4.03,13,4.07,3.1,1.97,3.14,True,0.5547,4.0
+MOD,Modexus Solutions Inc.,Consumer Discretionary,Auto Parts:O.E.M.,Top 1000 US,2026-12-14,252.95,14.45,170.22,165.15,184.12,2,65.34,58.43,True,22,36.49,2.0,True,11.77,107,5.72,4.76,1.16,-0.02,True,0.1643,4.0
+ATI,ATI Inc.,Industrials,Aerospace & Defense,Top 1000 US,2026-12-14,204.92,9.64,190.24,188.37,174.52,4,54.8,53.78,True,12,47.79,0.91,True,1.95,56,1.52,3.16,1.17,0.09,True,0.1603,3.0
+MSA,MSA Safety,Industrials,Office Services & Supplies,Top 1000 US,2026-12-14,185.44,5.02,180.98,180.34,177.45,4,53.28,53.04,True,1,53.27,0.35,True,0.73,28,0.89,1.59,0.79,0.02,True,0.1544,4.0
+LSCC,Lattice Semiconductor,Information Technology,Semiconductors,Top 1000 US,2026-12-14,153.72,10.94,124.13,120.59,113.93,6,59.85,56.09,True,10,50.4,2.3,True,4.47,43,2.71,3.64,3.01,3.15,True,0.2361,4.0
+EAT,Brinker International,Consumer Discretionary,Restaurants,Top 1000 US,2026-12-14,216.72,9.86,206.83,205.53,188.23,7,53.49,52.29,True,1,53.0,0.6,True,0.58,22,1.0,2.89,1.56,0.91,True,0.1593,4.0
+GE,GE Aerospace,Industrials,Aerospace & Defense,Top 1000 US,2026-12-14,338.4,9.99,329.3,326.72,321.01,8,53.04,53.24,False,1,55.15,0.76,True,0.92,67,0.91,1.74,1.19,-2.25,True,0.309,4.0
+LQDA,Liquidia Corporation,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,2026-12-14,65.99,3.6,57.09,55.62,53.69,8,57.54,55.48,True,0,57.54,2.22,True,3.34,66,2.48,3.42,0.72,8.22,True,,
+WWD,"Woodward, Inc.",Industrials,Electrical Components & Equipment,Top 1000 US,2026-12-14,361.43,13.69,346.36,342.09,342.15,8,53.71,53.9,False,1,54.82,1.18,True,1.28,89,1.1,1.41,1.31,-1.47,True,0.1551,4.0
+CPNG,Coupang Inc.,Consumer Discretionary,Catalog/Specialty Distribution,Top 1000 US,2026-12-14,17.47,0.66,16.06,15.75,17.31,10,57.78,55.97,True,14,48.14,1.76,True,2.32,153,2.14,0.25,0.96,0.75,True,0.1777,3.0
+PDD,PDD Holdings,Technology,EDP Services,Nasdaq-100,2026-12-14,86.08,3.2,84.92,83.78,88.93,12,52.34,54.66,False,1,58.05,1.33,True,1.3,263,0.36,-0.89,1.57,-5.94,False,0.3693,4.0
+HSY,Hershey Company (The),Consumer Staples,Packaged Foods & Meats,Top 1000 US,2026-12-14,178.29,5.27,176.34,174.89,179.23,17,52.19,52.91,False,6,52.9,0.81,True,0.6,73,0.37,-0.18,1.18,-0.76,False,0.2243,4.0
+VIK,Viking Holdings Ltd,Consumer Discretionary,Marine Transportation,Top 1000 US,2026-12-14,95.18,3.58,96.14,93.72,86.81,18,52.1,56.94,False,4,58.29,2.54,True,1.51,73,-0.27,2.34,1.44,-6.04,True,0.4654,3.0
+APP,AppLovin,Communication Services,Advertising,Top 1000 US,2026-12-14,431.93,25.64,387.01,367.96,394.7,20,57.9,57.84,True,4,58.73,4.41,True,4.39,105,1.75,1.45,1.12,-3.7,True,0.3309,4.0
+ACM,AECOM,Industrials,Construction & Engineering,Top 1000 US,2026-12-14,82.97,2.68,78.24,74.56,76.31,22,61.41,63.61,False,3,66.14,4.44,True,2.67,265,1.76,2.48,0.92,2.12,True,0.1649,4.0
+GVA,Granite Construction Incorporated,Industrials,Military/Government/Technical,Top 1000 US,2026-12-14,130.02,4.63,124.94,123.19,122.18,22,54.29,53.91,True,1,54.45,1.35,True,1.14,103,1.1,1.69,1.03,-0.2,True,,
+TDG,TransDigm Group,Industrials,Aerospace & Defense,Top 1000 US,2026-12-14,1257.28,35.21,1200.89,1187.76,1212.88,23,55.98,55.06,True,4,53.15,1.05,True,1.34,86,1.6,1.26,1.08,-2.21,True,0.1753,4.0
+CELH,Celsius Holdings,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,Top 1000 US,2026-12-14,34.53,1.97,32.25,31.38,33.06,24,55.88,56.08,False,7,55.84,2.52,True,2.74,66,1.16,0.75,1.02,-2.49,True,0.228,4.0
+DPZ,Domino's,Consumer Discretionary,Restaurants,Top 1000 US,2026-12-14,366.1,8.72,349.52,341.27,344.92,24,59.82,59.65,True,7,58.21,2.25,True,1.69,62,1.9,2.43,0.81,-0.71,True,0.6836,4.0
+NYT,New York Times Company,Communication Services,Publishing,Top 1000 US,2026-12-14,73.98,2.09,71.38,70.55,70.06,24,55.39,54.32,True,7,53.16,1.13,True,0.98,143,1.24,1.87,0.9,0.15,True,0.1604,4.0
+ALV,Autoliv,Consumer Discretionary,Automotive Parts & Equipment,S&P 400,2026-12-14,118.5,3.06,119.29,118.94,118.28,25,49.74,50.92,False,1,52.97,0.29,True,0.22,62,-0.26,0.07,0.82,-3.29,True,0.1595,4.0
+CPRT,Copart,Industrials,Diversified Support Services,Top 1000 US,2026-12-14,32.72,1.17,30.78,30.54,32.47,25,55.51,51.77,True,3,50.71,0.73,True,0.67,57,1.66,0.21,1.18,2.19,True,0.2083,4.0
+MCD,McDonald's,Consumer Discretionary,Restaurants,Top 1000 US,2026-12-14,287.52,5.31,275.59,270.37,274.88,25,60.23,58.64,True,2,58.43,1.81,True,1.14,179,2.25,2.38,0.97,1.32,True,0.1939,4.0
+VVV,Valvoline,Consumer Discretionary,Automotive Retail,S&P 400,2026-12-14,37.5,1.36,36.66,35.52,34.48,26,55.44,57.97,False,8,59.82,3.02,True,1.71,84,0.62,2.22,0.72,-2.27,True,0.1583,3.0
+DUOL,Duolingo,Consumer Discretionary,Education Services,Top 1000 US,2026-12-14,161.4,9.91,155.92,152.59,153.32,27,53.48,53.9,False,1,55.09,2.06,True,1.62,28,0.55,0.82,0.43,-2.99,True,0.4577,4.0
+LYV,Live Nation Entertainment,Communication Services,Movies & Entertainment,Top 1000 US,2026-12-14,193.62,4.45,185.12,182.01,171.9,27,60.04,59.51,True,14,53.86,1.6,True,1.46,63,1.91,4.88,1.71,-1.18,True,0.3963,4.0
+NOC,Northrop Grumman,Industrials,Aerospace & Defense,Top 1000 US,2026-12-14,574.49,12.92,557.18,549.31,556.72,30,56.16,55.88,True,0,56.16,1.37,True,0.95,73,1.34,1.38,0.84,1.06,True,0.1663,4.0
+YUM,Yum! Brands,Consumer Discretionary,Restaurants,Top 1000 US,2026-12-14,170.5,3.31,163.3,159.74,153.89,31,61.3,60.08,True,1,60.37,2.09,True,1.31,102,2.17,5.02,1.16,0.81,True,0.4876,4.0
+VRSK,Verisk Analytics,Industrials,Research & Consulting Services,Top 1000 US,2026-12-14,211.84,6.7,202.82,198.7,196.48,35,57.04,55.82,True,4,56.96,1.94,True,1.36,66,1.35,2.29,1.32,0.37,True,0.3091,4.0
+BAH,Booz Allen Hamilton,Industrials,Research & Consulting Services,Top 1000 US,2026-12-14,106.08,3.71,93.19,88.44,82.05,36,67.11,66.95,True,12,59.09,4.48,True,5.15,49,3.48,6.48,0.82,-1.3,True,0.2065,4.0
+CBOE,Cboe Global Markets,Financials,Financial Exchanges & Data,S&P 500,2026-12-14,367.36,10.94,359.57,346.2,306.38,40,57.69,60.3,False,9,59.51,3.64,True,2.02,61,0.71,5.57,0.62,-1.9,True,0.1606,4.0
+HRB,H&R Block,Consumer Discretionary,Specialized Consumer Services,Top 1000 US,2026-12-14,48.01,1.99,48.51,48.1,44.77,40,50.7,52.29,False,7,49.53,0.86,True,0.81,51,-0.25,1.63,1.09,-1.25,True,0.6355,4.0
+TEX,Terex,Industrials,Construction Machinery & Heavy Transportation Equipment,Top 1000 US,2026-12-14,55.39,2.67,57.46,57.35,58.75,6,47.64,50.46,False,3,53.29,0.2,False,0.11,72,-0.77,-1.26,0.64,-2.14,False,0.1535,4.0
+MPWR,Monolithic Power Systems,Information Technology,Semiconductors,Top 1000 US,2026-12-14,1288.3,91.86,1311.92,1307.3,1274.61,7,49.47,50.47,False,1,51.38,0.36,False,0.2,15,-0.26,0.15,0.79,-5.36,True,0.2537,4.0
+PPC,Pilgrim's Pride,Consumer Staples,Packaged Foods & Meats,Top 1000 US,2026-12-14,28.96,1.23,28.76,28.72,31.17,7,50.43,50.28,True,0,50.43,0.16,False,-0.03,56,0.16,-1.79,0.94,5.27,False,0.166,4.0
+EEFT,Euronet Worldwide,Financials,Transaction & Payment Processing Services,S&P 400,2026-12-14,68.67,2.51,68.14,67.99,71.14,11,50.59,50.37,True,0,50.59,0.22,False,-0.03,79,0.21,-0.98,0.8,1.12,False,0.2109,4.0
+IBP,Installed Building Products Inc.,Consumer Discretionary,Homebuilding,Top 1000 US,2026-12-14,223.22,10.09,228.38,223.73,229.76,19,50.25,53.53,False,3,56.44,2.08,False,0.86,66,-0.51,-0.65,1.61,-2.37,False,0.2097,4.0
+ALSN,Allison Transmission,Industrials,Construction Machinery & Heavy Transportation Equipment,Top 1000 US,2026-12-14,123.34,4.83,123.42,121.7,117.18,20,51.34,53.41,False,3,55.3,1.39,False,0.74,55,-0.02,1.27,0.87,-2.74,True,0.2257,4.0
+ROL,"Rollins, Inc.",Industrials,Environmental & Facilities Services,Top 1000 US,2026-12-14,37.79,1.09,37.13,36.74,42.01,22,52.41,51.76,True,0,52.41,1.05,False,0.38,196,0.6,-3.86,0.71,1.42,False,0.2387,4.0
+LNTH,Lantheus Holdings,Health Care,Health Care Supplies,Top 1000 US,2026-12-14,102.0,0.42,101.7,101.39,95.16,23,54.61,55.18,False,7,56.28,0.3,False,0.15,56,0.73,16.36,0.51,-0.1,True,0.2975,4.0
+AYI,Acuity Inc.[3],Industrials,Electrical Components & Equipment,Top 1000 US,2026-12-14,309.15,10.95,320.37,320.34,318.78,24,47.03,49.41,False,4,50.99,0.01,False,-0.24,63,-1.02,-0.88,0.73,-1.98,False,0.1721,4.0
+HON,Honeywell Technologies,Industrials,Industrial Conglomerates,Top 1000 US,2026-12-14,224.17,6.3,225.87,223.61,223.92,24,50.62,53.44,False,4,54.74,1.01,False,0.55,80,-0.27,0.04,0.78,-1.58,True,0.169,4.0
+PEP,PepsiCo,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,Top 1000 US,2026-12-14,138.81,3.01,138.7,138.15,141.03,25,50.73,49.57,True,0,50.73,0.39,False,-0.33,155,0.04,-0.74,1.42,3.61,False,0.1861,4.0
+AWI,Armstrong World Industries Inc,Industrials,Plastic Products,Top 1000 US,2026-12-14,175.57,5.26,176.56,174.17,171.06,26,51.55,54.27,False,3,55.82,1.36,False,0.6,61,-0.19,0.86,0.71,-2.35,True,0.2233,4.0
+JHX,James Hardie Industries,Materials,Construction Materials,S&P 400,2026-12-14,25.33,1.14,27.19,27.18,25.79,26,45.59,48.63,False,7,53.2,0.04,False,-1.06,51,-1.63,-0.4,0.45,-2.01,False,0.1733,4.0
+PHM,PulteGroup,Consumer Discretionary,Homebuilding,Top 1000 US,2026-12-14,119.87,4.36,125.86,125.06,123.7,26,47.04,50.42,False,3,52.08,0.67,False,-0.25,67,-1.37,-0.88,0.85,-3.3,False,0.2377,4.0
+HD,Home Depot (The),Consumer Discretionary,Home Improvement Retail,Top 1000 US,2026-12-14,339.63,8.21,344.02,337.95,336.04,27,51.75,55.27,False,6,58.44,1.79,False,0.52,71,-0.54,0.44,0.76,-1.85,True,0.291,4.0
+PAYX,Paychex,Industrials,Human Resource & Employment Services,Top 1000 US,2026-12-14,109.28,2.9,113.99,113.61,111.46,27,46.49,50.16,False,6,52.72,0.34,False,-0.19,53,-1.62,-0.75,0.98,-1.21,False,0.3881,4.0
+SHW,Sherwin-Williams,Materials,Specialty Chemicals,Top 1000 US,2026-12-14,343.46,9.38,350.08,346.25,338.19,28,49.94,52.91,False,3,54.66,1.12,False,0.28,64,-0.71,0.56,0.75,-2.42,True,0.1733,4.0
+FERG,Ferguson Enterprises,Industrials,Trading Companies & Distributors,S&P 500,2026-12-14,241.37,8.21,249.38,245.15,236.89,29,49.6,53.86,False,3,56.72,1.75,False,0.45,72,-0.98,0.55,0.86,-2.8,True,0.1947,4.0
+POOL,Pool Corporation,Consumer Discretionary,Industrial Specialties,Top 1000 US,2026-12-14,207.32,7.24,209.89,204.02,206.9,30,52.8,56.33,False,8,58.34,2.83,False,1.01,100,-0.36,0.06,0.53,-2.24,True,0.2044,4.0
+SSD,Simpson Manufacturing,Industrials,Building Products,Top 1000 US,2026-12-14,186.84,5.9,193.08,191.19,186.07,30,48.43,51.54,False,6,54.69,1.01,False,-0.07,75,-1.06,0.13,0.72,-1.77,True,0.1775,4.0
+AOS,A. O. Smith,Industrials,Building Products,Top 1000 US,2026-12-14,63.35,1.75,64.33,63.4,62.93,31,50.89,53.8,False,7,56.71,1.47,False,0.33,68,-0.56,0.24,0.79,-1.45,True,0.2931,4.0
+CROX,Crocs,Consumer Discretionary,Footwear,Top 1000 US,2026-12-14,145.92,6.01,153.0,147.3,125.06,31,51.57,57.42,False,9,61.81,3.91,False,0.9,68,-1.18,3.47,0.83,-5.1,True,0.2419,4.0
+ITW,Illinois Tool Works,Industrials,Industrial Machinery & Supplies & Components,Top 1000 US,2026-12-14,271.08,6.16,280.94,279.74,272.72,31,46.27,50.62,False,3,53.48,0.44,False,-0.13,63,-1.6,-0.27,0.77,-1.23,False,0.3079,4.0
+MCO,Moody's Corporation,Financials,Financial Exchanges & Data,Top 1000 US,2026-12-14,468.08,12.57,486.76,485.77,478.6,31,46.44,49.81,False,6,51.7,0.21,False,-0.1,57,-1.49,-0.84,0.84,-1.45,False,0.2392,4.0
+EW,Edwards Lifesciences,Health Care,Health Care Equipment,Top 1000 US,2026-12-14,105.5,2.46,103.01,99.95,90.71,33,60.11,61.63,False,6,64.04,2.9,False,1.34,56,1.01,6.02,1.18,-0.31,True,0.192,4.0
+IDXX,Idexx Laboratories,Health Care,Health Care Equipment,Top 1000 US,2026-12-14,692.53,19.19,684.21,655.56,599.57,33,57.94,61.51,False,4,63.21,4.14,False,1.87,79,0.43,4.85,0.83,-2.54,True,0.4082,4.0
+KMB,Kimberly-Clark,Consumer Staples,Household Products,Top 1000 US,2026-12-14,104.47,2.6,107.19,106.66,106.25,33,48.14,50.36,False,8,53.11,0.5,False,-0.23,65,-1.05,-0.69,1.29,-0.17,False,0.22,4.0
+OTIS,Otis Worldwide,Industrials,Industrial Machinery & Supplies & Components,Top 1000 US,2026-12-14,69.82,1.82,75.39,74.73,75.95,33,43.3,49.9,False,6,58.25,0.95,False,-0.84,191,-3.06,-3.36,0.76,-1.59,False,1.1995,4.0
+MAS,Masco,Industrials,Building Products,Top 1000 US,2026-12-14,80.33,2.5,83.17,81.11,74.77,34,50.88,56.37,False,8,60.13,2.56,False,0.58,72,-1.14,2.23,1.0,-3.32,True,0.4026,4.0
+JKHY,Jack Henry & Associates,Financials,Transaction & Payment Processing Services,Top 1000 US,2026-12-14,153.24,6.02,167.92,166.06,159.85,35,44.4,50.27,False,8,59.29,1.22,False,-1.01,51,-2.44,-1.1,1.1,-0.14,False,0.2154,4.0
+MSCI,MSCI,Financials,Financial Exchanges & Data,Top 1000 US,2026-12-14,632.39,14.88,638.45,625.72,592.47,36,52.68,55.99,False,9,56.77,2.01,False,0.83,95,-0.41,2.68,0.65,-1.26,True,0.3837,4.0
+CHH,Choice Hotels,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",S&P 400,2026-12-14,119.36,3.86,120.05,117.1,111.04,37,53.51,57.77,False,1,59.02,2.47,False,1.09,87,-0.18,2.16,0.92,-4.6,True,0.2043,4.0
+CL,Colgate-Palmolive,Consumer Staples,Household Products,Top 1000 US,2026-12-14,95.89,2.13,97.34,96.0,91.44,38,51.28,54.6,False,3,56.66,1.4,False,0.41,68,-0.68,2.09,1.16,-0.79,True,0.3208,4.0
+GWW,W. W. Grainger,Industrials,Industrial Machinery & Supplies & Components,Top 1000 US,2026-12-14,1421.24,32.77,1425.49,1403.4,1293.23,38,53.34,55.63,False,9,56.34,1.55,False,0.56,66,-0.13,3.91,0.85,-0.29,True,0.3606,4.0
+BF-B,Brown–Forman,Consumer Staples,Distillers & Vintners,S&P 500,2026-12-14,28.57,0.93,29.25,28.95,28.07,40,49.69,51.47,False,7,52.99,1.04,False,-0.04,64,-0.73,0.54,0.63,-0.94,True,0.1504,4.0
+COST,Costco,Consumer Staples,Consumer Staples Merchandise Retail,Top 1000 US,2026-12-14,1036.56,18.94,1065.05,1043.84,989.58,40,51.23,57.4,False,6,62.74,2.05,False,0.4,131,-1.5,2.48,1.2,-1.17,True,0.3479,4.0
+HLT,Hilton Worldwide,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",Top 1000 US,2026-12-14,360.79,7.4,364.57,357.88,330.63,41,53.2,56.51,False,4,59.32,1.85,False,0.6,95,-0.51,4.08,1.35,-1.2,True,0.2454,4.0
+MAR,Marriott International,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",Top 1000 US,2026-12-14,409.43,8.99,415.34,405.95,369.03,43,53.61,58.57,False,5,60.78,2.29,False,0.83,90,-0.66,4.49,1.35,-2.01,True,0.2466,4.0
+MO,Altria,Consumer Staples,Tobacco,Top 1000 US,2026-12-14,75.9,1.63,76.36,75.28,70.68,44,52.48,55.09,False,8,56.21,1.42,False,0.55,89,-0.28,3.21,1.23,0.65,True,0.4568,4.0
+UTHR,United Therapeutics,Health Care,Biotechnology,Top 1000 US,2026-12-14,569.93,20.29,563.05,559.75,531.12,44,52.05,50.22,True,0,52.05,0.58,False,-0.28,120,0.34,1.91,0.9,5.55,True,0.2158,4.0
+PG,Procter & Gamble,Consumer Staples,Personal Care Products,Top 1000 US,2026-12-14,172.72,2.68,170.2,166.06,155.24,47,59.84,62.21,False,8,63.32,2.4,False,1.14,51,0.94,6.53,0.77,-0.2,True,0.2123,4.0
+VNT,Vontier,Information Technology,Electronic Equipment & Instruments,Top 1000 US,2026-12-14,42.88,1.4,42.74,40.64,36.16,47,58.9,65.25,False,9,71.55,4.91,False,1.88,54,0.1,4.81,0.99,-2.3,True,0.1563,4.0
