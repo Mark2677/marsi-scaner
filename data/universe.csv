@@ -197,7 +197,7 @@ KMB,Kimberly-Clark,Consumer Staples,Household Products,Consumer Discretionary,Co
 APO,Apollo Global Management,Financials,Asset Management & Custody Banks,Finance,Investment Managers,Top 1000 US,True
 APD,Air Products,Materials,Industrial Gases,Basic Materials,Major Chemicals,Top 1000 US,False
 TRGP,Targa Resources,Energy,Oil & Gas Storage & Transportation,Utilities,Natural Gas Distribution,Top 1000 US,False
-LNG,Cheniere Energy Inc.,,,Utilities,Oil/Gas Transmission,Top 1000 US,True
+LNG,Cheniere Energy,Energy,Oil & Gas Storage & Transportation,Utilities,Oil/Gas Transmission,Top 1000 US,False
 EW,Edwards Lifesciences,Health Care,Health Care Equipment,Health Care,Industrial Specialties,Top 1000 US,False
 CAH,Cardinal Health,Health Care,Health Care Distributors,Health Care,Other Pharmaceuticals,Top 1000 US,False
 NDAQ,"Nasdaq, Inc.",Financials,Financial Exchanges & Data,Finance,Investment Bankers/Brokers/Service,Top 1000 US,False
@@ -898,12 +898,12 @@ CYTK,Cytokinetics,Health Care,Biotechnology,Health Care,Biotechnology: Pharmaceu
 FPS,Forgent Power Solutions Inc.,,,Energy,Industrial Machinery/Components,Top 1000 US,False
 UGI,UGI Corp,Utilities,Gas Utilities,Utilities,Natural Gas Distribution,Top 1000 US,True
 CBSH,Commerce Bancshares,Financials,Regional Banks,Finance,Major Banks,Top 1000 US,True
-ARE,Alexandria Real Estate Equities,Real Estate,Office REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
+ARE,Alexandria Real Estate Equities,,,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
 LNTH,Lantheus Holdings,Health Care,Health Care Supplies,Health Care,Biotechnology: In Vitro & In Vivo Diagnostic Substances,Top 1000 US,False
 BMNR,BitMine Immersion Technologies Inc.,,,Finance,Finance: Consumer Services,Top 1000 US,False
 CHE,Chemed Corp.,Health Care,Health Care Services,Health Care,Medical/Nursing Services,Top 1000 US,False
 PBF,PBF Energy,Energy,Oil & Gas Refining & Marketing,Energy,Integrated oil Companies,Top 1000 US,False
-MOS,Mosaic Company (The),Materials,Fertilizers & Agricultural Chemicals,Industrials,Agricultural Chemicals,Top 1000 US,False
+MOS,Mosaic Company (The),,,Industrials,Agricultural Chemicals,Top 1000 US,False
 PRS,Prudential Financial Inc. 5.625% Junior Subordinated Notes due 2058,,,Finance,Life Insurance,Top 1000 US,True
 TFX,Teleflex Incorporated,,,Health Care,Medical/Dental Instruments,Top 1000 US,False
 CROX,Crocs,Consumer Discretionary,Footwear,Consumer Discretionary,Shoe Manufacturing,Top 1000 US,False
@@ -1027,6 +1027,7 @@ LULU,Lululemon Athletica,Consumer Discretionary,"Apparel, Accessories & Luxury G
 LYB,LyondellBasell,Materials,Specialty Chemicals,,,S&P 500,False
 MTD,Mettler Toledo,Health Care,Life Sciences Tools & Services,,,S&P 500,False
 PNR,Pentair,Industrials,Industrial Machinery & Supplies & Components,,,S&P 500,False
+ROIV,Roivant Sciences,Health Care,Biotechnology,,,S&P 400,False
 SLB,Schlumberger,Energy,Oil & Gas Equipment & Services,,,S&P 500,False
 SW,Smurfit Westrock,Materials,Paper & Plastic Packaging Products & Materials,,,S&P 500,False
 TEL,TE Connectivity,Information Technology,Electronic Manufacturing Services,,,S&P 500,False
@@ -1141,7 +1142,6 @@ RH,RH,Consumer Discretionary,Homefurnishing Retail,,,S&P 400,False
 RIG,Transocean,Energy,Oil & Gas Drilling[29],,,S&P 400,False
 RLI,RLI Corp.,Financials,Property & Casualty Insurance,,,S&P 400,True
 RNR,RenaissanceRe,Financials,Reinsurance,,,S&P 400,True
-ROIV,Roivant Sciences,Health Care,Biotechnology,,,S&P 400,False
 SFM,Sprouts Farmers Market,Consumer Staples,Food Retail,,,S&P 400,False
 SHC,Sotera Health,Health Care,Health Care Services,,,S&P 400,False
 SLGN,Silgan Holdings,Materials,"Metal, Glass & Plastic Containers",,,S&P 400,False
