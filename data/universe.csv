@@ -709,7 +709,7 @@ FIVE,Five Below,Consumer Discretionary,Other Specialty Retail,Consumer Discretio
 LLYVA,Liberty Live Holdings Inc. Series A Liberty Live Group,,,Consumer Discretionary,Services-Misc. Amusement & Recreation,Top 1000 US,False
 OGE,OGE Energy,Utilities,Multi-Utilities,Utilities,Electric Utilities: Central,Top 1000 US,True
 R,Ryder,Industrials,Cargo Ground Transportation,Consumer Discretionary,Rental/Leasing Companies,Top 1000 US,False
-LTH,Life Time Group Holdings Inc.,,,Consumer Discretionary,Hotels/Resorts,Top 1000 US,False
+LTH,"Life Time, Inc.",Consumer Discretionary,Leisure Facilities,Consumer Discretionary,Hotels/Resorts,Top 1000 US,False
 SYRE,Spyre Therapeutics Inc.,,,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
 KRYS,Krystal Biotech,Health Care,Biotechnology,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),Top 1000 US,False
 ALGN,Align Technology,Health Care,Health Care Supplies,Health Care,Industrial Specialties,Top 1000 US,False
@@ -734,7 +734,7 @@ CUBE,CubeSmart,Real Estate,Industrial REITs,Real Estate,Real Estate Investment T
 PODD,Insulet Corporation,Health Care,Health Care Equipment,Health Care,Medical/Dental Instruments,Top 1000 US,False
 LFUS,Littelfuse,Information Technology,Electronic Components,Energy,Electrical Products,Top 1000 US,False
 BWA,BorgWarner,Consumer Discretionary,Automotive Parts & Equipment,Consumer Discretionary,Auto Parts:O.E.M.,Top 1000 US,False
-TGTX,TG Therapeutics Inc.,,,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
+TGTX,TG Therapeutics,Health Care,Biotechnology,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
 MTCH,Match Group Inc.,,,Technology,Computer Software: Programming Data Processing,Top 1000 US,False
 AM,Antero Midstream,Energy,Oil & Gas Storage & Transportation,Utilities,Natural Gas Distribution,Top 1000 US,False
 BIO,Bio-Rad Laboratories,Health Care,Life Sciences Tools & Services,Industrials,Biotechnology: Laboratory Analytical Instruments,Top 1000 US,False
@@ -1027,7 +1027,7 @@ LULU,Lululemon Athletica,Consumer Discretionary,"Apparel, Accessories & Luxury G
 LYB,LyondellBasell,Materials,Specialty Chemicals,,,S&P 500,False
 MTD,Mettler Toledo,Health Care,Life Sciences Tools & Services,,,S&P 500,False
 PNR,Pentair,Industrials,Industrial Machinery & Supplies & Components,,,S&P 500,False
-ROIV,Roivant Sciences,Health Care,Biotechnology,,,S&P 400,False
+ROIV,Roivant Sciences,Health Care,Biotechnology,,,S&P 500,False
 SLB,Schlumberger,Energy,Oil & Gas Equipment & Services,,,S&P 500,False
 SW,Smurfit Westrock,Materials,Paper & Plastic Packaging Products & Materials,,,S&P 500,False
 TEL,TE Connectivity,Information Technology,Electronic Manufacturing Services,,,S&P 500,False
@@ -1164,7 +1164,6 @@ VVV,Valvoline,Consumer Discretionary,Automotive Retail,,,S&P 400,False
 WEX,WEX Inc.,Financials,Transaction & Payment Processing Services,,,S&P 400,False
 WFRD,Weatherford International,Energy,Oil & Gas Equipment & Services,,,S&P 400,False
 WH,Wyndham Hotels & Resorts,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,,S&P 400,False
-WHR,Whirlpool Corporation,Consumer Discretionary,Household Appliances,,,S&P 400,False
 WING,Wingstop,Consumer Discretionary,Restaurants,,,S&P 400,False
 XRAY,Dentsply Sirona,Health Care,Health Care Supplies,,,S&P 400,False
 YETI,Yeti Holdings,Consumer Discretionary,Leisure Products,,,S&P 400,False
