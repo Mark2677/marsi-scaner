@@ -492,7 +492,7 @@ TPL,Texas Pacific Land Corporation,Energy,Oil & Gas Exploration & Production,Ene
 TSCO,Tractor Supply,Consumer Discretionary,Other Specialty Retail,Consumer Discretionary,RETAIL: Building Materials,Top 1000 US,False
 LNT,Alliant Energy,Utilities,Electric Utilities,Utilities,Power Generation,Top 1000 US,True
 BBIO,BridgeBio Pharma Inc.,,,Health Care,Biotechnology: Pharmaceutical Preparations,Top 1000 US,False
-SSNC,SS&C Technologies Holdings Inc.,,,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
+SSNC,SS&C Technologies,Industrials,Research & Consulting Services,Technology,Computer Software: Prepackaged Software,Top 1000 US,False
 CRDO,Credo Technology Group Holding Ltd,,,Technology,Semiconductors,Top 1000 US,False
 MEDP,Medpace,Health Care,Life Sciences Tools & Services,Health Care,Biotechnology: Commercial Physical & Biological Resarch,Top 1000 US,False
 ESS,Essex Property Trust,Real Estate,Multi-Family Residential REITs,Real Estate,Real Estate Investment Trusts,Top 1000 US,True
@@ -1098,7 +1098,6 @@ IRT,Independence Realty Trust,Real Estate,Multi-Family Residential REITs,,,S&P 4
 JAZZ,Jazz Pharmaceuticals,Health Care,Pharmaceuticals,,,S&P 400,False
 JHX,James Hardie Industries,Materials,Construction Materials,,,S&P 400,False
 KBH,KB Home,Consumer Discretionary,Homebuilding,,,S&P 400,False
-KBR,"KBR, Inc.",Industrials,Diversified Support Services,,,S&P 400,False
 KD,Kyndryl,Information Technology,IT Consulting & Other Services,,,S&P 400,False
 KNF,Knife River Corporation,Materials,Construction Materials,,,S&P 400,False
 KRC,Kilroy Realty Corp,Real Estate,Office REITs,,,S&P 400,True
