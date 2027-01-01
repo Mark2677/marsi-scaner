@@ -43,6 +43,26 @@ def prep(df):
     return df
 
 
+def retest(df):
+    """Level broken in the last 20 bars, price back within 0.5 ATR of it, above EMA50.
+    Levels = pivot highs (5 bars each side) in bars [-120:-5]."""
+    h, c = df["High"].values, df["Close"].values
+    atr, e50 = df["atr"].iloc[-1], df["e50"].iloc[-1]
+    n = len(df)
+    best = None
+    for i in range(n - 120, n - 5):
+        if i < 5 or h[i] < h[i - 5:i + 6].max():
+            continue
+        lvl = h[i]
+        crossed = any(c[j - 1] <= lvl < c[j] for j in range(max(i + 1, n - 20), n))
+        if crossed and abs(c[-1] - lvl) <= 0.5 * atr and c[-1] > e50:
+            d = abs(c[-1] - lvl) / atr
+            if best is None or d < best[1]:
+                best = (lvl, d)
+    return {"retest_level": round(best[0], 2) if best else None,
+            "retest_dist_atr": round(best[1], 2) if best else None}
+
+
 def today_metrics(df):
     df = df.iloc[-300:]
     last = df.iloc[-1]
@@ -59,6 +79,7 @@ def today_metrics(df):
         "to_lo20_atr": round((last["Close"] - lo20) / atr, 2),
         "higher_low": bool(lo20 > df["Low"].iloc[-60:-20].min()),
         "below_ema50": bool(last["Close"] < last["e50"]),
+        **retest(df),
         "crosses_12m": int(df["cross"].iloc[-252:].sum()),
         "new_12m_high_3m": bool(closes12.iloc[-63:].max() >= closes12.max()),
     }
@@ -114,13 +135,14 @@ def main():
         mt[["ticker", "class", "dd_10y_high_pct"]], on="ticker", how="left")
     a = a.merge(pd.DataFrame.from_dict(today, orient="index").rename_axis("ticker").reset_index(), on="ticker", how="left")
     a["tier"] = np.where(a["dd_10y_high_pct"] >= -10, "A", np.where(a["dd_10y_high_pct"] >= -30, "B", "C"))
-    a["s_tier"] = a["tier"].map({"A": 40, "B": 25, "C": 10})
-    a["s_tight"] = a["range10_atr"].apply(lambda x: lin(x, 3, 8, 25))
-    a["s_vol"] = a["vol10_50"].apply(lambda x: lin(x, 0.6, 1.2, 20))
+    a["s_tier"] = a["tier"].map({"A": 25, "B": 20, "C": 15})
+    a["s_tight"] = a["range10_atr"].apply(lambda x: lin(x, 3, 8, 20))
+    a["s_vol"] = a["vol10_50"].apply(lambda x: lin(x, 0.6, 1.2, 15))
+    a["s_retest"] = np.where(a["retest_level"].notna(), 25, 0)
     # near a breakout level, or near support only inside a rising structure (higher low)
     a["s_near"] = [max(lin(h, 0.5, 3, 15), lin(l, 0.5, 3, 15) if hl else 0)
                    for h, l, hl in zip(a["to_hi20_atr"], a["to_lo20_atr"], a["higher_low"].fillna(False))]
-    a["score"] = a[["s_tier", "s_tight", "s_vol", "s_near"]].sum(axis=1)
+    a["score"] = a[["s_tier", "s_tight", "s_vol", "s_near", "s_retest"]].sum(axis=1)
     a["extended"] = a["dist_ema30_atr"] > 3
     # PM 2027-01-01: S&P 500 only, no Materials; close below EMA50 -> watch, re-check at weekly close
     pool = a[(a["class"] == "up") & (a["index"] == "S&P 500") & (a["sector"] != "Materials")]
@@ -155,12 +177,12 @@ def main():
          f"both: {int(((passed['index']=='S&P 500') & (passed['sector']!='Materials')).sum())}",
          "", "TOP 30:",
          passed[passed.group == "TOP30"][["rank", "ticker", "sector", "index", "tier", "dd_10y_high_pct", "score",
-                                           "range10_atr", "vol10_50", "dist_ema30_atr", "s_near"]].to_string(index=False),
+                                           "range10_atr", "vol10_50", "dist_ema30_atr", "retest_level"]].to_string(index=False),
          "", "WATCH 30:", ", ".join(passed[passed.group == "WATCH30"]["ticker"]),
          "", "examples:",
          a[a["ticker"].isin(["DLTR", "NTAP", "PLTR", "MMM", "FTNT", "CLF"])][
              ["ticker", "class", "tier", "score", "range10_atr", "vol10_50", "dist_ema30_atr", "below_ema50"]].to_string(index=False),
-         "example ranks: " + ", ".join(f"{t}={int(passed.loc[passed.ticker==t,'rank'].iloc[0])}" for t in ["DLTR","NTAP","PLTR","MMM","FTNT","CBOE","PFGC"] if t in set(passed.ticker)),
+         "example ranks: " + ", ".join(f"{t}={int(passed.loc[passed.ticker==t,'rank'].iloc[0])}" for t in ["ISRG","DLTR","NTAP","PLTR","MMM","CBOE","APP","TMUS","PANW","FTNT"] if t in set(passed.ticker)),
          "", "== B: range-exit events, last 12 months, whole universe",
          evstats(ev, "all"),
          evstats(ev[ev["index"] == "S&P 500"], "S&P 500"),
