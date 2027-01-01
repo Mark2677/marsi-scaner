@@ -146,7 +146,7 @@ function method(){
   <ul><li><b>מגמה:</b> EMA${p.ema_fast} מעל EMA${p.ema_slow}, עם גולדן קרוס ב‑${p.max_gc_days} הימים האחרונים.</li>
   <li><b>מומנטום:</b> RSI(${p.rsi_len}) מעל ה‑EMA(${p.rsi_ema}) שלו, או חצה אותו כלפי מעלה ב‑${p.rsi_recent_days} הימים האחרונים.</li>
   <li><b>נזילות:</b> מחיר מעל $${p.min_price} וווליום ממוצע (50 יום) מעל ${(p.min_avg_vol/1e6).toFixed(0)}M מניות.</li>
-  <li><b>יקום:</b> כל החברות האמריקאיות עם שווי שוק מעל $${(p.min_mcap/1e9).toFixed(0)}B. בלי מסנני איכות ומכפיל — דסק סווינג, הטכני קובע.</li>
+  <li><b>יקום:</b> S&amp;P 500 + S&amp;P 400 (חברות אמריקאיות), בלי תשתיות (Utilities) ו‑REITs. שווי שוק מעל $${(p.min_mcap/1e9).toFixed(0)}B. בלי מסנני איכות ומכפיל — דסק סווינג, הטכני קובע.</li>
   <li><b>מרחק EMA30 ב‑ATR:</b> עד 1.5 — קרוב לממוצע; מעל 2 — מתוח, לחכות לתיקון.</li>
   <li><b>חצייה הפוכה קודמת:</b> מספר קטן = ממוצעים מסובכים (דשדוש).</li></ul>
   <h3>מקורות</h3>
@@ -154,7 +154,7 @@ function method(){
   <p class="sub">נסרקו ${D.scanned} מתוך ${D.universe} · נוצר ${esc(D.generated)}</p></div>`;
 }
 const fr=D.results.filter(isFresh).length;
-document.getElementById("sub").innerHTML=`נתוני סגירה ל‑<span class="num">${esc(D.asof)}</span> · נסרקו <span class="num">${D.scanned}</span> מניות (שווי שוק מעל $2B) · עודכן ${esc(D.generated)}`;
+document.getElementById("sub").innerHTML=`נתוני סגירה ל‑<span class="num">${esc(D.asof)}</span> · נסרקו <span class="num">${D.scanned}</span> מניות (S&amp;P 500 + 400) · עודכן ${esc(D.generated)}`;
 document.getElementById("kpis").innerHTML=[["סיגנלים",D.results.length],["חצייה טרייה",fr],["במגמה",D.results.length-fr],["קרוב לממוצע",D.results.filter(r=>r.dist_ema30_atr<=1.5).length]].map(([a,b])=>`<div class="kpi"><span>${a}</span><b class="num">${b}</b></div>`).join("");
 const cnt={fresh:fr,trend:D.results.length-fr,all:D.results.length};
 document.getElementById("tabs").innerHTML=TABS.map(([k,v])=>`<button data-t="${k}">${v}${cnt[k]!=null?`<span class="ct num">${cnt[k]}</span>`:""}</button>`).join("");

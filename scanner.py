@@ -4,7 +4,7 @@ Rule (PM decision 2026-12-04):
   1. EMA30 above EMA50 today, with the golden cross within the last MAX_GC_DAYS bars.
   2. RSI(35) above its EMA(10) today, or crossed above it within the last RSI_RECENT_DAYS bars.
 
-Universe: US companies with market cap >= $2B and price >= $10; signals also need 50-day average volume >= 1M shares
+Universe: S&P 500 + S&P 400 (US companies), without Utilities and REITs; market cap >= $2B, price >= $10, 50-day average volume >= 1M shares
 
 Outputs:
   data/marsi_signals.csv        — today's signals (Houston reads this file)
@@ -82,7 +82,7 @@ def _pick(df, *names):
 
 SP400_URL = "https://en.wikipedia.org/wiki/List_of_S%26P_400_companies"
 NASDAQ_SCREENER = "https://api.nasdaq.com/api/screener/stocks?tableonly=true&limit=10000&download=true"
-MIN_UNIVERSE = 800  # fewer rows than this from the screener = treat the download as failed
+MIN_UNIVERSE = 800  # fewer rows than this from a source = treat the download as failed
 
 MANAGED_CARE_EXTRA = {"CI", "OSCR", "ALHC", "CLOV"}  # health insurers GICS files elsewhere or not at all
 MANAGED_CARE_KEEP = {"HQY"}  # HealthEquity: HSA custodian, not an insurer
@@ -172,37 +172,52 @@ def _nasdaq100():
     return []
 
 
-def load_universe():
-    """US companies >= $2B market cap and >= $10 (Nasdaq screener). GICS lists only label sectors.
-    No sector exclusions and no quality filter (PM decision 2027-01-01: swing desk, technical first)."""
-    cached = DATA / "universe.csv"
-    rows = []
+def _mcap_map():
+    """Market cap by ticker from the Nasdaq screener, or the Yahoo screener if Nasdaq fails. Empty dict if both fail."""
     for name, fn in (("Nasdaq screener", _us_universe), ("Yahoo screener", _yahoo_universe)):
         try:
             rows = fn()
         except Exception as e:
             print(f"WARNING: {name} failed ({type(e).__name__}: {e})", file=sys.stderr)
-            rows = []
-        print(f"US universe from {name}: {len(rows)}", file=sys.stderr)
+            continue
         if len(rows) >= MIN_UNIVERSE:
-            break
-    if len(rows) < MIN_UNIVERSE:
-        # never scan a silently shrunken universe: fall back to the last good list
-        if cached.exists():
-            print(f"WARNING: universe too small ({len(rows)}); using cached universe.csv", file=sys.stderr)
-            uni = pd.read_csv(cached)
-            uni["excluded"] = False
-            return uni
-        raise RuntimeError("no universe source available")
-    gics = {}
+            print(f"market caps from {name}: {len(rows)}", file=sys.stderr)
+            return {r["ticker"]: r["market_cap"] for r in rows}
+    return {}
+
+
+def load_universe():
+    """S&P 500 + S&P 400 members (US companies), PM decision 2027-01-01.
+    Out: Utilities and REITs. In: banks and insurance. Market cap >= $2B where a market cap is known.
+    Price >= $10 and 50-day average volume >= 1M shares are checked in analyze()."""
+    cached = DATA / "universe.csv"
     try:
         gics = _gics_lists()
     except Exception as e:
-        print(f"WARNING: GICS lists failed ({type(e).__name__}: {e})", file=sys.stderr)
-    uni = pd.DataFrame(rows).drop_duplicates("ticker", keep="first")
-    uni["sector"] = [gics[t][0] if t in gics else "" for t in uni["ticker"]]
-    uni["sub_industry"] = [gics[t][1] if t in gics else "" for t in uni["ticker"]]
-    uni["excluded"] = False
+        print(f"WARNING: S&P lists failed ({type(e).__name__}: {e})", file=sys.stderr)
+        gics = {}
+    print(f"S&P 500 + 400 members: {len(gics)}", file=sys.stderr)
+    if len(gics) < MIN_UNIVERSE:
+        if cached.exists():
+            print(f"WARNING: S&P lists too small ({len(gics)}); using cached universe.csv", file=sys.stderr)
+            return pd.read_csv(cached)
+        raise RuntimeError("no universe source available")
+    uni = pd.DataFrame([{"ticker": t, "name": v[3], "sector": v[0], "sub_industry": v[1], "nasdaq_sector": "",
+                         "nasdaq_industry": "", "index": v[2]} for t, v in gics.items()]).drop_duplicates("ticker")
+    mc = _mcap_map()
+    uni["market_cap"] = uni["ticker"].map(mc)
+
+    def excluded(r):
+        if r["sector"] == "Utilities":
+            return True
+        if r["sector"] == "Real Estate" and "reit" in str(r["sub_industry"]).lower():
+            return True
+        if mc and pd.notna(r["market_cap"]) and r["market_cap"] < SETTINGS["min_mcap"]:
+            return True
+        return False
+
+    uni["excluded"] = uni.apply(excluded, axis=1)
+    print(f"universe after exclusions: {int((~uni['excluded']).sum())}", file=sys.stderr)
     return uni
 
 
