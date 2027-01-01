@@ -98,8 +98,15 @@ def _get(url, accept="text/html"):
     if "nasdaq.com" in url:  # the Nasdaq API answers 403 without browser-like origin headers
         headers.update({"Origin": "https://www.nasdaq.com", "Referer": "https://www.nasdaq.com/"})
     req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read().decode("utf-8-sig", errors="replace")
+    import time
+    for attempt in range(3):  # the Nasdaq screener sometimes answers slowly: retry with a longer timeout
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                return r.read().decode("utf-8-sig", errors="replace")
+        except Exception:
+            if attempt == 2:
+                raise
+            time.sleep(10)
 
 
 def _us_universe():
