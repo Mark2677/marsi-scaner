@@ -1,154 +1,154 @@
-ticker,name,sector,index,close,class,dd_10y_high_pct,dist_ema30_atr,range10_atr,vol10_50,to_hi20_atr,to_lo20_atr,crosses_12m,new_12m_high_3m,tier,s_tier,s_tight,s_vol,s_near,score,extended
-GDDY,GoDaddy,Information Technology,S&P 500,106.46,up,-50.7,0.84,2.68,0.83,0.1,3.0,3,False,C,10,25.0,12.3,15.0,62.3,False
-NSC,Norfolk Southern,Industrials,S&P 500,329.32,up,-7.4,0.59,5.77,0.73,2.89,4.36,8,False,A,40,11.2,15.7,0.7,67.60000000000001,False
-NTAP,NetApp,Information Technology,S&P 500,202.35,up,-16.0,1.93,3.75,0.85,0.82,5.57,3,True,B,25,21.2,11.7,13.1,71.0,False
-CLF,Cleveland-Cliffs,Materials,S&P 400,13.21,down,-61.2,1.44,5.57,1.01,1.39,5.38,6,False,C,10,12.1,6.3,9.7,38.1,False
-RMBS,Rambus,Information Technology,S&P 400,92.99,up,-46.6,1.17,1.76,0.8,1.32,4.01,8,False,C,10,25.0,13.3,10.1,58.4,False
-SSNC,SS&C Technologies,Industrials,S&P 400,80.92,up,-9.6,0.83,2.87,1.85,1.26,3.85,4,True,A,40,25.0,0.0,10.4,75.4,False
-TMUS,T-Mobile US,Communication Services,S&P 500,168.82,up,-36.8,0.79,5.51,0.77,1.38,4.14,5,False,C,10,12.5,14.3,9.7,46.5,False
-AM,Antero Midstream,Energy,S&P 400,21.07,up,-8.8,0.39,3.83,0.94,1.68,2.82,3,False,A,40,20.8,8.7,7.9,77.4,False
-CHRW,C.H. Robinson,Industrials,S&P 500,150.23,up,-28.0,1.55,3.27,0.78,0.63,3.88,6,False,B,25,23.7,14.0,14.2,76.9,False
-OKE,Oneok,Energy,S&P 500,92.98,up,-13.0,0.84,4.28,1.09,1.27,3.43,4,False,B,25,18.6,3.7,10.4,57.7,False
-TPR,"Tapestry, Inc.",Consumer Discretionary,S&P 500,132.15,up,-19.2,1.61,4.42,1.23,0.65,4.42,8,False,B,25,17.9,0.0,14.1,57.0,False
-CBRE,CBRE Group,Real Estate,S&P 500,135.7,up,-22.1,0.02,3.45,0.68,1.86,2.29,4,False,B,25,22.7,17.3,6.8,71.8,False
-HPQ,HP Inc.,Information Technology,S&P 500,31.83,sideways,-11.7,1.14,4.61,0.78,1.43,4.82,5,False,B,25,16.9,14.0,9.4,65.3,False
-T,AT&T,Communication Services,S&P 500,24.27,up,-14.6,2.36,5.9,0.73,1.02,6.07,5,False,B,25,10.5,15.7,11.9,63.1,False
-TEL,TE Connectivity,Information Technology,S&P 500,211.1,up,-15.5,-0.4,2.83,0.84,1.87,2.27,10,False,B,25,25.0,12.0,6.8,68.8,False
-GMED,Globus Medical,Health Care,S&P 400,78.68,up,-22.4,0.81,2.0,0.71,1.17,3.61,8,False,B,25,25.0,16.3,11.0,77.3,False
-ISRG,Intuitive Surgical,Health Care,S&P 500,430.44,up,-30.1,0.58,3.93,0.9,1.0,3.7,4,False,C,10,20.4,10.0,12.0,52.4,False
-KMI,Kinder Morgan,Energy,S&P 500,33.37,up,-3.1,1.03,4.86,0.82,1.37,4.0,8,True,A,40,15.7,12.7,9.8,78.2,False
-PWR,Quanta Services,Industrials,S&P 500,659.3,up,-16.4,1.22,2.5,0.65,2.23,4.26,6,False,B,25,25.0,18.3,4.6,72.89999999999999,False
-WMB,Williams Companies,Energy,S&P 500,72.65,up,-7.3,0.75,3.39,0.85,1.48,3.14,6,False,A,40,23.0,11.7,9.1,83.8,False
-FLR,Fluor,Industrials,S&P 400,50.35,up,-16.2,0.28,3.13,0.8,1.69,2.25,5,False,B,25,24.3,13.3,7.9,70.5,False
-GM,General Motors,Consumer Discretionary,S&P 500,90.31,up,-3.4,1.4,3.85,1.63,0.74,3.76,12,True,A,40,20.8,0.0,13.6,74.39999999999999,False
-AMZN,Amazon,Consumer Discretionary,S&P 500,270.02,up,-6.0,1.31,4.05,0.78,1.04,4.56,12,False,A,40,19.8,14.0,11.8,85.6,False
-FFIV,"F5, Inc.",Information Technology,S&P 500,466.28,up,-3.5,2.87,2.38,0.84,0.75,6.0,3,True,A,40,25.0,12.0,13.5,90.5,False
-NUE,Nucor,Materials,S&P 500,273.97,up,-4.6,1.43,5.62,0.95,1.31,4.89,8,True,A,40,11.9,8.3,10.1,70.3,False
-P,Everpure,Information Technology,S&P 500,136.02,up,-13.7,2.03,2.76,0.77,1.04,5.2,5,True,B,25,25.0,14.3,11.8,76.1,False
-TEX,Terex,Industrials,S&P 400,57.91,up,-22.0,-0.1,3.75,0.78,3.33,2.29,4,False,B,25,21.2,14.0,4.3,64.5,False
-PLTR,Palantir Technologies,Information Technology,S&P 500,210.54,up,-2.6,2.74,4.23,0.88,0.81,5.37,4,True,A,40,18.8,10.7,13.1,82.6,False
-ECHO,EchoStar,Communication Services,S&P 500,98.9,up,-32.8,0.55,2.63,0.92,1.58,2.92,6,False,C,10,25.0,9.3,8.5,52.8,False
-AKAM,Akamai Technologies,Information Technology,S&P 500,122.62,up,-25.9,2.71,4.36,0.71,1.59,5.36,4,False,B,25,18.2,16.3,8.5,68.0,False
-CSCO,Cisco,Information Technology,S&P 500,134.31,up,-4.1,3.29,4.57,1.31,1.32,6.78,4,True,A,40,17.1,0.0,10.1,67.2,True
-FTNT,Fortinet,Information Technology,S&P 500,213.67,up,-2.4,4.25,5.61,0.92,0.65,6.86,9,True,A,40,11.9,9.3,14.1,75.3,True
-XPO,"XPO, Inc.",Industrials,S&P 400,186.66,up,-19.6,-0.47,3.0,0.65,3.36,1.42,2,False,B,25,25.0,18.3,9.5,77.8,False
-CRWD,CrowdStrike,Information Technology,S&P 500,269.57,up,-6.1,1.9,4.1,0.83,0.99,4.23,3,True,A,40,19.5,12.3,12.1,83.89999999999999,False
-EAT,Brinker International,Consumer Discretionary,S&P 400,213.09,up,-16.4,0.21,2.77,0.65,1.38,1.84,8,False,B,25,25.0,18.3,9.7,78.0,False
-GE,GE Aerospace,Industrials,S&P 500,340.96,up,-12.1,0.27,4.56,0.88,2.27,2.39,4,False,B,25,17.2,10.7,4.4,57.300000000000004,False
-GNRC,Generac,Industrials,S&P 500,235.59,up,-55.1,1.64,2.75,0.73,0.96,3.68,3,False,C,10,25.0,15.7,12.2,62.900000000000006,False
-PANW,Palo Alto Networks,Information Technology,S&P 500,514.17,up,-4.0,3.08,4.11,0.84,1.06,4.58,3,True,A,40,19.4,12.0,11.6,83.0,True
-RTX,RTX Corporation,Industrials,S&P 500,207.66,up,-8.1,1.15,4.87,0.83,1.51,3.56,4,False,A,40,15.7,12.3,8.9,76.9,False
-VZ,Verizon,Communication Services,S&P 500,51.16,up,-1.0,3.06,5.86,0.87,0.72,5.46,5,True,A,40,10.7,11.0,13.7,75.4,True
-ARMK,Aramark,Consumer Discretionary,S&P 400,59.46,up,-4.9,0.59,3.64,0.67,1.71,1.99,3,False,A,40,21.8,17.7,7.7,87.2,False
-GD,General Dynamics,Industrials,S&P 500,380.81,up,-4.3,1.68,4.82,0.95,0.68,4.77,6,False,A,40,15.9,8.3,13.9,78.10000000000001,False
-CHTR,Charter Communications,Communication Services,S&P 500,177.66,down,-78.5,1.88,2.9,0.77,1.4,4.62,5,False,C,10,25.0,14.3,9.6,58.9,False
-HSY,Hershey Company (The),Consumer Staples,S&P 500,176.38,up,-29.4,0.38,3.85,0.76,1.78,2.57,4,False,B,25,20.8,14.7,7.3,67.8,False
-APP,AppLovin,Communication Services,S&P 500,493.24,up,-33.8,2.62,3.87,0.83,0.84,5.91,4,False,C,10,20.6,12.3,13.0,55.900000000000006,False
-CMCSA,Comcast,Communication Services,S&P 500,27.28,down,-43.7,1.91,4.38,0.88,0.66,4.72,7,False,C,10,18.1,10.7,14.0,52.8,False
-LHX,L3Harris,Industrials,S&P 500,273.5,up,-26.9,1.23,4.3,0.73,0.81,3.68,2,False,B,25,18.5,15.7,13.1,72.3,False
-ROL,"Rollins, Inc.",Industrials,S&P 500,38.3,up,-41.3,0.89,4.36,0.72,1.14,3.77,2,False,C,10,18.2,16.0,11.2,55.400000000000006,False
-TKO,TKO Group Holdings,Communication Services,S&P 500,220.12,up,-3.3,1.59,3.02,0.96,1.31,3.69,4,True,A,40,24.9,8.0,10.1,83.0,False
-HON,Honeywell Technologies,Industrials,S&P 500,227.27,up,-11.7,-0.08,4.59,0.79,2.34,2.99,9,False,B,25,17.1,13.7,4.0,59.8,False
-NYT,New York Times Company,Communication Services,S&P 400,78.26,up,-9.5,2.06,3.91,0.8,0.86,4.85,4,False,A,40,20.4,13.3,12.8,86.5,False
-CPRT,Copart,Industrials,S&P 500,33.93,down,-47.3,2.32,2.92,1.13,0.41,8.87,3,False,C,10,25.0,2.3,15.0,52.3,False
-MCD,McDonald's,Consumer Discretionary,S&P 500,288.55,up,-13.8,1.99,3.97,0.7,0.53,3.44,2,False,B,25,20.1,16.7,14.8,76.6,False
-PEP,PepsiCo,Consumer Staples,S&P 500,139.26,sideways,-19.2,0.26,2.99,0.88,1.26,2.66,4,False,B,25,25.0,10.7,10.4,71.10000000000001,False
-GEN,Gen Digital,Information Technology,S&P 500,34.59,up,-1.7,3.07,5.23,0.9,0.62,4.63,4,True,A,40,13.8,10.0,14.3,78.1,True
-DUOL,Duolingo,Consumer Discretionary,S&P 400,173.78,down,-68.1,1.32,2.45,0.73,1.15,3.91,3,False,C,10,25.0,15.7,11.1,61.800000000000004,False
-SIRI,SiriusXM,Communication Services,S&P 400,33.1,down,-52.5,1.32,5.03,0.7,2.1,3.88,3,True,C,10,14.8,16.7,5.4,46.9,False
-SBUX,Starbucks,Consumer Discretionary,S&P 500,105.71,up,-5.9,0.02,4.07,0.8,3.01,2.71,2,True,A,40,19.6,13.3,1.7,74.60000000000001,False
-ABT,Abbott Laboratories,Health Care,S&P 500,110.01,up,-19.1,1.71,4.95,0.89,1.53,4.42,3,False,B,25,15.2,10.3,8.8,59.3,False
-UPS,United Parcel Service,Industrials,S&P 500,114.05,down,-38.0,1.22,4.38,0.77,3.87,4.12,6,True,C,10,18.1,14.3,0.0,42.400000000000006,False
-NXPI,NXP Semiconductors,Information Technology,S&P 500,261.78,up,-22.1,0.14,1.81,0.65,2.4,2.13,4,False,B,25,25.0,18.3,5.2,73.5,False
-ALL,Allstate,Financials,S&P 500,262.09,up,-6.8,0.46,4.54,1.04,3.08,3.81,4,False,A,40,17.3,5.3,0.0,62.599999999999994,False
-APG,APi Group,Industrials,S&P 400,45.42,up,-9.1,0.34,2.61,0.75,3.26,2.75,6,False,A,40,25.0,15.0,1.5,81.5,False
-GXO,GXO Logistics,Industrials,S&P 400,57.36,up,-45.8,0.8,3.71,0.79,2.6,2.85,8,False,C,10,21.4,13.7,2.4,47.49999999999999,False
-WING,Wingstop,Consumer Discretionary,S&P 400,161.38,up,-62.3,0.81,2.54,0.64,1.32,1.84,5,False,C,10,25.0,18.7,10.1,63.800000000000004,False
-MMM,3M,Industrials,S&P 500,185.69,up,-5.7,0.12,3.9,0.65,2.46,2.78,6,True,A,40,20.5,18.3,3.2,82.0,False
-IBM,IBM,Information Technology,S&P 500,279.22,up,-14.8,1.52,3.47,0.91,1.59,2.58,4,False,B,25,22.6,9.7,8.5,65.8,False
-LDOS,Leidos,Industrials,S&P 500,140.02,up,-30.9,0.87,3.36,1.02,1.48,2.47,5,False,C,10,23.2,6.0,9.1,48.300000000000004,False
-LMT,Lockheed Martin,Industrials,S&P 500,628.87,up,-7.4,1.72,5.07,0.66,0.57,4.71,4,False,A,40,14.6,18.0,14.6,87.19999999999999,False
-VRSK,Verisk Analytics,Industrials,S&P 500,213.49,up,-32.9,1.49,3.03,0.88,0.7,4.27,3,False,C,10,24.9,10.7,13.8,59.39999999999999,False
-ZTS,Zoetis,Health Care,S&P 500,82.14,down,-64.9,0.34,4.54,0.9,1.51,3.25,3,False,C,10,17.3,10.0,8.9,46.199999999999996,False
-BAH,Booz Allen Hamilton,Industrials,S&P 400,109.92,sideways,-39.3,3.02,4.07,0.85,0.9,6.74,5,True,C,10,19.6,11.7,12.6,53.9,True
-BALL,Ball Corporation,Materials,S&P 500,64.02,up,-32.8,-0.29,3.13,0.88,2.99,2.02,4,True,C,10,24.3,10.7,5.9,50.9,False
-DRI,Darden Restaurants,Consumer Discretionary,S&P 500,244.79,up,-2.3,1.14,3.99,1.17,0.95,3.69,9,True,A,40,20.0,1.0,12.3,73.3,False
-SPGI,S&P Global,Financials,S&P 500,466.76,up,-13.9,0.65,2.96,0.84,1.81,4.27,4,False,B,25,25.0,12.0,7.1,69.1,False
-RSG,Republic Services,Industrials,S&P 500,250.05,up,-2.6,1.07,3.97,1.03,1.51,3.63,5,True,A,40,20.1,5.7,8.9,74.7,False
-PGR,Progressive Corporation,Financials,S&P 500,230.18,up,-16.2,0.48,3.26,1.06,1.37,3.29,3,True,B,25,23.7,4.7,9.8,63.2,False
-CAH,Cardinal Health,Health Care,S&P 500,280.96,up,-1.9,2.1,5.39,1.0,0.68,4.85,4,True,A,40,13.1,6.7,13.9,73.7,False
-TSLA,"Tesla, Inc.",Consumer Discretionary,S&P 500,389.99,up,-21.8,0.53,2.78,0.71,3.21,3.68,6,False,B,25,25.0,16.3,0.0,66.3,False
-ITW,Illinois Tool Works,Industrials,S&P 500,272.77,up,-8.5,-0.83,3.67,0.85,4.22,2.48,6,False,A,40,21.6,11.7,3.1,76.39999999999999,False
-RRX,Regal Rexnord,Industrials,S&P 400,163.37,up,-33.8,-0.7,2.21,0.61,2.44,1.18,6,False,C,10,25.0,19.7,10.9,65.60000000000001,False
-CSGP,CoStar Group,Real Estate,S&P 500,30.91,down,-69.4,-0.59,3.65,0.79,3.39,1.33,3,False,C,10,21.7,13.7,10.0,55.4,False
-CMG,Chipotle Mexican Grill,Consumer Discretionary,S&P 500,36.7,sideways,-47.0,0.02,2.84,0.76,3.53,2.1,5,False,C,10,25.0,14.7,5.4,55.1,False
-GPK,Graphic Packaging,Materials,S&P 400,10.36,down,-63.9,-0.34,3.26,0.78,3.47,1.88,5,False,C,10,23.7,14.0,6.7,54.400000000000006,False
-RBA,RB Global,Industrials,S&P 400,89.68,up,-24.2,-1.34,2.43,0.88,5.47,0.55,5,False,B,25,25.0,10.7,14.7,75.4,False
-SARO,StandardAero,Industrials,S&P 400,27.68,no_data,,-0.77,3.51,0.9,3.84,0.72,4,False,C,10,22.4,10.0,13.7,56.099999999999994,False
-TXRH,Texas Roadhouse,Consumer Discretionary,S&P 400,182.49,up,-15.0,-0.15,2.13,0.95,3.29,1.43,6,False,B,25,25.0,8.3,9.4,67.7,False
-AON,Aon plc,Financials,S&P 500,324.77,up,-20.4,-0.26,4.35,0.72,3.4,3.01,6,False,B,25,18.3,16.0,0.0,59.3,False
-ARES,Ares Management,Financials,S&P 500,126.26,up,-32.3,-0.76,3.01,0.76,3.62,1.9,6,False,C,10,24.9,14.7,6.6,56.199999999999996,False
-CELH,Celsius Holdings,Consumer Staples,S&P 400,31.92,up,-68.0,-0.76,2.96,0.79,3.26,1.06,7,False,C,10,25.0,13.7,11.6,60.300000000000004,False
-NBIX,Neurocrine Biosciences,Health Care,S&P 400,160.65,up,-13.7,-0.58,2.11,0.58,4.48,0.6,4,False,B,25,25.0,20.0,14.4,84.4,False
-RKT,Rocket Companies,Financials,S&P 500,14.38,up,-62.0,-0.92,3.64,0.66,3.09,0.55,2,False,C,10,21.8,18.0,14.7,64.5,False
-NCLH,Norwegian Cruise Line Holdings,Consumer Discretionary,S&P 500,17.06,down,-72.3,-1.25,3.69,0.92,3.39,0.3,4,False,C,10,21.6,9.3,15.0,55.900000000000006,False
-PFGC,Performance Food Group,Consumer Staples,S&P 400,109.55,up,-6.7,-0.26,2.38,0.7,2.65,0.63,5,False,A,40,25.0,16.7,14.2,95.9,False
-FBIN,Fortune Brands Innovations,Industrials,S&P 400,43.61,down,-51.0,-1.61,2.19,0.82,4.73,0.51,5,False,C,10,25.0,12.7,14.9,62.6,False
-VVV,Valvoline,Consumer Discretionary,S&P 400,35.28,sideways,-26.9,-1.28,3.67,0.78,4.1,0.13,5,False,B,25,21.6,14.0,15.0,75.6,False
-FLS,Flowserve,Industrials,S&P 400,81.12,up,-11.2,-0.37,2.8,0.75,3.04,2.25,8,False,B,25,25.0,15.0,4.5,69.5,False
-LYV,Live Nation Entertainment,Communication Services,S&P 500,186.73,up,-5.7,-0.61,2.74,0.96,2.66,0.08,5,True,A,40,25.0,8.0,15.0,88.0,False
-PNR,Pentair,Industrials,S&P 500,63.99,up,-43.0,-1.77,2.16,0.64,5.92,0.26,3,False,C,10,25.0,18.7,15.0,68.7,False
-IR,Ingersoll Rand,Industrials,S&P 500,82.15,sideways,-22.4,-0.95,2.46,0.73,3.98,0.93,4,False,B,25,25.0,15.7,12.4,78.10000000000001,False
-OMC,Omnicom Group,Communication Services,S&P 500,89.82,sideways,-8.6,0.57,4.33,1.14,2.93,3.65,10,True,A,40,18.4,2.0,0.4,60.8,False
-SHW,Sherwin-Williams,Materials,S&P 500,333.03,sideways,-15.3,-1.47,2.49,0.7,4.44,0.64,5,False,B,25,25.0,16.7,14.2,80.9,False
-TSN,Tyson Foods,Consumer Staples,S&P 500,64.2,up,-25.4,1.5,2.9,0.79,0.97,2.35,2,False,B,25,25.0,13.7,12.2,75.9,False
-VMC,Vulcan Materials Company,Materials,S&P 500,279.77,up,-14.9,-0.31,2.38,0.78,2.6,1.51,6,False,B,25,25.0,14.0,8.9,72.9,False
-AXTA,Axalta,Materials,S&P 400,36.7,sideways,-11.9,-0.49,2.31,0.82,3.77,0.63,4,True,B,25,25.0,12.7,14.2,76.9,False
-CHDN,Churchill Downs Inc.,Consumer Discretionary,S&P 400,93.88,down,-36.8,0.19,3.27,0.99,1.64,2.28,6,False,C,10,23.7,7.0,8.2,48.900000000000006,False
-DD,DuPont,Industrials,S&P 500,150.28,up,-7.6,-0.35,2.13,0.83,3.87,0.92,4,True,A,40,25.0,12.3,12.5,89.8,False
-FERG,Ferguson Enterprises,Industrials,S&P 500,235.18,up,-12.1,-1.74,2.34,0.75,5.66,0.38,7,False,B,25,25.0,15.0,15.0,80.0,False
-TSCO,Tractor Supply,Consumer Discretionary,S&P 500,35.22,up,-43.1,-0.68,3.45,0.58,2.9,1.49,5,False,C,10,22.7,20.0,9.1,61.800000000000004,False
-BTSG,BrightSpring Health Services,Health Care,S&P 400,66.95,no_data,,-0.3,1.61,0.62,1.96,0.91,4,False,C,10,25.0,19.3,12.5,66.8,False
-GPN,Global Payments,Financials,S&P 500,86.5,down,-58.6,-1.51,3.34,0.53,5.6,1.42,5,True,C,10,23.3,20.0,9.5,62.8,False
-PLNT,Planet Fitness,Consumer Discretionary,S&P 400,54.23,down,-52.6,-0.49,3.71,0.87,2.34,2.61,2,False,C,10,21.4,11.0,4.0,46.4,False
-PPG,PPG Industries,Materials,S&P 500,113.74,down,-30.2,-1.48,2.1,0.85,4.86,0.94,4,False,C,10,25.0,11.7,12.4,59.1,False
-WH,Wyndham Hotels & Resorts,Consumer Discretionary,S&P 400,73.91,up,-31.8,-1.38,1.94,0.78,3.5,0.43,9,False,C,10,25.0,14.0,15.0,64.0,False
-YUM,Yum! Brands,Consumer Discretionary,S&P 500,163.78,up,-4.6,-0.16,2.33,0.85,2.85,0.65,4,True,A,40,25.0,11.7,14.1,90.8,False
-FTV,Fortive,Industrials,S&P 500,63.3,up,-8.2,-1.25,2.41,0.73,5.23,1.67,4,True,A,40,25.0,15.7,8.0,88.7,False
-RCL,Royal Caribbean Group,Consumer Discretionary,S&P 500,297.06,up,-16.7,-1.35,3.2,0.83,4.48,0.29,7,False,B,25,24.0,12.3,15.0,76.3,False
-BRO,Brown & Brown,Financials,S&P 500,72.91,up,-41.1,-0.21,3.73,0.77,3.8,2.11,3,False,C,10,21.3,14.3,5.3,50.9,False
-RYAN,Ryan Specialty,Financials,S&P 400,46.94,down,-38.0,0.1,2.72,0.7,3.18,2.07,3,False,C,10,25.0,16.7,5.6,57.300000000000004,False
-WM,Waste Management,Industrials,S&P 500,240.21,up,-3.5,0.29,3.28,0.8,2.25,2.57,8,True,A,40,23.6,13.3,4.5,81.4,False
-ZBH,Zimmer Biomet,Health Care,S&P 500,103.13,down,-38.1,-0.6,2.46,0.73,3.51,0.68,9,True,C,10,25.0,15.7,13.9,64.60000000000001,False
-AJG,Arthur J. Gallagher & Co.,Financials,S&P 500,282.79,up,-18.2,0.35,3.82,0.67,2.6,2.58,3,True,B,25,20.9,17.7,2.5,66.1,False
-DLTR,Dollar Tree,Consumer Staples,S&P 500,147.44,up,-16.8,0.36,2.59,0.77,1.8,1.48,4,True,B,25,25.0,14.3,9.1,73.39999999999999,False
-ROIV,Roivant Sciences,Health Care,S&P 500,42.75,up,-10.3,0.19,2.92,1.85,4.18,1.42,2,True,B,25,25.0,0.0,9.5,59.5,False
-SWK,Stanley Black & Decker,Industrials,S&P 500,96.9,up,-47.4,-2.19,2.83,0.84,6.32,1.03,4,True,C,10,25.0,12.0,11.8,58.8,False
-TOST,"Toast, Inc.",Financials,S&P 400,33.43,up,-52.2,-0.06,3.15,0.69,3.04,2.67,3,False,C,10,24.2,17.0,2.0,53.2,False
-USFD,US Foods,Consumer Staples,S&P 400,107.89,up,-6.9,-0.78,2.05,0.74,3.53,0.81,4,True,A,40,25.0,15.3,13.1,93.39999999999999,False
-ACGL,Arch Capital Group,Financials,S&P 500,103.16,up,-9.2,-0.19,4.65,1.09,3.23,3.56,6,True,A,40,16.8,3.7,0.0,60.5,False
-CCL,Carnival Corporation,Consumer Discretionary,S&P 500,29.02,up,-55.7,-0.32,3.15,1.21,2.71,0.98,6,False,C,10,24.2,0.0,12.1,46.300000000000004,False
-KD,Kyndryl,Information Technology,S&P 400,17.3,down,-60.9,1.06,2.92,0.73,1.55,3.41,3,False,C,10,25.0,15.7,8.7,59.400000000000006,False
-LIN,Linde plc,Materials,S&P 500,499.12,up,-8.4,-1.17,3.53,0.84,4.89,2.54,3,False,A,40,22.4,12.0,2.8,77.2,False
-MRSH,Marsh McLennan,Financials,S&P 500,211.67,up,-12.0,0.61,3.66,0.8,2.28,2.37,3,True,B,25,21.7,13.3,4.3,64.3,False
-CL,Colgate-Palmolive,Consumer Staples,S&P 500,94.06,up,-9.3,-1.22,2.3,0.88,3.9,0.69,5,True,A,40,25.0,10.7,13.9,89.60000000000001,False
-GEHC,GE HealthCare,Health Care,S&P 500,79.07,up,-16.3,-0.19,2.92,0.82,4.46,2.86,4,False,B,25,25.0,12.7,0.8,63.5,False
-MDLZ,Mondelez International,Consumer Staples,S&P 500,62.79,sideways,-11.2,-0.99,2.68,0.91,4.08,1.48,7,True,B,25,25.0,9.7,9.1,68.8,False
-TREX,Trex,Industrials,S&P 400,49.14,down,-65.1,-1.14,2.97,0.76,3.78,1.11,7,True,C,10,25.0,14.7,11.3,61.0,False
-WMT,Walmart,Consumer Staples,S&P 500,123.21,up,-8.4,-0.31,3.85,0.98,2.71,2.59,2,False,A,40,20.8,7.3,2.5,70.6,False
-CB,Chubb Limited,Financials,S&P 500,363.74,up,-5.1,0.13,4.08,0.89,3.83,3.98,4,True,A,40,19.6,10.3,0.0,69.9,False
-CBOE,Cboe Global Markets,Financials,S&P 500,384.87,up,-1.7,2.06,3.09,0.7,0.78,2.97,6,True,A,40,24.6,16.7,13.3,94.6,False
-COST,Costco,Consumer Staples,S&P 500,1051.37,up,-6.4,0.23,3.33,0.76,4.34,3.52,3,True,A,40,23.3,14.7,0.0,78.0,False
-HRB,H&R Block,Consumer Discretionary,S&P 400,46.77,sideways,-25.4,-0.66,1.89,0.92,3.32,2.3,3,True,B,25,25.0,9.3,4.2,63.5,False
-CHD,Church & Dwight,Consumer Staples,S&P 500,107.3,up,-7.1,-1.36,2.67,0.78,4.42,0.35,7,True,A,40,25.0,14.0,15.0,94.0,False
-HLT,Hilton Worldwide,Consumer Discretionary,S&P 500,350.32,up,-8.1,-1.37,2.08,1.63,4.61,0.47,2,True,A,40,25.0,0.0,15.0,80.0,False
-MAR,Marriott International,Consumer Discretionary,S&P 500,399.81,up,-8.2,-1.07,2.31,0.86,4.6,1.07,2,True,A,40,25.0,11.3,11.6,87.89999999999999,False
-RRC,Range Resources,Energy,S&P 400,46.28,up,-18.5,-1.03,2.7,0.59,4.36,1.34,5,True,B,25,25.0,20.0,10.0,80.0,False
-MO,Altria,Consumer Staples,S&P 500,76.61,up,-4.6,0.64,3.18,0.9,1.67,3.24,5,True,A,40,24.1,10.0,8.0,82.1,False
-WMG,Warner Music Group,Communication Services,S&P 400,33.68,sideways,-24.6,0.92,3.24,0.77,1.34,2.15,5,True,B,25,23.8,14.3,10.0,73.1,False
-WRB,W. R. Berkley Corporation,Financials,S&P 500,74.6,up,-5.1,0.22,3.49,0.9,2.25,2.87,5,True,A,40,22.5,10.0,4.5,77.0,False
-HOG,Harley-Davidson,Consumer Discretionary,S&P 400,29.14,down,-41.4,-1.11,1.78,0.89,4.95,1.99,3,True,C,10,25.0,10.3,6.1,51.4,False
-SYNA,Synaptics,Information Technology,S&P 400,116.66,up,-61.0,-0.03,2.86,0.61,2.48,2.95,4,False,C,10,25.0,19.7,3.1,57.800000000000004,False
-KR,Kroger,Consumer Staples,S&P 500,68.1,up,-9.5,0.1,2.69,0.92,2.95,2.31,3,False,A,40,25.0,9.3,4.1,78.39999999999999,False
-PG,Procter & Gamble,Consumer Staples,S&P 500,172.63,up,-3.1,0.16,2.91,0.85,2.49,1.3,5,True,A,40,25.0,11.7,10.2,86.9,False
-VNT,Vontier,Information Technology,S&P 400,43.35,up,-9.8,0.2,3.19,1.09,3.55,2.37,5,True,A,40,24.1,3.7,3.8,71.6,False
+ticker,name,sector,index,close,class,dd_10y_high_pct,dist_ema30_atr,range10_atr,vol10_50,to_hi20_atr,to_lo20_atr,higher_low,below_ema50,crosses_12m,new_12m_high_3m,tier,s_tier,s_tight,s_vol,s_near,score,extended
+GDDY,GoDaddy,Information Technology,S&P 500,106.46,up,-50.7,0.84,2.68,0.83,0.1,3.0,True,False,3,False,C,10,25.0,12.3,15.0,62.3,False
+NSC,Norfolk Southern,Industrials,S&P 500,329.32,up,-7.4,0.59,5.77,0.73,2.89,4.36,False,False,8,False,A,40,11.2,15.7,0.7,67.60000000000001,False
+NTAP,NetApp,Information Technology,S&P 500,202.35,up,-16.0,1.93,3.75,0.85,0.82,5.57,True,False,3,True,B,25,21.2,11.7,13.1,71.0,False
+CLF,Cleveland-Cliffs,Materials,S&P 400,13.21,down,-61.2,1.44,5.57,1.01,1.39,5.38,False,False,6,False,C,10,12.1,6.3,9.7,38.1,False
+RMBS,Rambus,Information Technology,S&P 400,92.99,up,-46.6,1.17,1.76,0.8,1.32,4.01,True,False,8,False,C,10,25.0,13.3,10.1,58.4,False
+SSNC,SS&C Technologies,Industrials,S&P 400,80.92,up,-9.6,0.83,2.87,1.85,1.26,3.85,False,False,4,True,A,40,25.0,0.0,10.4,75.4,False
+TMUS,T-Mobile US,Communication Services,S&P 500,168.82,up,-36.8,0.79,5.51,0.77,1.38,4.14,True,False,5,False,C,10,12.5,14.3,9.7,46.5,False
+AM,Antero Midstream,Energy,S&P 400,21.07,up,-8.8,0.39,3.83,0.94,1.68,2.82,True,False,3,False,A,40,20.8,8.7,7.9,77.4,False
+CHRW,C.H. Robinson,Industrials,S&P 500,150.23,up,-28.0,1.55,3.27,0.78,0.63,3.88,True,False,6,False,B,25,23.7,14.0,14.2,76.9,False
+OKE,Oneok,Energy,S&P 500,92.98,up,-13.0,0.84,4.28,1.09,1.27,3.43,True,False,4,False,B,25,18.6,3.7,10.4,57.7,False
+TPR,"Tapestry, Inc.",Consumer Discretionary,S&P 500,132.15,up,-19.2,1.61,4.42,1.23,0.65,4.42,True,False,8,False,B,25,17.9,0.0,14.1,57.0,False
+CBRE,CBRE Group,Real Estate,S&P 500,135.7,up,-22.1,0.02,3.45,0.68,1.86,2.29,True,False,4,False,B,25,22.7,17.3,6.8,71.8,False
+HPQ,HP Inc.,Information Technology,S&P 500,31.83,sideways,-11.7,1.14,4.61,0.78,1.43,4.82,True,False,5,False,B,25,16.9,14.0,9.4,65.3,False
+T,AT&T,Communication Services,S&P 500,24.27,up,-14.6,2.36,5.9,0.73,1.02,6.07,True,False,5,False,B,25,10.5,15.7,11.9,63.1,False
+TEL,TE Connectivity,Information Technology,S&P 500,211.1,up,-15.5,-0.4,2.83,0.84,1.87,2.27,False,True,10,False,B,25,25.0,12.0,6.8,68.8,False
+GMED,Globus Medical,Health Care,S&P 400,78.68,up,-22.4,0.81,2.0,0.71,1.17,3.61,True,False,8,False,B,25,25.0,16.3,11.0,77.3,False
+ISRG,Intuitive Surgical,Health Care,S&P 500,430.44,up,-30.1,0.58,3.93,0.9,1.0,3.7,False,False,4,False,C,10,20.4,10.0,12.0,52.4,False
+KMI,Kinder Morgan,Energy,S&P 500,33.37,up,-3.1,1.03,4.86,0.82,1.37,4.0,True,False,8,True,A,40,15.7,12.7,9.8,78.2,False
+PWR,Quanta Services,Industrials,S&P 500,659.3,up,-16.4,1.22,2.5,0.65,2.23,4.26,True,False,6,False,B,25,25.0,18.3,4.6,72.89999999999999,False
+WMB,Williams Companies,Energy,S&P 500,72.65,up,-7.3,0.75,3.39,0.85,1.48,3.14,True,False,6,False,A,40,23.0,11.7,9.1,83.8,False
+FLR,Fluor,Industrials,S&P 400,50.35,up,-16.2,0.28,3.13,0.8,1.69,2.25,True,False,5,False,B,25,24.3,13.3,7.9,70.5,False
+GM,General Motors,Consumer Discretionary,S&P 500,90.31,up,-3.4,1.4,3.85,1.63,0.74,3.76,True,False,12,True,A,40,20.8,0.0,13.6,74.39999999999999,False
+AMZN,Amazon,Consumer Discretionary,S&P 500,270.02,up,-6.0,1.31,4.05,0.78,1.04,4.56,True,False,12,False,A,40,19.8,14.0,11.8,85.6,False
+FFIV,"F5, Inc.",Information Technology,S&P 500,466.28,up,-3.5,2.87,2.38,0.84,0.75,6.0,True,False,3,True,A,40,25.0,12.0,13.5,90.5,False
+NUE,Nucor,Materials,S&P 500,273.97,up,-4.6,1.43,5.62,0.95,1.31,4.89,True,False,8,True,A,40,11.9,8.3,10.1,70.3,False
+P,Everpure,Information Technology,S&P 500,136.02,up,-13.7,2.03,2.76,0.77,1.04,5.2,True,False,5,True,B,25,25.0,14.3,11.8,76.1,False
+TEX,Terex,Industrials,S&P 400,57.91,up,-22.0,-0.1,3.75,0.78,3.33,2.29,True,False,4,False,B,25,21.2,14.0,4.3,64.5,False
+PLTR,Palantir Technologies,Information Technology,S&P 500,210.54,up,-2.6,2.74,4.23,0.88,0.81,5.37,True,False,4,True,A,40,18.8,10.7,13.1,82.6,False
+ECHO,EchoStar,Communication Services,S&P 500,98.9,up,-32.8,0.55,2.63,0.92,1.58,2.92,True,False,6,False,C,10,25.0,9.3,8.5,52.8,False
+AKAM,Akamai Technologies,Information Technology,S&P 500,122.62,up,-25.9,2.71,4.36,0.71,1.59,5.36,True,False,4,False,B,25,18.2,16.3,8.5,68.0,False
+CSCO,Cisco,Information Technology,S&P 500,134.31,up,-4.1,3.29,4.57,1.31,1.32,6.78,True,False,4,True,A,40,17.1,0.0,10.1,67.2,True
+FTNT,Fortinet,Information Technology,S&P 500,213.67,up,-2.4,4.25,5.61,0.92,0.65,6.86,True,False,9,True,A,40,11.9,9.3,14.1,75.3,True
+XPO,"XPO, Inc.",Industrials,S&P 400,186.66,up,-19.6,-0.47,3.0,0.65,3.36,1.42,True,True,2,False,B,25,25.0,18.3,9.5,77.8,False
+CRWD,CrowdStrike,Information Technology,S&P 500,269.57,up,-6.1,1.9,4.1,0.83,0.99,4.23,True,False,3,True,A,40,19.5,12.3,12.1,83.89999999999999,False
+EAT,Brinker International,Consumer Discretionary,S&P 400,213.09,up,-16.4,0.21,2.77,0.65,1.38,1.84,True,False,8,False,B,25,25.0,18.3,9.7,78.0,False
+GE,GE Aerospace,Industrials,S&P 500,340.96,up,-12.1,0.27,4.56,0.88,2.27,2.39,True,False,4,False,B,25,17.2,10.7,4.4,57.300000000000004,False
+GNRC,Generac,Industrials,S&P 500,235.59,up,-55.1,1.64,2.75,0.73,0.96,3.68,True,False,3,False,C,10,25.0,15.7,12.2,62.900000000000006,False
+PANW,Palo Alto Networks,Information Technology,S&P 500,514.17,up,-4.0,3.08,4.11,0.84,1.06,4.58,True,False,3,True,A,40,19.4,12.0,11.6,83.0,True
+RTX,RTX Corporation,Industrials,S&P 500,207.66,up,-8.1,1.15,4.87,0.83,1.51,3.56,True,False,4,False,A,40,15.7,12.3,8.9,76.9,False
+VZ,Verizon,Communication Services,S&P 500,51.16,up,-1.0,3.06,5.86,0.87,0.72,5.46,True,False,5,True,A,40,10.7,11.0,13.7,75.4,True
+ARMK,Aramark,Consumer Discretionary,S&P 400,59.46,up,-4.9,0.59,3.64,0.67,1.71,1.99,True,False,3,False,A,40,21.8,17.7,7.7,87.2,False
+GD,General Dynamics,Industrials,S&P 500,380.81,up,-4.3,1.68,4.82,0.95,0.68,4.77,True,False,6,False,A,40,15.9,8.3,13.9,78.10000000000001,False
+CHTR,Charter Communications,Communication Services,S&P 500,177.66,down,-78.5,1.88,2.9,0.77,1.4,4.62,True,False,5,False,C,10,25.0,14.3,9.6,58.9,False
+HSY,Hershey Company (The),Consumer Staples,S&P 500,176.38,up,-29.4,0.38,3.85,0.76,1.78,2.57,True,False,4,False,B,25,20.8,14.7,7.3,67.8,False
+APP,AppLovin,Communication Services,S&P 500,493.24,up,-33.8,2.62,3.87,0.83,0.84,5.91,True,False,4,False,C,10,20.6,12.3,13.0,55.900000000000006,False
+CMCSA,Comcast,Communication Services,S&P 500,27.28,down,-43.7,1.91,4.38,0.88,0.66,4.72,True,False,7,False,C,10,18.1,10.7,14.0,52.8,False
+LHX,L3Harris,Industrials,S&P 500,273.5,up,-26.9,1.23,4.3,0.73,0.81,3.68,True,False,2,False,B,25,18.5,15.7,13.1,72.3,False
+ROL,"Rollins, Inc.",Industrials,S&P 500,38.3,up,-41.3,0.89,4.36,0.72,1.14,3.77,True,False,2,False,C,10,18.2,16.0,11.2,55.400000000000006,False
+TKO,TKO Group Holdings,Communication Services,S&P 500,220.12,up,-3.3,1.59,3.02,0.96,1.31,3.69,True,False,4,True,A,40,24.9,8.0,10.1,83.0,False
+HON,Honeywell Technologies,Industrials,S&P 500,227.27,up,-11.7,-0.08,4.59,0.79,2.34,2.99,True,False,9,False,B,25,17.1,13.7,4.0,59.8,False
+NYT,New York Times Company,Communication Services,S&P 400,78.26,up,-9.5,2.06,3.91,0.8,0.86,4.85,True,False,4,False,A,40,20.4,13.3,12.8,86.5,False
+CPRT,Copart,Industrials,S&P 500,33.93,down,-47.3,2.32,2.92,1.13,0.41,8.87,True,False,3,False,C,10,25.0,2.3,15.0,52.3,False
+MCD,McDonald's,Consumer Discretionary,S&P 500,288.55,up,-13.8,1.99,3.97,0.7,0.53,3.44,True,False,2,False,B,25,20.1,16.7,14.8,76.6,False
+PEP,PepsiCo,Consumer Staples,S&P 500,139.26,sideways,-19.2,0.26,2.99,0.88,1.26,2.66,True,False,4,False,B,25,25.0,10.7,10.4,71.10000000000001,False
+GEN,Gen Digital,Information Technology,S&P 500,34.59,up,-1.7,3.07,5.23,0.9,0.62,4.63,True,False,4,True,A,40,13.8,10.0,14.3,78.1,True
+DUOL,Duolingo,Consumer Discretionary,S&P 400,173.78,down,-68.1,1.32,2.45,0.73,1.15,3.91,True,False,3,False,C,10,25.0,15.7,11.1,61.800000000000004,False
+SIRI,SiriusXM,Communication Services,S&P 400,33.1,down,-52.5,1.32,5.03,0.7,2.1,3.88,True,False,3,True,C,10,14.8,16.7,5.4,46.9,False
+SBUX,Starbucks,Consumer Discretionary,S&P 500,105.71,up,-5.9,0.02,4.07,0.8,3.01,2.71,True,False,2,True,A,40,19.6,13.3,1.7,74.60000000000001,False
+ABT,Abbott Laboratories,Health Care,S&P 500,110.01,up,-19.1,1.71,4.95,0.89,1.53,4.42,True,False,3,False,B,25,15.2,10.3,8.8,59.3,False
+UPS,United Parcel Service,Industrials,S&P 500,114.05,down,-38.0,1.22,4.38,0.77,3.87,4.12,True,False,6,True,C,10,18.1,14.3,0.0,42.400000000000006,False
+NXPI,NXP Semiconductors,Information Technology,S&P 500,261.78,up,-22.1,0.14,1.81,0.65,2.4,2.13,True,False,4,False,B,25,25.0,18.3,5.2,73.5,False
+ALL,Allstate,Financials,S&P 500,262.09,up,-6.8,0.46,4.54,1.04,3.08,3.81,True,False,4,False,A,40,17.3,5.3,0.0,62.599999999999994,False
+APG,APi Group,Industrials,S&P 400,45.42,up,-9.1,0.34,2.61,0.75,3.26,2.75,True,False,6,False,A,40,25.0,15.0,1.5,81.5,False
+GXO,GXO Logistics,Industrials,S&P 400,57.36,up,-45.8,0.8,3.71,0.79,2.6,2.85,True,False,8,False,C,10,21.4,13.7,2.4,47.49999999999999,False
+WING,Wingstop,Consumer Discretionary,S&P 400,161.38,up,-62.3,0.81,2.54,0.64,1.32,1.84,True,False,5,False,C,10,25.0,18.7,10.1,63.800000000000004,False
+MMM,3M,Industrials,S&P 500,185.69,up,-5.7,0.12,3.9,0.65,2.46,2.78,True,False,6,True,A,40,20.5,18.3,3.2,82.0,False
+IBM,IBM,Information Technology,S&P 500,279.22,up,-14.8,1.52,3.47,0.91,1.59,2.58,True,False,4,False,B,25,22.6,9.7,8.5,65.8,False
+LDOS,Leidos,Industrials,S&P 500,140.02,up,-30.9,0.87,3.36,1.02,1.48,2.47,True,False,5,False,C,10,23.2,6.0,9.1,48.300000000000004,False
+LMT,Lockheed Martin,Industrials,S&P 500,628.87,up,-7.4,1.72,5.07,0.66,0.57,4.71,True,False,4,False,A,40,14.6,18.0,14.6,87.19999999999999,False
+VRSK,Verisk Analytics,Industrials,S&P 500,213.49,up,-32.9,1.49,3.03,0.88,0.7,4.27,True,False,3,False,C,10,24.9,10.7,13.8,59.39999999999999,False
+ZTS,Zoetis,Health Care,S&P 500,82.14,down,-64.9,0.34,4.54,0.9,1.51,3.25,True,False,3,False,C,10,17.3,10.0,8.9,46.199999999999996,False
+BAH,Booz Allen Hamilton,Industrials,S&P 400,109.92,sideways,-39.3,3.02,4.07,0.85,0.9,6.74,True,False,5,True,C,10,19.6,11.7,12.6,53.9,True
+BALL,Ball Corporation,Materials,S&P 500,64.02,up,-32.8,-0.29,3.13,0.88,2.99,2.02,True,True,4,True,C,10,24.3,10.7,5.9,50.9,False
+DRI,Darden Restaurants,Consumer Discretionary,S&P 500,244.79,up,-2.3,1.14,3.99,1.17,0.95,3.69,True,False,9,True,A,40,20.0,1.0,12.3,73.3,False
+SPGI,S&P Global,Financials,S&P 500,466.76,up,-13.9,0.65,2.96,0.84,1.81,4.27,True,False,4,False,B,25,25.0,12.0,7.1,69.1,False
+RSG,Republic Services,Industrials,S&P 500,250.05,up,-2.6,1.07,3.97,1.03,1.51,3.63,True,False,5,True,A,40,20.1,5.7,8.9,74.7,False
+PGR,Progressive Corporation,Financials,S&P 500,230.18,up,-16.2,0.48,3.26,1.06,1.37,3.29,True,False,3,True,B,25,23.7,4.7,9.8,63.2,False
+CAH,Cardinal Health,Health Care,S&P 500,280.96,up,-1.9,2.1,5.39,1.0,0.68,4.85,True,False,4,True,A,40,13.1,6.7,13.9,73.7,False
+TSLA,"Tesla, Inc.",Consumer Discretionary,S&P 500,389.99,up,-21.8,0.53,2.78,0.71,3.21,3.68,True,False,6,False,B,25,25.0,16.3,0.0,66.3,False
+ITW,Illinois Tool Works,Industrials,S&P 500,272.77,up,-8.5,-0.83,3.67,0.85,4.22,2.48,True,True,6,False,A,40,21.6,11.7,3.1,76.39999999999999,False
+RRX,Regal Rexnord,Industrials,S&P 400,163.37,up,-33.8,-0.7,2.21,0.61,2.44,1.18,True,True,6,False,C,10,25.0,19.7,10.9,65.60000000000001,False
+CSGP,CoStar Group,Real Estate,S&P 500,30.91,down,-69.4,-0.59,3.65,0.79,3.39,1.33,True,True,3,False,C,10,21.7,13.7,10.0,55.4,False
+CMG,Chipotle Mexican Grill,Consumer Discretionary,S&P 500,36.7,sideways,-47.0,0.02,2.84,0.76,3.53,2.1,True,False,5,False,C,10,25.0,14.7,5.4,55.1,False
+GPK,Graphic Packaging,Materials,S&P 400,10.36,down,-63.9,-0.34,3.26,0.78,3.47,1.88,True,True,5,False,C,10,23.7,14.0,6.7,54.400000000000006,False
+RBA,RB Global,Industrials,S&P 400,89.68,up,-24.2,-1.34,2.43,0.88,5.47,0.55,True,True,5,False,B,25,25.0,10.7,14.7,75.4,False
+SARO,StandardAero,Industrials,S&P 400,27.68,no_data,,-0.77,3.51,0.9,3.84,0.72,True,False,4,False,C,10,22.4,10.0,13.7,56.099999999999994,False
+TXRH,Texas Roadhouse,Consumer Discretionary,S&P 400,182.49,up,-15.0,-0.15,2.13,0.95,3.29,1.43,True,True,6,False,B,25,25.0,8.3,9.4,67.7,False
+AON,Aon plc,Financials,S&P 500,324.77,up,-20.4,-0.26,4.35,0.72,3.4,3.01,True,False,6,False,B,25,18.3,16.0,0.0,59.3,False
+ARES,Ares Management,Financials,S&P 500,126.26,up,-32.3,-0.76,3.01,0.76,3.62,1.9,True,True,6,False,C,10,24.9,14.7,6.6,56.199999999999996,False
+CELH,Celsius Holdings,Consumer Staples,S&P 400,31.92,up,-68.0,-0.76,2.96,0.79,3.26,1.06,True,True,7,False,C,10,25.0,13.7,11.6,60.300000000000004,False
+NBIX,Neurocrine Biosciences,Health Care,S&P 400,160.65,up,-13.7,-0.58,2.11,0.58,4.48,0.6,True,True,4,False,B,25,25.0,20.0,14.4,84.4,False
+RKT,Rocket Companies,Financials,S&P 500,14.38,up,-62.0,-0.92,3.64,0.66,3.09,0.55,True,True,2,False,C,10,21.8,18.0,14.7,64.5,False
+NCLH,Norwegian Cruise Line Holdings,Consumer Discretionary,S&P 500,17.06,down,-72.3,-1.25,3.69,0.92,3.39,0.3,True,True,4,False,C,10,21.6,9.3,15.0,55.900000000000006,False
+PFGC,Performance Food Group,Consumer Staples,S&P 400,109.55,up,-6.7,-0.26,2.38,0.7,2.65,0.63,True,False,5,False,A,40,25.0,16.7,14.2,95.9,False
+FBIN,Fortune Brands Innovations,Industrials,S&P 400,43.61,down,-51.0,-1.61,2.19,0.82,4.73,0.51,True,True,5,False,C,10,25.0,12.7,14.9,62.6,False
+VVV,Valvoline,Consumer Discretionary,S&P 400,35.28,sideways,-26.9,-1.28,3.67,0.78,4.1,0.13,True,True,5,False,B,25,21.6,14.0,15.0,75.6,False
+FLS,Flowserve,Industrials,S&P 400,81.12,up,-11.2,-0.37,2.8,0.75,3.04,2.25,True,False,8,False,B,25,25.0,15.0,4.5,69.5,False
+LYV,Live Nation Entertainment,Communication Services,S&P 500,186.73,up,-5.7,-0.61,2.74,0.96,2.66,0.08,True,False,5,True,A,40,25.0,8.0,15.0,88.0,False
+PNR,Pentair,Industrials,S&P 500,63.99,up,-43.0,-1.77,2.16,0.64,5.92,0.26,True,True,3,False,C,10,25.0,18.7,15.0,68.7,False
+IR,Ingersoll Rand,Industrials,S&P 500,82.15,sideways,-22.4,-0.95,2.46,0.73,3.98,0.93,True,True,4,False,B,25,25.0,15.7,12.4,78.10000000000001,False
+OMC,Omnicom Group,Communication Services,S&P 500,89.82,sideways,-8.6,0.57,4.33,1.14,2.93,3.65,True,False,10,True,A,40,18.4,2.0,0.4,60.8,False
+SHW,Sherwin-Williams,Materials,S&P 500,333.03,sideways,-15.3,-1.47,2.49,0.7,4.44,0.64,True,True,5,False,B,25,25.0,16.7,14.2,80.9,False
+TSN,Tyson Foods,Consumer Staples,S&P 500,64.2,up,-25.4,1.5,2.9,0.79,0.97,2.35,True,False,2,False,B,25,25.0,13.7,12.2,75.9,False
+VMC,Vulcan Materials Company,Materials,S&P 500,279.77,up,-14.9,-0.31,2.38,0.78,2.6,1.51,True,False,6,False,B,25,25.0,14.0,8.9,72.9,False
+AXTA,Axalta,Materials,S&P 400,36.7,sideways,-11.9,-0.49,2.31,0.82,3.77,0.63,True,False,4,True,B,25,25.0,12.7,14.2,76.9,False
+CHDN,Churchill Downs Inc.,Consumer Discretionary,S&P 400,93.88,down,-36.8,0.19,3.27,0.99,1.64,2.28,True,False,6,False,C,10,23.7,7.0,8.2,48.900000000000006,False
+DD,DuPont,Industrials,S&P 500,150.28,up,-7.6,-0.35,2.13,0.83,3.87,0.92,True,False,4,True,A,40,25.0,12.3,12.5,89.8,False
+FERG,Ferguson Enterprises,Industrials,S&P 500,235.18,up,-12.1,-1.74,2.34,0.75,5.66,0.38,True,True,7,False,B,25,25.0,15.0,15.0,80.0,False
+TSCO,Tractor Supply,Consumer Discretionary,S&P 500,35.22,up,-43.1,-0.68,3.45,0.58,2.9,1.49,True,True,5,False,C,10,22.7,20.0,9.1,61.800000000000004,False
+BTSG,BrightSpring Health Services,Health Care,S&P 400,66.95,no_data,,-0.3,1.61,0.62,1.96,0.91,True,False,4,False,C,10,25.0,19.3,12.5,66.8,False
+GPN,Global Payments,Financials,S&P 500,86.5,down,-58.6,-1.51,3.34,0.53,5.6,1.42,True,True,5,True,C,10,23.3,20.0,9.5,62.8,False
+PLNT,Planet Fitness,Consumer Discretionary,S&P 400,54.23,down,-52.6,-0.49,3.71,0.87,2.34,2.61,True,True,2,False,C,10,21.4,11.0,4.0,46.4,False
+PPG,PPG Industries,Materials,S&P 500,113.74,down,-30.2,-1.48,2.1,0.85,4.86,0.94,True,True,4,False,C,10,25.0,11.7,12.4,59.1,False
+WH,Wyndham Hotels & Resorts,Consumer Discretionary,S&P 400,73.91,up,-31.8,-1.38,1.94,0.78,3.5,0.43,True,True,9,False,C,10,25.0,14.0,15.0,64.0,False
+YUM,Yum! Brands,Consumer Discretionary,S&P 500,163.78,up,-4.6,-0.16,2.33,0.85,2.85,0.65,True,False,4,True,A,40,25.0,11.7,14.1,90.8,False
+FTV,Fortive,Industrials,S&P 500,63.3,up,-8.2,-1.25,2.41,0.73,5.23,1.67,True,True,4,True,A,40,25.0,15.7,8.0,88.7,False
+RCL,Royal Caribbean Group,Consumer Discretionary,S&P 500,297.06,up,-16.7,-1.35,3.2,0.83,4.48,0.29,True,True,7,False,B,25,24.0,12.3,15.0,76.3,False
+BRO,Brown & Brown,Financials,S&P 500,72.91,up,-41.1,-0.21,3.73,0.77,3.8,2.11,True,False,3,False,C,10,21.3,14.3,5.3,50.9,False
+RYAN,Ryan Specialty,Financials,S&P 400,46.94,down,-38.0,0.1,2.72,0.7,3.18,2.07,True,False,3,False,C,10,25.0,16.7,5.6,57.300000000000004,False
+WM,Waste Management,Industrials,S&P 500,240.21,up,-3.5,0.29,3.28,0.8,2.25,2.57,True,False,8,True,A,40,23.6,13.3,4.5,81.4,False
+ZBH,Zimmer Biomet,Health Care,S&P 500,103.13,down,-38.1,-0.6,2.46,0.73,3.51,0.68,True,False,9,True,C,10,25.0,15.7,13.9,64.60000000000001,False
+AJG,Arthur J. Gallagher & Co.,Financials,S&P 500,282.79,up,-18.2,0.35,3.82,0.67,2.6,2.58,True,False,3,True,B,25,20.9,17.7,2.5,66.1,False
+DLTR,Dollar Tree,Consumer Staples,S&P 500,147.44,up,-16.8,0.36,2.59,0.77,1.8,1.48,True,False,4,True,B,25,25.0,14.3,9.1,73.39999999999999,False
+ROIV,Roivant Sciences,Health Care,S&P 500,42.75,up,-10.3,0.19,2.92,1.85,4.18,1.42,True,False,2,True,B,25,25.0,0.0,9.5,59.5,False
+SWK,Stanley Black & Decker,Industrials,S&P 500,96.9,up,-47.4,-2.19,2.83,0.84,6.32,1.03,True,True,4,True,C,10,25.0,12.0,11.8,58.8,False
+TOST,"Toast, Inc.",Financials,S&P 400,33.43,up,-52.2,-0.06,3.15,0.69,3.04,2.67,True,False,3,False,C,10,24.2,17.0,2.0,53.2,False
+USFD,US Foods,Consumer Staples,S&P 400,107.89,up,-6.9,-0.78,2.05,0.74,3.53,0.81,True,True,4,True,A,40,25.0,15.3,13.1,93.39999999999999,False
+ACGL,Arch Capital Group,Financials,S&P 500,103.16,up,-9.2,-0.19,4.65,1.09,3.23,3.56,True,True,6,True,A,40,16.8,3.7,0.0,60.5,False
+CCL,Carnival Corporation,Consumer Discretionary,S&P 500,29.02,up,-55.7,-0.32,3.15,1.21,2.71,0.98,True,False,6,False,C,10,24.2,0.0,12.1,46.300000000000004,False
+KD,Kyndryl,Information Technology,S&P 400,17.3,down,-60.9,1.06,2.92,0.73,1.55,3.41,True,False,3,False,C,10,25.0,15.7,8.7,59.400000000000006,False
+LIN,Linde plc,Materials,S&P 500,499.12,up,-8.4,-1.17,3.53,0.84,4.89,2.54,True,True,3,False,A,40,22.4,12.0,2.8,77.2,False
+MRSH,Marsh McLennan,Financials,S&P 500,211.67,up,-12.0,0.61,3.66,0.8,2.28,2.37,True,False,3,True,B,25,21.7,13.3,4.3,64.3,False
+CL,Colgate-Palmolive,Consumer Staples,S&P 500,94.06,up,-9.3,-1.22,2.3,0.88,3.9,0.69,True,True,5,True,A,40,25.0,10.7,13.9,89.60000000000001,False
+GEHC,GE HealthCare,Health Care,S&P 500,79.07,up,-16.3,-0.19,2.92,0.82,4.46,2.86,True,False,4,False,B,25,25.0,12.7,0.8,63.5,False
+MDLZ,Mondelez International,Consumer Staples,S&P 500,62.79,sideways,-11.2,-0.99,2.68,0.91,4.08,1.48,True,True,7,True,B,25,25.0,9.7,9.1,68.8,False
+TREX,Trex,Industrials,S&P 400,49.14,down,-65.1,-1.14,2.97,0.76,3.78,1.11,True,True,7,True,C,10,25.0,14.7,11.3,61.0,False
+WMT,Walmart,Consumer Staples,S&P 500,123.21,up,-8.4,-0.31,3.85,0.98,2.71,2.59,True,False,2,False,A,40,20.8,7.3,2.5,70.6,False
+CB,Chubb Limited,Financials,S&P 500,363.74,up,-5.1,0.13,4.08,0.89,3.83,3.98,True,False,4,True,A,40,19.6,10.3,0.0,69.9,False
+CBOE,Cboe Global Markets,Financials,S&P 500,384.87,up,-1.7,2.06,3.09,0.7,0.78,2.97,True,False,6,True,A,40,24.6,16.7,13.3,94.6,False
+COST,Costco,Consumer Staples,S&P 500,1051.37,up,-6.4,0.23,3.33,0.76,4.34,3.52,True,False,3,True,A,40,23.3,14.7,0.0,78.0,False
+HRB,H&R Block,Consumer Discretionary,S&P 400,46.77,sideways,-25.4,-0.66,1.89,0.92,3.32,2.3,True,True,3,True,B,25,25.0,9.3,4.2,63.5,False
+CHD,Church & Dwight,Consumer Staples,S&P 500,107.3,up,-7.1,-1.36,2.67,0.78,4.42,0.35,True,True,7,True,A,40,25.0,14.0,15.0,94.0,False
+HLT,Hilton Worldwide,Consumer Discretionary,S&P 500,350.32,up,-8.1,-1.37,2.08,1.63,4.61,0.47,True,True,2,True,A,40,25.0,0.0,15.0,80.0,False
+MAR,Marriott International,Consumer Discretionary,S&P 500,399.81,up,-8.2,-1.07,2.31,0.86,4.6,1.07,True,True,2,True,A,40,25.0,11.3,11.6,87.89999999999999,False
+RRC,Range Resources,Energy,S&P 400,46.28,up,-18.5,-1.03,2.7,0.59,4.36,1.34,True,True,5,True,B,25,25.0,20.0,10.0,80.0,False
+MO,Altria,Consumer Staples,S&P 500,76.61,up,-4.6,0.64,3.18,0.9,1.67,3.24,True,False,5,True,A,40,24.1,10.0,8.0,82.1,False
+WMG,Warner Music Group,Communication Services,S&P 400,33.68,sideways,-24.6,0.92,3.24,0.77,1.34,2.15,True,False,5,True,B,25,23.8,14.3,10.0,73.1,False
+WRB,W. R. Berkley Corporation,Financials,S&P 500,74.6,up,-5.1,0.22,3.49,0.9,2.25,2.87,True,False,5,True,A,40,22.5,10.0,4.5,77.0,False
+HOG,Harley-Davidson,Consumer Discretionary,S&P 400,29.14,down,-41.4,-1.11,1.78,0.89,4.95,1.99,True,True,3,True,C,10,25.0,10.3,6.1,51.4,False
+SYNA,Synaptics,Information Technology,S&P 400,116.66,up,-61.0,-0.03,2.86,0.61,2.48,2.95,False,False,4,False,C,10,25.0,19.7,3.1,57.800000000000004,False
+KR,Kroger,Consumer Staples,S&P 500,68.1,up,-9.5,0.1,2.69,0.92,2.95,2.31,True,False,3,False,A,40,25.0,9.3,4.1,78.39999999999999,False
+PG,Procter & Gamble,Consumer Staples,S&P 500,172.63,up,-3.1,0.16,2.91,0.85,2.49,1.3,True,False,5,True,A,40,25.0,11.7,10.2,86.9,False
+VNT,Vontier,Information Technology,S&P 400,43.35,up,-9.8,0.2,3.19,1.09,3.55,2.37,True,False,5,True,A,40,24.1,3.7,3.8,71.6,False
