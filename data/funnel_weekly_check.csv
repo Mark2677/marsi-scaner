@@ -1,16 +1,16 @@
-ticker,name,sector,index,close,class,dd_10y_high_pct,dist_ema30_atr,range10_atr,vol10_50,to_hi20_atr,to_lo20_atr,higher_low,below_ema50,crosses_12m,new_12m_high_3m,tier,s_tier,s_tight,s_vol,s_near,score,extended
-CHD,Church & Dwight,Consumer Staples,S&P 500,107.3,up,-7.1,-1.36,2.67,0.78,4.42,0.35,True,True,7,True,A,40,25.0,14.0,15.0,94.0,False
-CL,Colgate-Palmolive,Consumer Staples,S&P 500,94.06,up,-9.3,-1.22,2.3,0.88,3.9,0.69,True,True,5,True,A,40,25.0,10.7,13.9,89.60000000000001,False
-FTV,Fortive,Industrials,S&P 500,63.3,up,-8.2,-1.25,2.41,0.73,5.23,1.67,True,True,4,True,A,40,25.0,15.7,8.0,88.7,False
-MAR,Marriott International,Consumer Discretionary,S&P 500,399.81,up,-8.2,-1.07,2.31,0.86,4.6,1.07,True,True,2,True,A,40,25.0,11.3,11.6,87.89999999999999,False
-FERG,Ferguson Enterprises,Industrials,S&P 500,235.18,up,-12.1,-1.74,2.34,0.75,5.66,0.38,True,True,7,False,B,25,25.0,15.0,15.0,80.0,False
-HLT,Hilton Worldwide,Consumer Discretionary,S&P 500,350.32,up,-8.1,-1.37,2.08,1.63,4.61,0.47,True,True,2,True,A,40,25.0,0.0,15.0,80.0,False
-ITW,Illinois Tool Works,Industrials,S&P 500,272.77,up,-8.5,-0.83,3.67,0.85,4.22,2.48,True,True,6,False,A,40,21.6,11.7,3.1,76.39999999999999,False
-RCL,Royal Caribbean Group,Consumer Discretionary,S&P 500,297.06,up,-16.7,-1.35,3.2,0.83,4.48,0.29,True,True,7,False,B,25,24.0,12.3,15.0,76.3,False
-TEL,TE Connectivity,Information Technology,S&P 500,211.1,up,-15.5,-0.4,2.83,0.84,1.87,2.27,False,True,10,False,B,25,25.0,12.0,6.8,68.8,False
-PNR,Pentair,Industrials,S&P 500,63.99,up,-43.0,-1.77,2.16,0.64,5.92,0.26,True,True,3,False,C,10,25.0,18.7,15.0,68.7,False
-RKT,Rocket Companies,Financials,S&P 500,14.38,up,-62.0,-0.92,3.64,0.66,3.09,0.55,True,True,2,False,C,10,21.8,18.0,14.7,64.5,False
-TSCO,Tractor Supply,Consumer Discretionary,S&P 500,35.22,up,-43.1,-0.68,3.45,0.58,2.9,1.49,True,True,5,False,C,10,22.7,20.0,9.1,61.800000000000004,False
-ACGL,Arch Capital Group,Financials,S&P 500,103.16,up,-9.2,-0.19,4.65,1.09,3.23,3.56,True,True,6,True,A,40,16.8,3.7,0.0,60.5,False
-SWK,Stanley Black & Decker,Industrials,S&P 500,96.9,up,-47.4,-2.19,2.83,0.84,6.32,1.03,True,True,4,True,C,10,25.0,12.0,11.8,58.8,False
-ARES,Ares Management,Financials,S&P 500,126.26,up,-32.3,-0.76,3.01,0.76,3.62,1.9,True,True,6,False,C,10,24.9,14.7,6.6,56.199999999999996,False
+ticker,name,sector,index,close,class,dd_10y_high_pct,dist_ema30_atr,range10_atr,vol10_50,to_hi20_atr,to_lo20_atr,higher_low,below_ema50,retest_level,retest_dist_atr,crosses_12m,new_12m_high_3m,tier,s_tier,s_tight,s_vol,s_retest,s_near,score,extended
+CHD,Church & Dwight,Consumer Staples,S&P 500,107.3,up,-7.1,-1.36,2.67,0.78,4.42,0.35,True,True,,,7,True,A,25,20.0,10.5,0,15.0,70.5,False
+CL,Colgate-Palmolive,Consumer Staples,S&P 500,94.06,up,-9.3,-1.22,2.3,0.88,3.9,0.69,True,True,,,5,True,A,25,20.0,8.0,0,13.9,66.9,False
+FERG,Ferguson Enterprises,Industrials,S&P 500,235.18,up,-12.1,-1.74,2.34,0.75,5.66,0.38,True,True,,,7,False,B,20,20.0,11.2,0,15.0,66.2,False
+MAR,Marriott International,Consumer Discretionary,S&P 500,399.81,up,-8.2,-1.07,2.31,0.86,4.6,1.07,True,True,,,2,True,A,25,20.0,8.5,0,11.6,65.1,False
+FTV,Fortive,Industrials,S&P 500,63.3,up,-8.2,-1.25,2.41,0.73,5.23,1.67,True,True,,,4,True,A,25,20.0,11.8,0,8.0,64.8,False
+PNR,Pentair,Industrials,S&P 500,63.99,up,-43.0,-1.77,2.16,0.64,5.92,0.26,True,True,,,3,False,C,15,20.0,14.0,0,15.0,64.0,False
+RCL,Royal Caribbean Group,Consumer Discretionary,S&P 500,297.06,up,-16.7,-1.35,3.2,0.83,4.48,0.29,True,True,,,7,False,B,20,19.2,9.2,0,15.0,63.400000000000006,False
+RKT,Rocket Companies,Financials,S&P 500,14.38,up,-62.0,-0.92,3.64,0.66,3.09,0.55,True,True,,,2,False,C,15,17.4,13.5,0,14.7,60.599999999999994,False
+HLT,Hilton Worldwide,Consumer Discretionary,S&P 500,350.32,up,-8.1,-1.37,2.08,1.63,4.61,0.47,True,True,,,2,True,A,25,20.0,0.0,0,15.0,60.0,False
+TSCO,Tractor Supply,Consumer Discretionary,S&P 500,35.22,up,-43.1,-0.68,3.45,0.58,2.9,1.49,True,True,,,5,False,C,15,18.2,15.0,0,9.1,57.300000000000004,False
+TEL,TE Connectivity,Information Technology,S&P 500,211.1,up,-15.5,-0.4,2.83,0.84,1.87,2.27,False,True,,,10,False,B,20,20.0,9.0,0,6.8,55.8,False
+SWK,Stanley Black & Decker,Industrials,S&P 500,96.9,up,-47.4,-2.19,2.83,0.84,6.32,1.03,True,True,,,4,True,C,15,20.0,9.0,0,11.8,55.8,False
+ITW,Illinois Tool Works,Industrials,S&P 500,272.77,up,-8.5,-0.83,3.67,0.85,4.22,2.48,True,True,,,6,False,A,25,17.3,8.8,0,3.1,54.199999999999996,False
+ARES,Ares Management,Financials,S&P 500,126.26,up,-32.3,-0.76,3.01,0.76,3.62,1.9,True,True,,,6,False,C,15,20.0,11.0,0,6.6,52.6,False
+ACGL,Arch Capital Group,Financials,S&P 500,103.16,up,-9.2,-0.19,4.65,1.09,3.23,3.56,True,True,,,6,True,A,25,13.4,2.7,0,0.0,41.1,False
