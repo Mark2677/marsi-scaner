@@ -1,0 +1,27 @@
+name: Monthly trend test (manual)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  trend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python monthly_trend.py
+      - name: Commit results
+        run: |
+          git config user.name "marsi-bot"
+          git config user.email "marsi-bot@users.noreply.github.com"
+          git add data/monthly_trend.csv data/monthly_trend_summary.txt
+          git diff --cached --quiet || git commit -m "monthly trend test $(date -u +%Y-%m-%d)"
+          git pull --rebase
+          git push
