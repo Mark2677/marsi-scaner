@@ -105,7 +105,7 @@ function card(r){
     <div><span>מרחק EMA200</span><b class="num">${f(r.dist_ema200_atr,1)} ATR</b></div>
     <div><span>ATR</span><b class="num">${f(r.atr)}</b></div>
     <div><span>RSI(35) / EMA10</span><b class="num">${f(r.rsi35)} / ${f(r.rsi35_ema10)}</b></div>
-    <div><span>ROIC (חציון)</span><b class="num">${pc(r.roic_median)}</b></div>
+    <div><span>ווליום ממוצע</span><b class="num">${r.avg_vol?(r.avg_vol/1e6).toFixed(1)+"M":"—"}</b></div>
     <div><span>ווליום / ממוצע 50</span><b class="num">${f(r.vol_ratio)}x</b></div>
    </div>
    <div class="tags"><span class="tag ${sc}">${st}</span>
@@ -125,8 +125,8 @@ function render(){
   if(tab==="hist"){m.innerHTML=hist();return;}
   const rows=filtered();
   if(tab==="all"){
-    m.innerHTML=filtersBar()+`<div style="overflow-x:auto"><table><tr><th>סימול</th><th>חצייה לפני</th><th>סגירה</th><th>שינוי</th><th>פער EMA</th><th>מתרחב</th><th>מרחק EMA30</th><th>מרחק EMA200</th><th>RSI35&gt;EMA10</th><th>ROIC</th><th>סקטור</th></tr>`+
-    rows.map(r=>`<tr><td><b>${esc(r.ticker)}</b></td><td class="num">${r.gc_days_ago}</td><td class="num">${f(r.close)}</td><td>${sg(r.chg_pct)}</td><td>${sg(r.gap_pct)}</td><td>${r.gap_widening?'כן':'לא'}</td><td class="num">${f(r.dist_ema30_atr,1)}</td><td class="num">${f(r.dist_ema200_atr,1)}</td><td>${r.rsi_above_ema10?'כן':'לא'}</td><td class="num">${pc(r.roic_median)}</td><td>${esc(r.sector)}</td></tr>`).join("")+`</table></div>`;
+    m.innerHTML=filtersBar()+`<div style="overflow-x:auto"><table><tr><th>סימול</th><th>חצייה לפני</th><th>סגירה</th><th>שינוי</th><th>פער EMA</th><th>מתרחב</th><th>מרחק EMA30</th><th>מרחק EMA200</th><th>RSI35&gt;EMA10</th><th>ווליום ממוצע</th><th>סקטור</th></tr>`+
+    rows.map(r=>`<tr><td><b>${esc(r.ticker)}</b></td><td class="num">${r.gc_days_ago}</td><td class="num">${f(r.close)}</td><td>${sg(r.chg_pct)}</td><td>${sg(r.gap_pct)}</td><td>${r.gap_widening?'כן':'לא'}</td><td class="num">${f(r.dist_ema30_atr,1)}</td><td class="num">${f(r.dist_ema200_atr,1)}</td><td>${r.rsi_above_ema10?'כן':'לא'}</td><td class="num">${r.avg_vol?(r.avg_vol/1e6).toFixed(1)+"M":"—"}</td><td>${esc(r.sector)}</td></tr>`).join("")+`</table></div>`;
   } else {
     const rs=rows.filter(r=>tab==="fresh"?isFresh(r):!isFresh(r));
     m.innerHTML=filtersBar()+(rs.length?`<div class="grid">${rs.map(card).join("")}</div>`:`<div class="empty">אין מניות שעונות על התנאים כאן היום.</div>`);
@@ -145,16 +145,16 @@ function method(){
   <p>כל ערב אחרי הסגירה בוול סטריט נסרקות מניות היקום על נרות יומיים. הסורק מוצא <b>מועמדות</b>, לא נקודת כניסה: את התזמון קובעת Steffi ואת הסטופ Risk.</p>
   <ul><li><b>מגמה:</b> EMA${p.ema_fast} מעל EMA${p.ema_slow}, עם גולדן קרוס ב‑${p.max_gc_days} הימים האחרונים.</li>
   <li><b>מומנטום:</b> RSI(${p.rsi_len}) מעל ה‑EMA(${p.rsi_ema}) שלו, או חצה אותו כלפי מעלה ב‑${p.rsi_recent_days} הימים האחרונים.</li>
-  <li><b>איכות:</b> רק חברות שעברו את המסנן החודשי — ROIC (חציון ~4 שנים) ${Math.round(p.min_roic*100)}% ומעלה ו‑FCF חיובי ב‑3 שנים לפחות.</li>
-  <li><b>יקום:</b> 1,000 החברות האמריקאיות הגדולות + S&amp;P 500 + S&amp;P 400 + Nasdaq‑100, בלי בנקים, ביטוח (כולל ביטוח בריאות), REITs ותשתיות.</li>
+  <li><b>נזילות:</b> מחיר מעל $${p.min_price} וווליום ממוצע (50 יום) מעל ${(p.min_avg_vol/1e6).toFixed(0)}M מניות.</li>
+  <li><b>יקום:</b> כל החברות האמריקאיות עם שווי שוק מעל $${(p.min_mcap/1e9).toFixed(0)}B. בלי מסנני איכות ומכפיל — דסק סווינג, הטכני קובע.</li>
   <li><b>מרחק EMA30 ב‑ATR:</b> עד 1.5 — קרוב לממוצע; מעל 2 — מתוח, לחכות לתיקון.</li>
   <li><b>חצייה הפוכה קודמת:</b> מספר קטן = ממוצעים מסובכים (דשדוש).</li></ul>
   <h3>מקורות</h3>
-  <p>מחירים וממוצעים <span class="conf c-f">עובדה</span>, מ‑Yahoo Finance. ROIC ו‑FCF <span class="conf c-e">חישוב</span> מדוחות שנתיים ב‑Yahoo Finance.</p>
+  <p>מחירים, ממוצעים וווליום <span class="conf c-f">עובדה</span>, מ‑Yahoo Finance. שווי שוק מה‑Nasdaq screener.</p>
   <p class="sub">נסרקו ${D.scanned} מתוך ${D.universe} · נוצר ${esc(D.generated)}</p></div>`;
 }
 const fr=D.results.filter(isFresh).length;
-document.getElementById("sub").innerHTML=`נתוני סגירה ל‑<span class="num">${esc(D.asof)}</span> · נסרקו <span class="num">${D.scanned}</span> מניות שעברו את מסנן האיכות · עודכן ${esc(D.generated)}`;
+document.getElementById("sub").innerHTML=`נתוני סגירה ל‑<span class="num">${esc(D.asof)}</span> · נסרקו <span class="num">${D.scanned}</span> מניות (שווי שוק מעל $2B) · עודכן ${esc(D.generated)}`;
 document.getElementById("kpis").innerHTML=[["סיגנלים",D.results.length],["חצייה טרייה",fr],["במגמה",D.results.length-fr],["קרוב לממוצע",D.results.filter(r=>r.dist_ema30_atr<=1.5).length]].map(([a,b])=>`<div class="kpi"><span>${a}</span><b class="num">${b}</b></div>`).join("");
 const cnt={fresh:fr,trend:D.results.length-fr,all:D.results.length};
 document.getElementById("tabs").innerHTML=TABS.map(([k,v])=>`<button data-t="${k}">${v}${cnt[k]!=null?`<span class="ct num">${cnt[k]}</span>`:""}</button>`).join("");

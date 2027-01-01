@@ -4,8 +4,7 @@ Rule (PM decision 2026-12-04):
   1. EMA30 above EMA50 today, with the golden cross within the last MAX_GC_DAYS bars.
   2. RSI(35) above its EMA(10) today, or crossed above it within the last RSI_RECENT_DAYS bars.
 
-Universe: the 1,000 largest US companies (Russell 1000 proxy) + S&P 500 + S&P 400 + Nasdaq-100, without banks, insurance (incl. managed health care), REITs and utilities
-(payment networks, exchanges, data companies and real-estate services stay in).
+Universe: US companies with market cap >= $2B and price >= $10; signals also need 50-day average volume >= 1M shares
 
 Outputs:
   data/marsi_signals.csv        — today's signals (Houston reads this file)
@@ -36,7 +35,9 @@ SETTINGS = {
     "atr_len": 14,
     "vol_ma": 50,
     "max_gc_days": 60,      # golden cross no older than this (PM decision 2026-12-05)
-    "min_roic": 0.15,       # quality filter: ROIC median (PM decision 2026-12-05)
+    "min_mcap": 2e9,        # universe: US companies with market cap >= $2B (PM decision 2027-01-01)
+    "min_price": 10,        # last close >= $10
+    "min_avg_vol": 1e6,     # 50-day average volume >= 1M shares
     "rsi_recent_days": 10,  # RSI35 crossed above its EMA10 within this many bars counts even if it slipped back
         "gap_check_days": 3, # gap EMA30-EMA50 compared with N bars ago
     "slope_days": 5,     # EMA50 slope measured over N bars
@@ -81,7 +82,7 @@ def _pick(df, *names):
 
 SP400_URL = "https://en.wikipedia.org/wiki/List_of_S%26P_400_companies"
 NASDAQ_SCREENER = "https://api.nasdaq.com/api/screener/stocks?tableonly=true&limit=10000&download=true"
-TOP_N = 1000  # Russell 1000 proxy: the 1,000 largest US companies by market cap
+MIN_UNIVERSE = 800  # fewer rows than this from the screener = treat the download as failed
 
 MANAGED_CARE_EXTRA = {"CI", "OSCR", "ALHC", "CLOV"}  # health insurers GICS files elsewhere or not at all
 MANAGED_CARE_KEEP = {"HQY"}  # HealthEquity: HSA custodian, not an insurer
@@ -101,19 +102,20 @@ def _get(url, accept="text/html"):
         return r.read().decode("utf-8-sig", errors="replace")
 
 
-def _largest_us(n=TOP_N):
-    """The n largest US-listed US companies by market cap (Nasdaq screener) — a Russell 1000 proxy."""
+def _us_universe():
+    """All US-listed US companies with market cap >= min_mcap and price >= min_price (Nasdaq screener)."""
     import json
     rows = json.loads(_get(NASDAQ_SCREENER, "application/json"))["data"]["rows"]
     df = pd.DataFrame(rows)
     df["mc"] = pd.to_numeric(df["marketCap"], errors="coerce")
-    df = df[(df["country"] == "United States") & df["mc"].gt(0)]
+    df["px"] = pd.to_numeric(df["lastsale"].astype(str).str.replace(r"[$,]", "", regex=True), errors="coerce")
+    df = df[(df["country"] == "United States") & df["mc"].ge(SETTINGS["min_mcap"]) & df["px"].ge(SETTINGS["min_price"])]
     df = df[~df["symbol"].str.contains(r"[\^ ]", regex=True)]
     df["symbol"] = df["symbol"].str.replace("/", "-", regex=False).str.strip()
-    df = df.sort_values("mc", ascending=False).head(n)
+    df = df.sort_values("mc", ascending=False)
     clean = lambda x: re.sub(r"\s+(Class [A-C] )?(Common Stock|Ordinary Shares|Common Shares).*$", "", str(x)).strip()
     return [{"ticker": r.symbol, "name": clean(r.name), "sector": "", "sub_industry": "", "nasdaq_sector": r.sector,
-             "nasdaq_industry": r.industry, "index": f"Top {n} US"} for r in df.itertuples()]
+             "nasdaq_industry": r.industry, "market_cap": r.mc, "index": "US >= $2B"} for r in df.itertuples()]
 
 
 def _gics_lists():
@@ -141,65 +143,32 @@ def _nasdaq100():
 
 
 def load_universe():
-    rows, gics = [], {}
+    """US companies >= $2B market cap and >= $10 (Nasdaq screener). GICS lists only label sectors.
+    No sector exclusions and no quality filter (PM decision 2027-01-01: swing desk, technical first)."""
     cached = DATA / "universe.csv"
-    for name, fn in (("largest US", _largest_us), ("Nasdaq-100", _nasdaq100)):
-        try:
-            got = fn()
-        except Exception as e:
-            print(f"WARNING: {name} failed ({type(e).__name__}: {e})", file=sys.stderr)
-            got = []
-        if name == "largest US" and len(got) < TOP_N * 0.9 and cached.exists():
-            # never scan a silently shrunken universe: fall back to the last good top-1,000 list
-            old = pd.read_csv(cached).fillna("")
-            old = old[old["index"].astype(str).str.startswith("Top ")]
-            got = [{"ticker": r.ticker, "name": r.name, "sector": "", "sub_industry": "",
-                    "nasdaq_sector": r.nasdaq_sector, "nasdaq_industry": r.nasdaq_industry,
-                    "index": r.index} for r in old.itertuples()]
-            print(f"WARNING: largest US list unavailable; using cached universe.csv ({len(got)})", file=sys.stderr)
-        rows += got
-        print(f"{name}: {len(got)}", file=sys.stderr)
+    try:
+        rows = _us_universe()
+    except Exception as e:
+        print(f"WARNING: US universe failed ({type(e).__name__}: {e})", file=sys.stderr)
+        rows = []
+    print(f"US universe: {len(rows)}", file=sys.stderr)
+    if len(rows) < MIN_UNIVERSE:
+        # never scan a silently shrunken universe: fall back to the last good list
+        if cached.exists():
+            print(f"WARNING: universe too small ({len(rows)}); using cached universe.csv", file=sys.stderr)
+            uni = pd.read_csv(cached)
+            uni["excluded"] = False
+            return uni
+        raise RuntimeError("no universe source available")
+    gics = {}
     try:
         gics = _gics_lists()
-        print(f"GICS lists: {len(gics)}", file=sys.stderr)
     except Exception as e:
         print(f"WARNING: GICS lists failed ({type(e).__name__}: {e})", file=sys.stderr)
-
-    # S&P 500 + S&P 400 members are always in (catches mid caps below the top-1,000 cut, e.g. EXPO)
-    present = {r["ticker"] for r in rows}
-    rows += [{"ticker": t, "name": v[3], "sector": "", "sub_industry": "", "nasdaq_sector": "", "nasdaq_industry": "",
-              "index": v[2]} for t, v in gics.items() if t not in present]
-    if not rows:
-        if True:
-            if cached.exists():
-                print("universe download failed; using cached universe.csv", file=sys.stderr)
-                return pd.read_csv(cached)
-            raise RuntimeError("no universe source available")
-
     uni = pd.DataFrame(rows).drop_duplicates("ticker", keep="first")
     uni["sector"] = [gics[t][0] if t in gics else "" for t in uni["ticker"]]
     uni["sub_industry"] = [gics[t][1] if t in gics else "" for t in uni["ticker"]]
-    uni["name"] = [gics[t][3] if t in gics and gics[t][3] else n for t, n in zip(uni["ticker"], uni["name"])]
-
-    def excluded(r):
-        sector, sub = str(r["sector"]), str(r["sub_industry"])
-        if sector:  # GICS known
-            low = sub.lower()
-            if sector == "Utilities":
-                return True
-            if (sub == "Managed Health Care" and r["ticker"] not in MANAGED_CARE_KEEP) or r["ticker"] in MANAGED_CARE_EXTRA:
-                return True  # health insurers = insurance
-            if sector == "Real Estate":
-                return "reit" in low
-            if sector == "Financials":
-                return sub not in FINANCIALS_KEEP and any(k in low for k in ("bank", "insur", "thrift", "mortgage"))
-            return False
-        if r["ticker"] in MANAGED_CARE_EXTRA:
-            return True
-        text = (str(r["nasdaq_sector"]) + " " + str(r["nasdaq_industry"])).lower()
-        return any(k in text for k in NASDAQ_EXCLUDE_WORDS) or "utilities" in str(r["nasdaq_sector"]).lower()
-
-    uni["excluded"] = uni.apply(excluded, axis=1)
+    uni["excluded"] = False
     return uni
 
 
@@ -244,6 +213,10 @@ def analyze(df, S=SETTINGS):
     r_ema = ema(r, S["rsi_ema"])
     a = atr(h, l, c, S["atr_len"])
 
+    vol_ma = v.rolling(S["vol_ma"]).mean().iloc[-1]
+    if c.iloc[-1] < S["min_price"] or not vol_ma or vol_ma < S["min_avg_vol"]:
+        return None  # liquidity: price >= $10 and 50-day average volume >= 1M shares
+
     above = e30 > e50
     if not above.iloc[-1]:
         return None
@@ -271,7 +244,6 @@ def analyze(df, S=SETTINGS):
     gap_then = (e30.iloc[-1 - k] - e50.iloc[-1 - k]) / c.iloc[-1 - k] * 100
     slope = (e50.iloc[-1] / e50.iloc[-1 - S["slope_days"]] - 1) * 100
     atr_now = a.iloc[-1]
-    vol_ma = v.rolling(S["vol_ma"]).mean().iloc[-1]
 
     return {
         "date": df.index[-1].strftime("%Y-%m-%d"),
@@ -293,6 +265,7 @@ def analyze(df, S=SETTINGS):
         "dist_ema30_atr": round((c.iloc[-1] - e30.iloc[-1]) / atr_now, 2),
         "dist_ema200_atr": round((c.iloc[-1] - e200.iloc[-1]) / atr_now, 2),
         "vol_ratio": round(v.iloc[-1] / vol_ma, 2) if vol_ma else None,
+        "avg_vol": int(vol_ma),
         "chg_pct": round((c.iloc[-1] / c.iloc[-2] - 1) * 100, 2),
         "above_ema200": bool(c.iloc[-1] > e200.iloc[-1]),
         "chart": {"c": [round(x, 2) for x in c.iloc[-90:]],
@@ -360,15 +333,6 @@ def main():
     uni = load_universe()
     uni.to_csv(DATA / "universe.csv", index=False)
     active = uni[~uni["excluded"]]
-    qpath = DATA / "quality.csv"
-    quality = pd.read_csv(qpath) if qpath.exists() else None
-    if quality is not None:
-        ok = quality["passed"].astype(bool) & (
-            quality["roic_median"].fillna(-1).ge(SETTINGS["min_roic"])
-            | quality["note"].astype(str).str.startswith("negative invested capital"))
-        failed = set(quality.loc[~ok, "ticker"])
-        active = active[~active["ticker"].isin(failed)]  # not yet checked = kept
-        print(f"quality filter: {len(failed)} names removed", file=sys.stderr)
     tickers = sorted(active["ticker"].unique().tolist())
 
     prices = download(tickers)
@@ -381,10 +345,8 @@ def main():
             continue
         if res:
             meta = active[active["ticker"] == t].iloc[0]
-            if quality is not None:
-                qr = quality[quality["ticker"] == t]
-                res["roic_median"] = qr["roic_median"].iloc[0] if len(qr) else None
-                res["fcf_positive_years"] = qr["fcf_positive_years"].iloc[0] if len(qr) else None
+            mc = meta.get("market_cap") if hasattr(meta, "get") else None
+            res["market_cap"] = float(mc) if mc is not None and pd.notna(mc) else None
             txt = lambda *ks: next((str(meta[k]) for k in ks if k in meta and isinstance(meta[k], str) and meta[k] and meta[k] != "nan"), "")
             signals.append({"ticker": t, "name": txt("name"), "sector": txt("sector", "nasdaq_sector"),
                             "sub_industry": txt("sub_industry", "nasdaq_industry"), "index": meta["index"], **res})
