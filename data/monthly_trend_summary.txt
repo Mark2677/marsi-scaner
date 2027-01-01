@@ -1,0 +1,23 @@
+monthly trend test 2027-01-01
+universe:
+class
+up          606
+down        136
+sideways     47
+no_data      15
+
+marsi signals:
+class
+up          118
+down         21
+sideways     12
+no_data       2
+
+examples:
+ticker  signal  close class  dd_10y_high_pct  dd_3y_high_pct  months_since_3y_high  ret_3y_pct  sma60  sma60_slope12m_pct above_sma24  er36  months
+   CLF    True  13.21  down            -61.2           -42.5                  32.0       -35.3  14.85               -10.4        True  0.13   132.0
+  DLTR    True 147.44    up            -16.8            -6.1                   1.0         3.8 121.35                 2.7        True  0.02   132.0
+  FTNT    True 213.67    up             -2.4            -2.4                   0.0       265.1  84.19                25.0        True  0.42   132.0
+   MMM    True 185.69    up             -5.7            -5.7                   1.0       118.1 119.40                 6.2        True  0.34   132.0
+  NTAP    True 202.35    up            -16.0           -16.0                   2.0       142.3 100.64                20.3        True  0.30   132.0
+  PLTR    True 210.54    up             -2.6            -2.6                   0.0      1126.2  71.31                60.4        True  0.40    75.0
