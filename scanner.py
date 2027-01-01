@@ -4,7 +4,7 @@ Rule (PM decision 2026-12-04):
   1. EMA30 above EMA50 today, with the golden cross within the last MAX_GC_DAYS bars.
   2. RSI(35) above its EMA(10) today, or crossed above it within the last RSI_RECENT_DAYS bars.
 
-Universe: S&P 500 + S&P 400 (US companies), without Utilities and REITs; market cap >= $2B, price >= $10, 50-day average volume >= 1M shares
+Universe: S&P 500 (US companies), without Utilities, REITs and Materials; market cap >= $2B, price >= $10, 50-day average volume >= 1M shares
 
 Outputs:
   data/marsi_signals.csv        — today's signals (Houston reads this file)
@@ -48,7 +48,7 @@ ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
 DOCS = ROOT / "docs"
 
-EXCLUDED_SECTORS = {"Utilities"}
+EXCLUDED_SECTORS = {"Utilities", "Materials"}  # PM 2027-01-01: Materials out (too cyclical)
 FINANCIALS_KEEP = {
     "Transaction & Payment Processing Services",
     "Financial Exchanges & Data",
@@ -82,7 +82,8 @@ def _pick(df, *names):
 
 SP400_URL = "https://en.wikipedia.org/wiki/List_of_S%26P_400_companies"
 NASDAQ_SCREENER = "https://api.nasdaq.com/api/screener/stocks?tableonly=true&limit=10000&download=true"
-MIN_UNIVERSE = 800  # fewer rows than this from a source = treat the download as failed
+MIN_UNIVERSE = 800  # market-cap screener: fewer rows than this = treat the download as failed
+MIN_MEMBERS = 450   # S&P 500 member list: fewer rows than this = treat the download as failed
 
 MANAGED_CARE_EXTRA = {"CI", "OSCR", "ALHC", "CLOV"}  # health insurers GICS files elsewhere or not at all
 MANAGED_CARE_KEEP = {"HQY"}  # HealthEquity: HSA custodian, not an insurer
@@ -149,9 +150,9 @@ def _yahoo_universe():
 
 
 def _gics_lists():
-    """GICS sector and sub-industry from the S&P 500 and S&P 400 member lists."""
+    """GICS sector and sub-industry from the S&P 500 member list (S&P 400 dropped, PM 2027-01-01)."""
     gics = {}
-    for url, name in ((SP500_URL, "S&P 500"), (SP400_URL, "S&P 400")):
+    for url, name in ((SP500_URL, "S&P 500"),):
         tbl = _read_tables(url)[0]
         t, s, sub = _pick(tbl, "Symbol"), _pick(tbl, "GICS Sector"), _pick(tbl, "GICS Sub-Industry")
         sec = _pick(tbl, "Security")
@@ -187,8 +188,8 @@ def _mcap_map():
 
 
 def load_universe():
-    """S&P 500 + S&P 400 members (US companies), PM decision 2027-01-01.
-    Out: Utilities and REITs. In: banks and insurance. Market cap >= $2B where a market cap is known.
+    """S&P 500 members (US companies), PM decisions 2027-01-01.
+    Out: Utilities, REITs, Materials. In: banks and insurance. Market cap >= $2B where a market cap is known.
     Price >= $10 and 50-day average volume >= 1M shares are checked in analyze()."""
     cached = DATA / "universe.csv"
     try:
@@ -196,11 +197,13 @@ def load_universe():
     except Exception as e:
         print(f"WARNING: S&P lists failed ({type(e).__name__}: {e})", file=sys.stderr)
         gics = {}
-    print(f"S&P 500 + 400 members: {len(gics)}", file=sys.stderr)
-    if len(gics) < MIN_UNIVERSE:
+    print(f"S&P 500 members: {len(gics)}", file=sys.stderr)
+    if len(gics) < MIN_MEMBERS:
         if cached.exists():
-            print(f"WARNING: S&P lists too small ({len(gics)}); using cached universe.csv", file=sys.stderr)
-            return pd.read_csv(cached)
+            print(f"WARNING: S&P list too small ({len(gics)}); using cached universe.csv", file=sys.stderr)
+            c = pd.read_csv(cached)
+            c["excluded"] = c["excluded"].astype(bool) | (c["index"] != "S&P 500") | c["sector"].isin(EXCLUDED_SECTORS)
+            return c
         raise RuntimeError("no universe source available")
     uni = pd.DataFrame([{"ticker": t, "name": v[3], "sector": v[0], "sub_industry": v[1], "nasdaq_sector": "",
                          "nasdaq_industry": "", "index": v[2]} for t, v in gics.items()]).drop_duplicates("ticker")
@@ -208,7 +211,7 @@ def load_universe():
     uni["market_cap"] = uni["ticker"].map(mc)
 
     def excluded(r):
-        if r["sector"] == "Utilities":
+        if r["sector"] in EXCLUDED_SECTORS:
             return True
         if r["sector"] == "Real Estate" and "reit" in str(r["sub_industry"]).lower():
             return True
