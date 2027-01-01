@@ -99,12 +99,12 @@ def _get(url, accept="text/html"):
         headers.update({"Origin": "https://www.nasdaq.com", "Referer": "https://www.nasdaq.com/"})
     req = urllib.request.Request(url, headers=headers)
     import time
-    for attempt in range(3):  # the Nasdaq screener sometimes answers slowly: retry with a longer timeout
+    for attempt in range(2):  # the Nasdaq screener sometimes answers slowly: one retry
         try:
-            with urllib.request.urlopen(req, timeout=120) as r:
+            with urllib.request.urlopen(req, timeout=60) as r:
                 return r.read().decode("utf-8-sig", errors="replace")
         except Exception:
-            if attempt == 2:
+            if attempt == 1:
                 raise
             time.sleep(10)
 
@@ -123,6 +123,29 @@ def _us_universe():
     clean = lambda x: re.sub(r"\s+(Class [A-C] )?(Common Stock|Ordinary Shares|Common Shares).*$", "", str(x)).strip()
     return [{"ticker": r.symbol, "name": clean(r.name), "sector": "", "sub_industry": "", "nasdaq_sector": r.sector,
              "nasdaq_industry": r.industry, "market_cap": r.mc, "index": "US >= $2B"} for r in df.itertuples()]
+
+
+def _yahoo_universe():
+    """Backup source: Yahoo screener (US exchanges), market cap >= min_mcap, price >= min_price."""
+    from yfinance import EquityQuery, screen
+    q = EquityQuery("and", [EquityQuery("eq", ["region", "us"]),
+                            EquityQuery("gte", ["intradaymarketcap", SETTINGS["min_mcap"]]),
+                            EquityQuery("gte", ["intradayprice", SETTINGS["min_price"]])])
+    out, offset, total = [], 0, None
+    while total is None or offset < total:
+        r = screen(q, size=250, offset=offset, sortField="intradaymarketcap", sortAsc=False)
+        quotes = r.get("quotes", [])
+        total = r.get("total", 0)
+        if not quotes:
+            break
+        for x in quotes:
+            if x.get("quoteType") != "EQUITY" or x.get("exchange") in ("PNK", "OQB", "OQX", "OEM", "OGM"):
+                continue
+            out.append({"ticker": str(x["symbol"]).replace(".", "-"), "name": x.get("longName") or x.get("shortName", ""),
+                        "sector": "", "sub_industry": "", "nasdaq_sector": x.get("sector", ""), "nasdaq_industry": x.get("industry", ""),
+                        "market_cap": x.get("marketCap"), "index": "US >= $2B (Yahoo)"})
+        offset += len(quotes)
+    return out
 
 
 def _gics_lists():
@@ -153,12 +176,16 @@ def load_universe():
     """US companies >= $2B market cap and >= $10 (Nasdaq screener). GICS lists only label sectors.
     No sector exclusions and no quality filter (PM decision 2027-01-01: swing desk, technical first)."""
     cached = DATA / "universe.csv"
-    try:
-        rows = _us_universe()
-    except Exception as e:
-        print(f"WARNING: US universe failed ({type(e).__name__}: {e})", file=sys.stderr)
-        rows = []
-    print(f"US universe: {len(rows)}", file=sys.stderr)
+    rows = []
+    for name, fn in (("Nasdaq screener", _us_universe), ("Yahoo screener", _yahoo_universe)):
+        try:
+            rows = fn()
+        except Exception as e:
+            print(f"WARNING: {name} failed ({type(e).__name__}: {e})", file=sys.stderr)
+            rows = []
+        print(f"US universe from {name}: {len(rows)}", file=sys.stderr)
+        if len(rows) >= MIN_UNIVERSE:
+            break
     if len(rows) < MIN_UNIVERSE:
         # never scan a silently shrunken universe: fall back to the last good list
         if cached.exists():
