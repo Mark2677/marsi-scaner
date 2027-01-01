@@ -173,8 +173,8 @@ def _nasdaq100():
 
 
 def _mcap_map():
-    """Market cap by ticker from the Nasdaq screener, or the Yahoo screener if Nasdaq fails. Empty dict if both fail."""
-    for name, fn in (("Nasdaq screener", _us_universe), ("Yahoo screener", _yahoo_universe)):
+    """Market cap by ticker from the Yahoo screener, or the Nasdaq screener if Yahoo fails. Empty dict if both fail."""
+    for name, fn in (("Yahoo screener", _yahoo_universe), ("Nasdaq screener", _us_universe)):
         try:
             rows = fn()
         except Exception as e:
